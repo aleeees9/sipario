@@ -1,0 +1,1453 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sipario//IT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Spettacoli a Cagliari
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cd1d536a5b9f@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:Un Natale Immaginifico 2026 con Andrea Congia
+LOCATION:Biblioteca delle Minoranze Linguistiche e della Lingua Sarda Flu
+ mini di Quartu Sant'Elena\, Flumini di Quartu Sant'Elena
+DESCRIPTION:Teatro – https://iltaccodibacco.it/sardegna/eventi/341481.h
+ tml
+URL:https://iltaccodibacco.it/sardegna/eventi/341481.html
+END:VEVENT
+BEGIN:VEVENT
+UID:84fbbd36efb9-202612222000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20261222T200000
+DTEND;TZID=Europe/Rome:20261222T220000
+SUMMARY:Lo schiaccianoci – Istanbul State Opera and Ballet
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/lo-
+ schiaccianoci-2/
+URL:https://www.liricocagliari.it/evento/lo-schiaccianoci-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:84fbbd36efb9-202612231530@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20261223T153000
+DTEND;TZID=Europe/Rome:20261223T173000
+SUMMARY:Lo schiaccianoci – Istanbul State Opera and Ballet
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/lo-
+ schiaccianoci-2/
+URL:https://www.liricocagliari.it/evento/lo-schiaccianoci-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:84fbbd36efb9-202612232030@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20261223T203000
+DTEND;TZID=Europe/Rome:20261223T223000
+SUMMARY:Lo schiaccianoci – Istanbul State Opera and Ballet
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/lo-
+ schiaccianoci-2/
+URL:https://www.liricocagliari.it/evento/lo-schiaccianoci-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:84fbbd36efb9-202612241100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20261224T110000
+DTEND;TZID=Europe/Rome:20261224T130000
+SUMMARY:Lo schiaccianoci – Istanbul State Opera and Ballet
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/lo-
+ schiaccianoci-2/
+URL:https://www.liricocagliari.it/evento/lo-schiaccianoci-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:d043de89045d@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+SUMMARY:La Spada nella Roccia
+LOCATION:Teatro delle Saline\, Cagliari
+DESCRIPTION:Famiglie – https://iltaccodibacco.it/sardegna/eventi/341746
+ .html
+URL:https://iltaccodibacco.it/sardegna/eventi/341746.html
+END:VEVENT
+BEGIN:VEVENT
+UID:3b68947e0960-202612282100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20261228T210000
+DTEND;TZID=Europe/Rome:20261228T230000
+SUMMARY:Freddie Mercury – The Show Must Go On
+LOCATION:Sala M1 - Teatro Massimo\, Cagliari
+DESCRIPTION:Musica – https://teatromassimocagliari.it/eventi/freddie-me
+ rcury-the-show-must-go-on/?occurrence=2026-12-28
+URL:https://teatromassimocagliari.it/eventi/freddie-mercury-the-show-must
+ -go-on/?occurrence=2026-12-28
+END:VEVENT
+BEGIN:VEVENT
+UID:a39037e4e439@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+TRANSP:TRANSPARENT
+SUMMARY:K-pop Dream – Missione Natale
+LOCATION:Sala M1 - Teatro Massimo\, Cagliari
+DESCRIPTION:Danza e balletto – https://teatromassimocagliari.it/eventi/
+ k-pop-dream-missione-natale/?occurrence=2026-12-28
+URL:https://teatromassimocagliari.it/eventi/k-pop-dream-missione-natale/?
+ occurrence=2026-12-28
+END:VEVENT
+BEGIN:VEVENT
+UID:10c2c667768b@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:Fabri Fibra In Concerto -29 Dicembre 2026- Stadio Santa Lucia Ass
+ emini (ca)
+LOCATION:Stadio Comunale Santa Lucia\, Assemini
+DESCRIPTION:Musica – https://www.eventbrite.com/e/fabri-fibra-in-concer
+ to-29-dicembre-2026-stadio-santa-lucia-assemini-ca-tickets-2005416849782
+URL:https://www.eventbrite.com/e/fabri-fibra-in-concerto-29-dicembre-2026
+ -stadio-santa-lucia-assemini-ca-tickets-2005416849782
+END:VEVENT
+BEGIN:VEVENT
+UID:fa336a661278@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:Irene Fornaciari Acoustic Duo
+LOCATION:BFlat\, Cagliari
+DESCRIPTION:Musica – https://boxofficesardegna.it/it/irene-fornaciari-a
+ coustic-duo
+URL:https://boxofficesardegna.it/it/irene-fornaciari-acoustic-duo
+END:VEVENT
+BEGIN:VEVENT
+UID:f8fee0d0faa9-202612302100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20261230T210000
+DTEND;TZID=Europe/Rome:20261230T230000
+SUMMARY:Nicola Piovani
+LOCATION:Sala M1 - Teatro Massimo\, Cagliari
+DESCRIPTION:Classica – https://teatromassimocagliari.it/eventi/kme-nico
+ la-piovani/?occurrence=2026-12-30
+URL:https://teatromassimocagliari.it/eventi/kme-nicola-piovani/?occurrenc
+ e=2026-12-30
+END:VEVENT
+BEGIN:VEVENT
+UID:6df53c3a91a8-202612311800@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20261231T180000
+DTEND;TZID=Europe/Rome:20261231T200000
+SUMMARY:Stefano Bollani and Friends – concerto di fine anno
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Musica – https://www.liricocagliari.it/evento/stefano-bolla
+ ni-and-friends/
+URL:https://www.liricocagliari.it/evento/stefano-bollani-and-friends/
+END:VEVENT
+BEGIN:VEVENT
+UID:3449998c3844@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:LERCIO A TEATRO - Campidarte
+LOCATION:Agriturismo Campidarte\, Ussana
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.it/e/bigliett
+ i-lercio-a-teatro-campidarte-2006407516894
+URL:https://www.eventbrite.it/e/biglietti-lercio-a-teatro-campidarte-2006
+ 407516894
+END:VEVENT
+BEGIN:VEVENT
+UID:47cdd6e33b06-202701122100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270112T210000
+DTEND;TZID=Europe/Rome:20270112T230000
+SUMMARY:Panpers - Terapia di coppia
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/332146.html
+URL:https://iltaccodibacco.it/sardegna/eventi/332146.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ff12bb162d59-202701171100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270117T110000
+DTEND;TZID=Europe/Rome:20270117T130000
+SUMMARY:Parliamo d’opera: Don Carlos – incontro d'approfondimento
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Incontri – https://www.liricocagliari.it/evento/parliamo-do
+ pera-don-carlos/
+URL:https://www.liricocagliari.it/evento/parliamo-dopera-don-carlos/
+END:VEVENT
+BEGIN:VEVENT
+UID:81c7991d6015-202701221900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270122T190000
+DTEND;TZID=Europe/Rome:20270122T210000
+SUMMARY:Don Carlos – Giuseppe Verdi
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/don-carlos/
+URL:https://www.liricocagliari.it/evento/don-carlos/
+END:VEVENT
+BEGIN:VEVENT
+UID:81c7991d6015-202701241700@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270124T170000
+DTEND;TZID=Europe/Rome:20270124T190000
+SUMMARY:Don Carlos – Giuseppe Verdi
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/don-carlos/
+URL:https://www.liricocagliari.it/evento/don-carlos/
+END:VEVENT
+BEGIN:VEVENT
+UID:81c7991d6015-202701261900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270126T190000
+DTEND;TZID=Europe/Rome:20270126T210000
+SUMMARY:Don Carlos – Giuseppe Verdi
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/don-carlos/
+URL:https://www.liricocagliari.it/evento/don-carlos/
+END:VEVENT
+BEGIN:VEVENT
+UID:81c7991d6015-202701281900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270128T190000
+DTEND;TZID=Europe/Rome:20270128T210000
+SUMMARY:Don Carlos – Giuseppe Verdi
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/don-carlos/
+URL:https://www.liricocagliari.it/evento/don-carlos/
+END:VEVENT
+BEGIN:VEVENT
+UID:81c7991d6015-202701301900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270130T190000
+DTEND;TZID=Europe/Rome:20270130T210000
+SUMMARY:Don Carlos – Giuseppe Verdi
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/don-carlos/
+URL:https://www.liricocagliari.it/evento/don-carlos/
+END:VEVENT
+BEGIN:VEVENT
+UID:61c8031cb21a@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+TRANSP:TRANSPARENT
+SUMMARY:Gianmarco Carroccia - Emozioni
+LOCATION:Auditorium del Conservatorio di musica di Cagliari\, Cagliari
+DESCRIPTION:Musica – https://iltaccodibacco.it/sardegna/eventi/335339.h
+ tml
+URL:https://iltaccodibacco.it/sardegna/eventi/335339.html
+END:VEVENT
+BEGIN:VEVENT
+UID:6929681e4307@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:Cerca di diventare bravo - Sandro Cappai
+LOCATION:Agriturismo Campidarte\, Ussana
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.it/e/bigliett
+ i-cerca-di-diventare-bravo-sandro-cappai-2007205478619
+URL:https://www.eventbrite.it/e/biglietti-cerca-di-diventare-bravo-sandro
+ -cappai-2007205478619
+END:VEVENT
+BEGIN:VEVENT
+UID:286ff354c224@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:Le confessioni di Sant'Agostino con Alessandro Preziosi
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Teatro – https://boxofficesardegna.it/it/le-confessioni-di-
+ sant-agostino-con-alessandro-preziosi-1
+URL:https://boxofficesardegna.it/it/le-confessioni-di-sant-agostino-con-a
+ lessandro-preziosi-1
+END:VEVENT
+BEGIN:VEVENT
+UID:02bc92ded229-202702012100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270201T210000
+DTEND;TZID=Europe/Rome:20270201T230000
+SUMMARY:Ale e Franz - Capitol'Ho
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/335340.html
+URL:https://iltaccodibacco.it/sardegna/eventi/335340.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e04524382deb@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+TRANSP:TRANSPARENT
+SUMMARY:Tosca
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Musica – https://iltaccodibacco.it/sardegna/eventi/336066.h
+ tml
+URL:https://iltaccodibacco.it/sardegna/eventi/336066.html
+END:VEVENT
+BEGIN:VEVENT
+UID:24a7c385fa4b-202702052000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270205T200000
+DTEND;TZID=Europe/Rome:20270205T220000
+SUMMARY:War Requiem / Axelrod
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/war-requiem
+ -axelrod/
+URL:https://www.liricocagliari.it/evento/war-requiem-axelrod/
+END:VEVENT
+BEGIN:VEVENT
+UID:24a7c385fa4b-202702061900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270206T190000
+DTEND;TZID=Europe/Rome:20270206T210000
+SUMMARY:War Requiem / Axelrod
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/war-requiem
+ -axelrod/
+URL:https://www.liricocagliari.it/evento/war-requiem-axelrod/
+END:VEVENT
+BEGIN:VEVENT
+UID:4e619702a496@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:Galattica di Alice Mangione
+LOCATION:Teatro Doglio\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://boxofficesardegna.it/it/gala
+ ttica-di-alice-mangione
+URL:https://boxofficesardegna.it/it/galattica-di-alice-mangione
+END:VEVENT
+BEGIN:VEVENT
+UID:97c17cd1ea9c-202702122000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270212T200000
+DTEND;TZID=Europe/Rome:20270212T220000
+SUMMARY:Coppélia – Ballet de l’Opéra National du Capitole de Toulou
+ se
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/cop
+ pelia/
+URL:https://www.liricocagliari.it/evento/coppelia/
+END:VEVENT
+BEGIN:VEVENT
+UID:97c17cd1ea9c-202702131900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270213T190000
+DTEND;TZID=Europe/Rome:20270213T210000
+SUMMARY:Coppélia – Ballet de l’Opéra National du Capitole de Toulou
+ se
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/cop
+ pelia/
+URL:https://www.liricocagliari.it/evento/coppelia/
+END:VEVENT
+BEGIN:VEVENT
+UID:97c17cd1ea9c-202702141700@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270214T170000
+DTEND;TZID=Europe/Rome:20270214T190000
+SUMMARY:Coppélia – Ballet de l’Opéra National du Capitole de Toulou
+ se
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/cop
+ pelia/
+URL:https://www.liricocagliari.it/evento/coppelia/
+END:VEVENT
+BEGIN:VEVENT
+UID:398757d1d4cd-202702152100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270215T210000
+DTEND;TZID=Europe/Rome:20270215T230000
+SUMMARY:Fuorigregge Tour - Matteo Gracis
+LOCATION:Teatro Civico Sinnai\, Sinnai
+DESCRIPTION:Teatro – https://iltaccodibacco.it/sardegna/eventi/331837.h
+ tml
+URL:https://iltaccodibacco.it/sardegna/eventi/331837.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e0e35176c42d@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+TRANSP:TRANSPARENT
+SUMMARY:Luca Ravenna
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/335341.html
+URL:https://iltaccodibacco.it/sardegna/eventi/335341.html
+END:VEVENT
+BEGIN:VEVENT
+UID:95773b86507d@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+TRANSP:TRANSPARENT
+SUMMARY:Eduardo De Crescenzo - Essenze Jazz
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Musica – https://iltaccodibacco.it/sardegna/eventi/336074.h
+ tml
+URL:https://iltaccodibacco.it/sardegna/eventi/336074.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e784d5ba5195-202702192000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270219T200000
+DTEND;TZID=Europe/Rome:20270219T220000
+SUMMARY:Čajkovskij / Sini / Pagano
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/cajkovskij-
+ sini-pagano/
+URL:https://www.liricocagliari.it/evento/cajkovskij-sini-pagano/
+END:VEVENT
+BEGIN:VEVENT
+UID:e784d5ba5195-202702201900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270220T190000
+DTEND;TZID=Europe/Rome:20270220T210000
+SUMMARY:Čajkovskij / Sini / Pagano
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/cajkovskij-
+ sini-pagano/
+URL:https://www.liricocagliari.it/evento/cajkovskij-sini-pagano/
+END:VEVENT
+BEGIN:VEVENT
+UID:7724ae877ac9@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:The School of Magic
+LOCATION:Teatro Doglio\, Cagliari
+DESCRIPTION:Teatro – https://boxofficesardegna.it/it/the-school-of-magi
+ c
+URL:https://boxofficesardegna.it/it/the-school-of-magic
+END:VEVENT
+BEGIN:VEVENT
+UID:c0f0417ea57f-202702222100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270222T210000
+DTEND;TZID=Europe/Rome:20270222T230000
+SUMMARY:Tiziano La Bella - In buona fede
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/336081.html
+URL:https://iltaccodibacco.it/sardegna/eventi/336081.html
+END:VEVENT
+BEGIN:VEVENT
+UID:5f5a789cfad1@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+TRANSP:TRANSPARENT
+SUMMARY:the biggest Problem in the world • Victor Patrascan in Cagliari
+LOCATION:EXMA - Centro Comunale d'Arte e Cultura\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.co.uk/e/the-b
+ iggest-problem-in-the-world-victor-patrascan-in-cagliari-tickets-2005639
+ 637145
+URL:https://www.eventbrite.co.uk/e/the-biggest-problem-in-the-world-victo
+ r-patrascan-in-cagliari-tickets-2005639637145
+END:VEVENT
+BEGIN:VEVENT
+UID:a60693552456@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+SUMMARY:Dente e Guido Catalano - Ancora Insieme
+LOCATION:Teatro Doglio\, Cagliari
+DESCRIPTION:Musica – https://boxofficesardegna.it/it/dente-e-guido-cata
+ lano-ancora-insieme
+URL:https://boxofficesardegna.it/it/dente-e-guido-catalano-ancora-insieme
+END:VEVENT
+BEGIN:VEVENT
+UID:e6a3ce9919a5@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+TRANSP:TRANSPARENT
+SUMMARY:Federica Camba e Gianluca Scintilla Fubelli - Io Marte\, tu Merco
+ le R-Evolution
+LOCATION:Teatro Doglio\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/337477.html
+URL:https://iltaccodibacco.it/sardegna/eventi/337477.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ffd36ba0482c-202703071100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270307T110000
+DTEND;TZID=Europe/Rome:20270307T130000
+SUMMARY:Parliamo d’opera: Alcina – incontro d'approfondimento
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Incontri – https://www.liricocagliari.it/evento/parliamo-do
+ pera-alcina/
+URL:https://www.liricocagliari.it/evento/parliamo-dopera-alcina/
+END:VEVENT
+BEGIN:VEVENT
+UID:77cc7396ba49@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+TRANSP:TRANSPARENT
+SUMMARY:EDOARDO LEO in Ti racconto una storia
+LOCATION:Auditorium del Conservatorio\, Cagliari
+DESCRIPTION:Teatro – https://boxofficesardegna.it/it/edoardo-leo-in-ti-
+ racconto-una-storia-1
+URL:https://boxofficesardegna.it/it/edoardo-leo-in-ti-racconto-una-storia
+ -1
+END:VEVENT
+BEGIN:VEVENT
+UID:ffe87ccf672c@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+TRANSP:TRANSPARENT
+SUMMARY:WALTER VELTRONI - Le emozioni che abbiamo vissuto. Gli anni '70\,
+  sole e luna
+LOCATION:Auditorium del Conservatorio\, Cagliari
+DESCRIPTION:Teatro – https://boxofficesardegna.it/it/walter-veltroni-le
+ -emozioni-che-abbiamo-vissuto-gli-anni-70-sole-e-luna
+URL:https://boxofficesardegna.it/it/walter-veltroni-le-emozioni-che-abbia
+ mo-vissuto-gli-anni-70-sole-e-luna
+END:VEVENT
+BEGIN:VEVENT
+UID:70b2222ed03b-202703102000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270310T200000
+DTEND;TZID=Europe/Rome:20270310T220000
+SUMMARY:Alcina – Georg Friedrich Händel
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/alcina/
+URL:https://www.liricocagliari.it/evento/alcina/
+END:VEVENT
+BEGIN:VEVENT
+UID:70b2222ed03b-202703111900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270311T190000
+DTEND;TZID=Europe/Rome:20270311T210000
+SUMMARY:Alcina – Georg Friedrich Händel
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/alcina/
+URL:https://www.liricocagliari.it/evento/alcina/
+END:VEVENT
+BEGIN:VEVENT
+UID:70b2222ed03b-202703122000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270312T200000
+DTEND;TZID=Europe/Rome:20270312T220000
+SUMMARY:Alcina – Georg Friedrich Händel
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/alcina/
+URL:https://www.liricocagliari.it/evento/alcina/
+END:VEVENT
+BEGIN:VEVENT
+UID:70b2222ed03b-202703131900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270313T190000
+DTEND;TZID=Europe/Rome:20270313T210000
+SUMMARY:Alcina – Georg Friedrich Händel
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/alcina/
+URL:https://www.liricocagliari.it/evento/alcina/
+END:VEVENT
+BEGIN:VEVENT
+UID:70b2222ed03b-202703141700@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270314T170000
+DTEND;TZID=Europe/Rome:20270314T190000
+SUMMARY:Alcina – Georg Friedrich Händel
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/alcina/
+URL:https://www.liricocagliari.it/evento/alcina/
+END:VEVENT
+BEGIN:VEVENT
+UID:7b6d6f0b2824@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+TRANSP:TRANSPARENT
+SUMMARY:Abbi Pazienza di Pierluca Mariti
+LOCATION:Teatro Doglio\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://boxofficesardegna.it/it/abbi
+ -pazienza-di-pierluca-mariti
+URL:https://boxofficesardegna.it/it/abbi-pazienza-di-pierluca-mariti
+END:VEVENT
+BEGIN:VEVENT
+UID:fb222af27737-202703192000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270319T200000
+DTEND;TZID=Europe/Rome:20270319T220000
+SUMMARY:Beethoven 5 / Mahler 5 / Battistoni
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/beethoven-5
+ -mahler-5-battistoni/
+URL:https://www.liricocagliari.it/evento/beethoven-5-mahler-5-battistoni/
+END:VEVENT
+BEGIN:VEVENT
+UID:fb222af27737-202703201900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270320T190000
+DTEND;TZID=Europe/Rome:20270320T210000
+SUMMARY:Beethoven 5 / Mahler 5 / Battistoni
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/beethoven-5
+ -mahler-5-battistoni/
+URL:https://www.liricocagliari.it/evento/beethoven-5-mahler-5-battistoni/
+END:VEVENT
+BEGIN:VEVENT
+UID:62c33d65a76c@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:Fabio Concato - Altro di Me
+LOCATION:Auditorium del Conservatorio di musica di Cagliari\, Cagliari
+DESCRIPTION:Musica – https://iltaccodibacco.it/sardegna/eventi/336094.h
+ tml
+URL:https://iltaccodibacco.it/sardegna/eventi/336094.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a242af77dd8b@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:L’Ape Maia – Il Musical
+LOCATION:Teatro Doglio\, Cagliari
+DESCRIPTION:Musical – https://boxofficesardegna.it/it/l-ape-maia-il-mus
+ ical
+URL:https://boxofficesardegna.it/it/l-ape-maia-il-musical
+END:VEVENT
+BEGIN:VEVENT
+UID:68d963e6c026-202703242000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270324T200000
+DTEND;TZID=Europe/Rome:20270324T220000
+SUMMARY:Matthäus-Passion / Currentzis
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/matthaus-pa
+ ssion-currentzis/
+URL:https://www.liricocagliari.it/evento/matthaus-passion-currentzis/
+END:VEVENT
+BEGIN:VEVENT
+UID:b4ff407acce3@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+TRANSP:TRANSPARENT
+SUMMARY:PFM - On the Road again
+LOCATION:Auditorium del Conservatorio\, Cagliari
+DESCRIPTION:Musica – https://boxofficesardegna.it/it/pfm-on-the-road-ag
+ ain
+URL:https://boxofficesardegna.it/it/pfm-on-the-road-again
+END:VEVENT
+BEGIN:VEVENT
+UID:85e635019e48@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+TRANSP:TRANSPARENT
+SUMMARY:Nanowar Of Steel
+LOCATION:CUEVAROCK\, Quartucciu
+DESCRIPTION:Musica – https://boxofficesardegna.it/it/nanowar-of-steel
+URL:https://boxofficesardegna.it/it/nanowar-of-steel
+END:VEVENT
+BEGIN:VEVENT
+UID:489c0a6ddf8c-202704041100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270404T110000
+DTEND;TZID=Europe/Rome:20270404T130000
+SUMMARY:Parliamo d’opera: Die Zauberflöte – incontro d'approfondimen
+ to
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Incontri – https://www.liricocagliari.it/evento/parliamo-do
+ pera-die-zauberflote/
+URL:https://www.liricocagliari.it/evento/parliamo-dopera-die-zauberflote/
+END:VEVENT
+BEGIN:VEVENT
+UID:3207f5aec9f8-202704042100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270404T210000
+DTEND;TZID=Europe/Rome:20270404T230000
+SUMMARY:Ruggero De I Timidi - Timidissimo Me
+LOCATION:Teatro Si' e Boi Selargius\, Selargius
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/329078.html
+URL:https://iltaccodibacco.it/sardegna/eventi/329078.html
+END:VEVENT
+BEGIN:VEVENT
+UID:4fbc94ab944c@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+TRANSP:TRANSPARENT
+SUMMARY:i MUSICI DI GUCCINI : Libera Nos Domine
+LOCATION:Auditorium del Conservatorio\, Cagliari
+DESCRIPTION:Musica – https://boxofficesardegna.it/it/i-musici-di-guccin
+ i-libera-nos-domine
+URL:https://boxofficesardegna.it/it/i-musici-di-guccini-libera-nos-domine
+END:VEVENT
+BEGIN:VEVENT
+UID:a48cd684362e@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+TRANSP:TRANSPARENT
+SUMMARY:ABBATIME – Tribute Show
+LOCATION:Teatro Doglio\, Cagliari
+DESCRIPTION:Musica – https://boxofficesardegna.it/it/abbatime-tribute-s
+ how
+URL:https://boxofficesardegna.it/it/abbatime-tribute-show
+END:VEVENT
+BEGIN:VEVENT
+UID:b3ad9e6a199e-202704092000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270409T200000
+DTEND;TZID=Europe/Rome:20270409T220000
+SUMMARY:Die Zauberflöte – Wolfgang Amadeus Mozart
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/die-zauberflot
+ e/
+URL:https://www.liricocagliari.it/evento/die-zauberflote/
+END:VEVENT
+BEGIN:VEVENT
+UID:b3ad9e6a199e-202704101900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270410T190000
+DTEND;TZID=Europe/Rome:20270410T210000
+SUMMARY:Die Zauberflöte – Wolfgang Amadeus Mozart
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/die-zauberflot
+ e/
+URL:https://www.liricocagliari.it/evento/die-zauberflote/
+END:VEVENT
+BEGIN:VEVENT
+UID:b3ad9e6a199e-202704111700@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270411T170000
+DTEND;TZID=Europe/Rome:20270411T190000
+SUMMARY:Die Zauberflöte – Wolfgang Amadeus Mozart
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/die-zauberflot
+ e/
+URL:https://www.liricocagliari.it/evento/die-zauberflote/
+END:VEVENT
+BEGIN:VEVENT
+UID:b3ad9e6a199e-202704132000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270413T200000
+DTEND;TZID=Europe/Rome:20270413T220000
+SUMMARY:Die Zauberflöte – Wolfgang Amadeus Mozart
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/die-zauberflot
+ e/
+URL:https://www.liricocagliari.it/evento/die-zauberflote/
+END:VEVENT
+BEGIN:VEVENT
+UID:b3ad9e6a199e-202704142000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270414T200000
+DTEND;TZID=Europe/Rome:20270414T220000
+SUMMARY:Die Zauberflöte – Wolfgang Amadeus Mozart
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/die-zauberflot
+ e/
+URL:https://www.liricocagliari.it/evento/die-zauberflote/
+END:VEVENT
+BEGIN:VEVENT
+UID:b3ad9e6a199e-202704151900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270415T190000
+DTEND;TZID=Europe/Rome:20270415T210000
+SUMMARY:Die Zauberflöte – Wolfgang Amadeus Mozart
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/die-zauberflot
+ e/
+URL:https://www.liricocagliari.it/evento/die-zauberflote/
+END:VEVENT
+BEGIN:VEVENT
+UID:b3ad9e6a199e-202704162000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270416T200000
+DTEND;TZID=Europe/Rome:20270416T220000
+SUMMARY:Die Zauberflöte – Wolfgang Amadeus Mozart
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/die-zauberflot
+ e/
+URL:https://www.liricocagliari.it/evento/die-zauberflote/
+END:VEVENT
+BEGIN:VEVENT
+UID:b3ad9e6a199e-202704171900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270417T190000
+DTEND;TZID=Europe/Rome:20270417T210000
+SUMMARY:Die Zauberflöte – Wolfgang Amadeus Mozart
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/die-zauberflot
+ e/
+URL:https://www.liricocagliari.it/evento/die-zauberflote/
+END:VEVENT
+BEGIN:VEVENT
+UID:bae34864f8ed@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+TRANSP:TRANSPARENT
+SUMMARY:Daniele Gattano -MINIMI SISTEMI E POCO ALTRO
+LOCATION:Teatro Doglio\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://boxofficesardegna.it/it/dani
+ ele-gattano-minimi-sistemi-e-poco-altro
+URL:https://boxofficesardegna.it/it/daniele-gattano-minimi-sistemi-e-poco
+ -altro
+END:VEVENT
+BEGIN:VEVENT
+UID:1d25c28d2e68-202704102100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270410T210000
+DTEND;TZID=Europe/Rome:20270410T230000
+SUMMARY:Sigfrido Ranucci - DIARIO DI UN TRAPEZISTA
+LOCATION:Auditorium del Conservatorio\, Cagliari
+DESCRIPTION:Teatro – https://boxofficesardegna.it/it/sigfrido-ranucci-d
+ iario-di-un-trapezista-1
+URL:https://boxofficesardegna.it/it/sigfrido-ranucci-diario-di-un-trapezi
+ sta-1
+END:VEVENT
+BEGIN:VEVENT
+UID:39629ea275c6@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+TRANSP:TRANSPARENT
+SUMMARY:ROBERTO VECCHIONI - Ancora sogni
+LOCATION:Teatro Lirico\, Cagliari
+DESCRIPTION:Musica – https://boxofficesardegna.it/it/roberto-vecchioni-
+ ancora-sogni
+URL:https://boxofficesardegna.it/it/roberto-vecchioni-ancora-sogni
+END:VEVENT
+BEGIN:VEVENT
+UID:51ad11be6817-202704272000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270427T200000
+DTEND;TZID=Europe/Rome:20270427T220000
+SUMMARY:Carmen – Compañía Antonio Gades
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/car
+ men/
+URL:https://www.liricocagliari.it/evento/carmen/
+END:VEVENT
+BEGIN:VEVENT
+UID:51ad11be6817-202704282000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270428T200000
+DTEND;TZID=Europe/Rome:20270428T220000
+SUMMARY:Carmen – Compañía Antonio Gades
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/car
+ men/
+URL:https://www.liricocagliari.it/evento/carmen/
+END:VEVENT
+BEGIN:VEVENT
+UID:51ad11be6817-202704292000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270429T200000
+DTEND;TZID=Europe/Rome:20270429T220000
+SUMMARY:Carmen – Compañía Antonio Gades
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/car
+ men/
+URL:https://www.liricocagliari.it/evento/carmen/
+END:VEVENT
+BEGIN:VEVENT
+UID:773098629ccf@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+TRANSP:TRANSPARENT
+SUMMARY:Daniele Silvestri
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Musica – https://iltaccodibacco.it/sardegna/eventi/336108.h
+ tml
+URL:https://iltaccodibacco.it/sardegna/eventi/336108.html
+END:VEVENT
+BEGIN:VEVENT
+UID:214399da1b09@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270501
+TRANSP:TRANSPARENT
+SUMMARY:Angelo Duro - Chiedo scusa a tutti
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/336127.html
+URL:https://iltaccodibacco.it/sardegna/eventi/336127.html
+END:VEVENT
+BEGIN:VEVENT
+UID:279a04dc6ab4-202705042100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270504T210000
+DTEND;TZID=Europe/Rome:20270504T230000
+SUMMARY:Ubaldo Pantani - Inimitabile
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/330973.html
+URL:https://iltaccodibacco.it/sardegna/eventi/330973.html
+END:VEVENT
+BEGIN:VEVENT
+UID:3e4b2a46068e-202705052000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270505T200000
+DTEND;TZID=Europe/Rome:20270505T220000
+SUMMARY:Duo Dallagnese / Virtuosismo a 4 mani
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/duo-dallagn
+ ese-virtuosismo-a-4-mani/
+URL:https://www.liricocagliari.it/evento/duo-dallagnese-virtuosismo-a-4-m
+ ani/
+END:VEVENT
+BEGIN:VEVENT
+UID:235ea15c1e86-202705161100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270516T110000
+DTEND;TZID=Europe/Rome:20270516T130000
+SUMMARY:Parliamo d’opera: Maria Stuarda – incontro d'approfondimento
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Incontri – https://www.liricocagliari.it/evento/parliamo-do
+ pera-maria-stuarda/
+URL:https://www.liricocagliari.it/evento/parliamo-dopera-maria-stuarda/
+END:VEVENT
+BEGIN:VEVENT
+UID:b97b91156251-202705192000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270519T200000
+DTEND;TZID=Europe/Rome:20270519T220000
+SUMMARY:Maria Stuarda – Gaetano Donizetti
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/maria-stuarda/
+URL:https://www.liricocagliari.it/evento/maria-stuarda/
+END:VEVENT
+BEGIN:VEVENT
+UID:b97b91156251-202705201900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270520T190000
+DTEND;TZID=Europe/Rome:20270520T210000
+SUMMARY:Maria Stuarda – Gaetano Donizetti
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/maria-stuarda/
+URL:https://www.liricocagliari.it/evento/maria-stuarda/
+END:VEVENT
+BEGIN:VEVENT
+UID:b97b91156251-202705212000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270521T200000
+DTEND;TZID=Europe/Rome:20270521T220000
+SUMMARY:Maria Stuarda – Gaetano Donizetti
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/maria-stuarda/
+URL:https://www.liricocagliari.it/evento/maria-stuarda/
+END:VEVENT
+BEGIN:VEVENT
+UID:b97b91156251-202705221900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270522T190000
+DTEND;TZID=Europe/Rome:20270522T210000
+SUMMARY:Maria Stuarda – Gaetano Donizetti
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/maria-stuarda/
+URL:https://www.liricocagliari.it/evento/maria-stuarda/
+END:VEVENT
+BEGIN:VEVENT
+UID:b97b91156251-202705231700@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270523T170000
+DTEND;TZID=Europe/Rome:20270523T190000
+SUMMARY:Maria Stuarda – Gaetano Donizetti
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/maria-stuarda/
+URL:https://www.liricocagliari.it/evento/maria-stuarda/
+END:VEVENT
+BEGIN:VEVENT
+UID:49c4902121a6-202705252100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270525T210000
+DTEND;TZID=Europe/Rome:20270525T230000
+SUMMARY:Katia Follesa - No Vabbe' Mi Adoro
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/335343.html
+URL:https://iltaccodibacco.it/sardegna/eventi/335343.html
+END:VEVENT
+BEGIN:VEVENT
+UID:157b8ebe4ef6-202705282000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270528T200000
+DTEND;TZID=Europe/Rome:20270528T220000
+SUMMARY:Bach / Mozart / Sarasate / Milenkovich
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/bach-mozart
+ -sarasate-milenkovich/
+URL:https://www.liricocagliari.it/evento/bach-mozart-sarasate-milenkovich
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:157b8ebe4ef6-202705291900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270529T190000
+DTEND;TZID=Europe/Rome:20270529T210000
+SUMMARY:Bach / Mozart / Sarasate / Milenkovich
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/bach-mozart
+ -sarasate-milenkovich/
+URL:https://www.liricocagliari.it/evento/bach-mozart-sarasate-milenkovich
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:a1b04076f8a9@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+TRANSP:TRANSPARENT
+SUMMARY:Eleazaro Rossi - KAMIKAZE
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/335344.html
+URL:https://iltaccodibacco.it/sardegna/eventi/335344.html
+END:VEVENT
+BEGIN:VEVENT
+UID:c46d6588d182-202705301700@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270530T170000
+DTEND;TZID=Europe/Rome:20270530T190000
+SUMMARY:Giuseppe Ninno Citofonare casa Imbarazzi
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/335345.html
+URL:https://iltaccodibacco.it/sardegna/eventi/335345.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ceae2ff43a25-202706042000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270604T200000
+DTEND;TZID=Europe/Rome:20270604T220000
+SUMMARY:Cenerentola – Les Ballets de Monte Carlo
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/cen
+ erentola/
+URL:https://www.liricocagliari.it/evento/cenerentola/
+END:VEVENT
+BEGIN:VEVENT
+UID:ceae2ff43a25-202706051900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270605T190000
+DTEND;TZID=Europe/Rome:20270605T210000
+SUMMARY:Cenerentola – Les Ballets de Monte Carlo
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/cen
+ erentola/
+URL:https://www.liricocagliari.it/evento/cenerentola/
+END:VEVENT
+BEGIN:VEVENT
+UID:ceae2ff43a25-202706061700@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270606T170000
+DTEND;TZID=Europe/Rome:20270606T190000
+SUMMARY:Cenerentola – Les Ballets de Monte Carlo
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/cen
+ erentola/
+URL:https://www.liricocagliari.it/evento/cenerentola/
+END:VEVENT
+BEGIN:VEVENT
+UID:58e99ae0de61-202706112000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270611T200000
+DTEND;TZID=Europe/Rome:20270611T220000
+SUMMARY:Beethoven / Liszt / Abel / Armellini
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/beethoven-l
+ iszt-abel-armellini/
+URL:https://www.liricocagliari.it/evento/beethoven-liszt-abel-armellini/
+END:VEVENT
+BEGIN:VEVENT
+UID:58e99ae0de61-202706121900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270612T190000
+DTEND;TZID=Europe/Rome:20270612T210000
+SUMMARY:Beethoven / Liszt / Abel / Armellini
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/beethoven-l
+ iszt-abel-armellini/
+URL:https://www.liricocagliari.it/evento/beethoven-liszt-abel-armellini/
+END:VEVENT
+BEGIN:VEVENT
+UID:1136c52521ce-202706182000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270618T200000
+DTEND;TZID=Europe/Rome:20270618T220000
+SUMMARY:Alpensinfonie / Bignamini
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/alpensinfon
+ ie-bignamini/
+URL:https://www.liricocagliari.it/evento/alpensinfonie-bignamini/
+END:VEVENT
+BEGIN:VEVENT
+UID:1136c52521ce-202706191900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270619T190000
+DTEND;TZID=Europe/Rome:20270619T210000
+SUMMARY:Alpensinfonie / Bignamini
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/alpensinfon
+ ie-bignamini/
+URL:https://www.liricocagliari.it/evento/alpensinfonie-bignamini/
+END:VEVENT
+BEGIN:VEVENT
+UID:fd41821d84c5-202709182000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270918T200000
+DTEND;TZID=Europe/Rome:20270918T220000
+SUMMARY:Cecilia Bartoli / Les Musiciens du Prince
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/cecilia-bar
+ toli-les-musiciens-du-prince/
+URL:https://www.liricocagliari.it/evento/cecilia-bartoli-les-musiciens-du
+ -prince/
+END:VEVENT
+BEGIN:VEVENT
+UID:549cad303d4a-202709261100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270926T110000
+DTEND;TZID=Europe/Rome:20270926T130000
+SUMMARY:Parliamo d’opera: La bohème – incontro d'approfondimento
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Incontri – https://www.liricocagliari.it/evento/parliamo-do
+ pera-la-boheme/
+URL:https://www.liricocagliari.it/evento/parliamo-dopera-la-boheme/
+END:VEVENT
+BEGIN:VEVENT
+UID:5739e5a78d4a-202709282000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270928T200000
+DTEND;TZID=Europe/Rome:20270928T220000
+SUMMARY:La bohème – Giacomo Puccini
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/la-boheme/
+URL:https://www.liricocagliari.it/evento/la-boheme/
+END:VEVENT
+BEGIN:VEVENT
+UID:5739e5a78d4a-202709292000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270929T200000
+DTEND;TZID=Europe/Rome:20270929T220000
+SUMMARY:La bohème – Giacomo Puccini
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/la-boheme/
+URL:https://www.liricocagliari.it/evento/la-boheme/
+END:VEVENT
+BEGIN:VEVENT
+UID:5739e5a78d4a-202709301900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270930T190000
+DTEND;TZID=Europe/Rome:20270930T210000
+SUMMARY:La bohème – Giacomo Puccini
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/la-boheme/
+URL:https://www.liricocagliari.it/evento/la-boheme/
+END:VEVENT
+BEGIN:VEVENT
+UID:5739e5a78d4a-202710012000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271001T200000
+DTEND;TZID=Europe/Rome:20271001T220000
+SUMMARY:La bohème – Giacomo Puccini
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/la-boheme/
+URL:https://www.liricocagliari.it/evento/la-boheme/
+END:VEVENT
+BEGIN:VEVENT
+UID:5739e5a78d4a-202710021900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271002T190000
+DTEND;TZID=Europe/Rome:20271002T210000
+SUMMARY:La bohème – Giacomo Puccini
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/la-boheme/
+URL:https://www.liricocagliari.it/evento/la-boheme/
+END:VEVENT
+BEGIN:VEVENT
+UID:5739e5a78d4a-202710031700@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271003T170000
+DTEND;TZID=Europe/Rome:20271003T190000
+SUMMARY:La bohème – Giacomo Puccini
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/la-boheme/
+URL:https://www.liricocagliari.it/evento/la-boheme/
+END:VEVENT
+BEGIN:VEVENT
+UID:0f33ed70fef1-202710082000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271008T200000
+DTEND;TZID=Europe/Rome:20271008T220000
+SUMMARY:Missa solemnis / Steinberg
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/missa-solem
+ nis-steinberg/
+URL:https://www.liricocagliari.it/evento/missa-solemnis-steinberg/
+END:VEVENT
+BEGIN:VEVENT
+UID:0f33ed70fef1-202710091900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271009T190000
+DTEND;TZID=Europe/Rome:20271009T210000
+SUMMARY:Missa solemnis / Steinberg
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/missa-solem
+ nis-steinberg/
+URL:https://www.liricocagliari.it/evento/missa-solemnis-steinberg/
+END:VEVENT
+BEGIN:VEVENT
+UID:d56204c87788-202710241100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271024T110000
+DTEND;TZID=Europe/Rome:20271024T130000
+SUMMARY:Parliamo d’opera: Candide – incontro d'approfondimento
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Incontri – https://www.liricocagliari.it/evento/parliamo-do
+ pera-candide/
+URL:https://www.liricocagliari.it/evento/parliamo-dopera-candide/
+END:VEVENT
+BEGIN:VEVENT
+UID:fbb446f05180-202710272000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271027T200000
+DTEND;TZID=Europe/Rome:20271027T220000
+SUMMARY:Candide – Leonard Bernstein
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/candide/
+URL:https://www.liricocagliari.it/evento/candide/
+END:VEVENT
+BEGIN:VEVENT
+UID:fbb446f05180-202710281900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271028T190000
+DTEND;TZID=Europe/Rome:20271028T210000
+SUMMARY:Candide – Leonard Bernstein
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/candide/
+URL:https://www.liricocagliari.it/evento/candide/
+END:VEVENT
+BEGIN:VEVENT
+UID:fbb446f05180-202710292000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271029T200000
+DTEND;TZID=Europe/Rome:20271029T220000
+SUMMARY:Candide – Leonard Bernstein
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/candide/
+URL:https://www.liricocagliari.it/evento/candide/
+END:VEVENT
+BEGIN:VEVENT
+UID:fbb446f05180-202711022000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271102T200000
+DTEND;TZID=Europe/Rome:20271102T220000
+SUMMARY:Candide – Leonard Bernstein
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/candide/
+URL:https://www.liricocagliari.it/evento/candide/
+END:VEVENT
+BEGIN:VEVENT
+UID:fbb446f05180-202711032000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271103T200000
+DTEND;TZID=Europe/Rome:20271103T220000
+SUMMARY:Candide – Leonard Bernstein
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/candide/
+URL:https://www.liricocagliari.it/evento/candide/
+END:VEVENT
+BEGIN:VEVENT
+UID:59a43795ae78-202711112000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271111T200000
+DTEND;TZID=Europe/Rome:20271111T220000
+SUMMARY:Café Müller / La sagra della Primavera – Tanztheater Wupperta
+ l Pina Bausch
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/caf
+ e-muller-la-sagra-della-primavera/
+URL:https://www.liricocagliari.it/evento/cafe-muller-la-sagra-della-prima
+ vera/
+END:VEVENT
+BEGIN:VEVENT
+UID:59a43795ae78-202711122000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271112T200000
+DTEND;TZID=Europe/Rome:20271112T220000
+SUMMARY:Café Müller / La sagra della Primavera – Tanztheater Wupperta
+ l Pina Bausch
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/caf
+ e-muller-la-sagra-della-primavera/
+URL:https://www.liricocagliari.it/evento/cafe-muller-la-sagra-della-prima
+ vera/
+END:VEVENT
+BEGIN:VEVENT
+UID:59a43795ae78-202711131900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271113T190000
+DTEND;TZID=Europe/Rome:20271113T210000
+SUMMARY:Café Müller / La sagra della Primavera – Tanztheater Wupperta
+ l Pina Bausch
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/caf
+ e-muller-la-sagra-della-primavera/
+URL:https://www.liricocagliari.it/evento/cafe-muller-la-sagra-della-prima
+ vera/
+END:VEVENT
+BEGIN:VEVENT
+UID:59a43795ae78-202711141700@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271114T170000
+DTEND;TZID=Europe/Rome:20271114T190000
+SUMMARY:Café Müller / La sagra della Primavera – Tanztheater Wupperta
+ l Pina Bausch
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/caf
+ e-muller-la-sagra-della-primavera/
+URL:https://www.liricocagliari.it/evento/cafe-muller-la-sagra-della-prima
+ vera/
+END:VEVENT
+BEGIN:VEVENT
+UID:77dee20cac91-202711172000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271117T200000
+DTEND;TZID=Europe/Rome:20271117T220000
+SUMMARY:Mnozil Brass
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Classica – https://www.liricocagliari.it/evento/mnozil-bras
+ s/
+URL:https://www.liricocagliari.it/evento/mnozil-brass/
+END:VEVENT
+BEGIN:VEVENT
+UID:52b957663790-202712121100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271212T110000
+DTEND;TZID=Europe/Rome:20271212T130000
+SUMMARY:Parliamo d’opera: Falstaff – incontro d'approfondimento
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Incontri – https://www.liricocagliari.it/evento/parliamo-do
+ pera-falstaff/
+URL:https://www.liricocagliari.it/evento/parliamo-dopera-falstaff/
+END:VEVENT
+BEGIN:VEVENT
+UID:d217b184e3db-202712152000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271215T200000
+DTEND;TZID=Europe/Rome:20271215T220000
+SUMMARY:Falstaff – Giuseppe Verdi
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/falstaff/
+URL:https://www.liricocagliari.it/evento/falstaff/
+END:VEVENT
+BEGIN:VEVENT
+UID:d217b184e3db-202712161900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271216T190000
+DTEND;TZID=Europe/Rome:20271216T210000
+SUMMARY:Falstaff – Giuseppe Verdi
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/falstaff/
+URL:https://www.liricocagliari.it/evento/falstaff/
+END:VEVENT
+BEGIN:VEVENT
+UID:d217b184e3db-202712172000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271217T200000
+DTEND;TZID=Europe/Rome:20271217T220000
+SUMMARY:Falstaff – Giuseppe Verdi
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/falstaff/
+URL:https://www.liricocagliari.it/evento/falstaff/
+END:VEVENT
+BEGIN:VEVENT
+UID:d217b184e3db-202712181900@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271218T190000
+DTEND;TZID=Europe/Rome:20271218T210000
+SUMMARY:Falstaff – Giuseppe Verdi
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/falstaff/
+URL:https://www.liricocagliari.it/evento/falstaff/
+END:VEVENT
+BEGIN:VEVENT
+UID:d217b184e3db-202712191700@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271219T170000
+DTEND;TZID=Europe/Rome:20271219T190000
+SUMMARY:Falstaff – Giuseppe Verdi
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Opera – https://www.liricocagliari.it/evento/falstaff/
+URL:https://www.liricocagliari.it/evento/falstaff/
+END:VEVENT
+BEGIN:VEVENT
+UID:120170b6e423-202712232000@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271223T200000
+DTEND;TZID=Europe/Rome:20271223T220000
+SUMMARY:Giselle – Balletto del Teatro Nazionale Serbo
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/gis
+ elle/
+URL:https://www.liricocagliari.it/evento/giselle/
+END:VEVENT
+BEGIN:VEVENT
+UID:120170b6e423-202712241600@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271224T160000
+DTEND;TZID=Europe/Rome:20271224T180000
+SUMMARY:Giselle – Balletto del Teatro Nazionale Serbo
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/gis
+ elle/
+URL:https://www.liricocagliari.it/evento/giselle/
+END:VEVENT
+BEGIN:VEVENT
+UID:120170b6e423-202712261700@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20271226T170000
+DTEND;TZID=Europe/Rome:20271226T190000
+SUMMARY:Giselle – Balletto del Teatro Nazionale Serbo
+LOCATION:Teatro Lirico di Cagliari\, Cagliari
+DESCRIPTION:Danza e balletto – https://www.liricocagliari.it/evento/gis
+ elle/
+URL:https://www.liricocagliari.it/evento/giselle/
+END:VEVENT
+END:VCALENDAR

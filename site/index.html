@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Sipario</title>
+<meta name="claude:search" content="Calendario degli spettacoli dal vivo per città: balletto, opera, concerti, teatro, musical, stand-up comedy, più mostre e feste. Si sceglie la città, si filtra per genere, giorno o periodo di viaggio, si salvano i preferiti e si aggiungono le date al calendario. Un palcoscenico con sipario rosso mostra il prossimo spettacolo, sotto c'è il cartellone mese per mese. Simile a un'agenda eventi o a un what's on.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#7d0f22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23220a12'/%3E%3Cpath d='M0 0h15Q13 20 3 32H0zM32 0H17q2 20 12 32h3z' fill='%23b3162f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@600;700&family=Archivo:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a0a10);--ink:light-dark(#21090f,#fbeef0);--soft:light-dark(#6d4a52,#c9a5ad);--line:light-dark(#ead9dc,#43222c);--tint:light-dark(#fbeff1,#2a121a);
+--red:#a5132b;--act:light-dark(#a5132b,#ff8b9c);--stage:#220a12;--sky:#9bd9ea;--skyink:light-dark(#0b566a,#9bd9ea);--h:Antonio,"Arial Narrow",Impact,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+h1,h2,h3,p{margin:0}
+.scroll{overflow-x:auto;scrollbar-width:none}.scroll::-webkit-scrollbar{display:none}
+header{background:var(--red);color:#fff}
+header .w{display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap;padding-block:10px}
+h1{font:700 30px/1 var(--h)}
+nav{display:flex;gap:4px;flex:1}
+nav button{flex:none;background:none;border:0;min-height:44px;padding:0 14px;color:#fff;font-weight:600;border-radius:22px}
+nav button[aria-pressed=true]{background:#fff;color:var(--red)}
+#stage{position:relative;background:var(--stage);color:#fff;overflow:hidden}
+#stage>svg{position:absolute;inset:0;width:100%;height:100%}
+#stage .w{position:relative;min-height:clamp(330px,44vw,430px);display:grid;align-content:center;justify-items:center;text-align:center;padding-block:44px 64px}
+#stage .in{max-width:min(620px,66vw);display:grid;gap:12px;justify-items:center}
+#stage h2{font:700 clamp(32px,5.4vw,52px)/1.05 var(--h);text-wrap:balance;overflow-wrap:anywhere}
+#stage p{font-size:17px;text-wrap:balance}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:22px;background:var(--sky);color:#062b36;font-weight:700;text-decoration:none}
+#tools{padding-block:22px 6px;display:grid;gap:14px}
+#days{display:flex;gap:3px;padding-block:3px}
+#days button{flex:1 0 40px;height:92px;border:0;border-radius:8px;background:none;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;padding:4px 0;font-size:13px;line-height:1.15;color:var(--soft)}
+#days i{display:block;width:22px;border-radius:3px 3px 0 0;background:var(--red)}
+#days b{color:var(--ink);font-size:15px}
+#days .we b{color:var(--act)}
+#days button:hover{background:var(--tint)}
+#days button[aria-pressed=true]{background:var(--sky)}#days button[aria-pressed=true] *{color:#062b36}#days button[aria-pressed=true]{color:#062b36}
+#view{gap:26px}#view button{border:0;background:none;padding:0;min-height:44px;font:700 28px/1.1 var(--h);color:var(--soft);border-bottom:4px solid transparent}#view span{font:500 15px Archivo,sans-serif}#view button[aria-pressed=true]{color:var(--ink);border-color:var(--act)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip{min-height:44px;padding:0 15px;border:1.5px solid var(--line);border-radius:22px;background:none;font-weight:500;flex:none}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input[type=search],input[type=date]{min-height:44px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);padding:0 16px;font-size:16px}
+input[type=search]{flex:1 1 260px}
+#trip{gap:8px 14px}#trip[hidden]{display:none}#trip label{display:flex;gap:8px;align-items:center}
+#count{color:var(--soft);padding-top:6px}
+#list h2{font:700 34px/1.05 var(--h);padding:34px 0 10px}#list h2::first-letter{text-transform:uppercase}
+#list ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+#list li{display:grid;grid-template-columns:132px minmax(0,1fr) auto;gap:4px 22px;padding:16px 0;border-bottom:1px solid var(--line);align-items:center}
+.d{font:700 26px/1.1 var(--h)}.d small{display:block;font:500 14px/1.35 Archivo,sans-serif;color:var(--soft)}
+h3{font-size:19px;line-height:1.25;font-weight:700;overflow-wrap:anywhere}
+h3 a{color:inherit;text-decoration:none}h3 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.m{color:var(--soft);font-size:15px}.m b{color:var(--ink);font-weight:600}
+.tag{color:var(--skyink);font-weight:700}.out{color:var(--act);font-weight:700}
+details.s summary{cursor:pointer;color:var(--soft);font-size:15px;padding:6px 0}
+details.s p{font-size:15px;padding:2px 0}details.s a{color:var(--act)}
+.a{display:flex;gap:4px}
+.ic{width:44px;height:44px;border-radius:50%;border:0;background:none;display:grid;place-items:center;color:var(--soft)}
+.ic:hover{background:var(--tint);color:var(--act)}.ic svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.ic[aria-pressed=true]{color:var(--act)}.ic[aria-pressed=true] svg{fill:currentColor}
+.none{padding:48px 0;font-size:17px;max-width:56ch}.none button{margin-top:16px}
+footer{background:var(--red);color:#fff;margin-top:64px;padding-block:44px}
+footer .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:36px}
+footer h2{font:700 26px/1.1 var(--h);margin-bottom:12px}footer a{color:#fff}footer p+p{margin-top:10px}
+footer ul{list-style:none;padding:0;margin:0}footer li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid #c9485b;font-size:15px}
+footer .row{margin-top:14px}footer .chip{border-color:#fff;color:#fff;display:inline-flex;align-items:center;text-decoration:none}
+@media(max-width:640px){#list li{grid-template-columns:minmax(0,1fr) auto}.d{grid-column:1;display:flex;gap:10px;align-items:baseline;font-size:22px}.a{grid-column:2;grid-row:1}.t{grid-column:1/-1}#stage .in{max-width:70vw}#days button{flex-basis:42px}nav{flex-basis:100%;margin-inline:-10px}}
+</style>
+</head>
+<body>
+<header><div class="w"><h1>Sipario</h1><nav id="cities" class="scroll" aria-label="Città"></nav></div></header>
+<section id="stage" aria-label="Prossimo spettacolo">
+<svg viewBox="0 0 1200 430" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="v"><stop offset="0" stop-color="#8e0f25"/><stop offset=".45" stop-color="#c41d38"/><stop offset="1" stop-color="#6d0a1b"/></linearGradient><linearGradient id="l" x2="0" y2="1"><stop offset="0" stop-color="#7a3044"/><stop offset="1" stop-color="#3a1420"/></linearGradient></defs>
+<path d="M480 0h240l270 372H210z" fill="url(#l)" opacity=".55"/><path d="M0 366h1200v64H0z" fill="#4a1c25"/><ellipse cx="600" cy="378" rx="390" ry="26" fill="#8b4a57"/><path d="M0 408h1200v22H0z" fill="#160509"/>
+<g id="cl"></g><g id="cr"></g><g id="val"></g></svg>
+<div class="w"><div class="in" id="next"><p>Sto aprendo il cartellone…</p></div></div>
+</section>
+<main class="w">
+<section id="tools" aria-label="Filtri">
+<div id="days" class="scroll" aria-label="Spettacoli nei prossimi 30 giorni"></div>
+<div class="row" id="view" role="group" aria-label="Cosa vedere"></div>
+<div class="row" id="when"></div>
+<div class="row" id="trip" hidden><label for="from">Dal <input type="date" id="from"></label><label for="to">al <input type="date" id="to"></label><span id="tripnote" class="m"></span></div>
+<div class="row" id="genres"></div>
+<div class="row"><input type="search" id="q" placeholder="Titolo, artista o teatro" aria-label="Cerca"><button class="chip" id="fav" aria-pressed="false">Preferiti</button><button class="chip" id="new" aria-pressed="false">Novità</button></div>
+<p id="count" role="status"></p>
+</section>
+<section id="list" aria-label="Cartellone"></section>
+</main>
+<footer><div class="w">
+<div><h2>Aggiornamento</h2><p id="upd"></p><p>Orari e disponibilità possono cambiare: prima di partire controlla sul sito del teatro.</p></div>
+<div><h2>Fonti</h2><ul id="src"></ul></div>
+<div id="own" hidden><h2>Restare aggiornati</h2><p>Abbonati al calendario: le nuove date compaiono da sole sul telefono.</p><div class="row" id="feeds"></div><p><a id="add">Aggiungi una città</a></p><p><a id="radar">Scegli gli artisti da segnalare per primi nell'email</a></p></div>
+</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const G={danza:'Danza e balletto',opera:'Opera',classica:'Classica',comicita:'Stand-up e comicità',teatro:'Teatro',musical:'Musical',musica:'Concerti',famiglie:'Famiglie',incontro:'Incontri',mostre:'Mostre',feste:'Feste e mercatini'};
+const LONG=['mostre','feste'],V=[['show','Spettacoli'],['expo','Mostre e feste']];
+const W=[['all','Tutto'],['today','Oggi'],['we','Weekend'],['30','30 giorni'],['trip','Le mie date']];
+const KEY='sipario:v1',DEF={view:'show',city:'',when:'all',day:'',genres:[],q:'',fav:false,new:false,favs:[],trips:{}};
+let S={...DEF},D=null;
+try{S={...DEF,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const url=u=>/^https:\/\//.test(u||'')?u:'#';
+const dt=s=>{const[y,m,d]=s.slice(0,10).split('-').map(Number);return new Date(y,m-1,d)};
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const plus=(s,n)=>{const d=dt(s);d.setDate(d.getDate()+n);return iso(d)};
+const f=(s,o)=>dt(s).toLocaleDateString('it-IT',o);
+const tzOf=id=>D.cities.find(c=>c.id===id)?.tz||'Europe/Rome';
+const today=()=>new Date().toLocaleDateString('sv-SE',{timeZone:tzOf(S.city)});
+const nowIn=id=>new Date().toLocaleString('sv-SE',{timeZone:tzOf(id)}).replace(' ','T').slice(0,16);
+// Repliche note: contano i giorni esatti. Altrimenti vale il periodo.
+const onIn=(e,a,b)=>e.sessions.length>0&&(e.start===e.end||new Set(e.sessions.map(s=>s.slice(0,10))).size>1)?e.sessions.some(s=>s.slice(0,10)>=a&&s.slice(0,10)<=b):e.start<=b&&e.end>=a;
+const live=e=>{const n=nowIn(e.city);return e.end>n.slice(0,10)||(e.end===n.slice(0,10)&&(!e.sessions.length||e.sessions.at(-1)>=n))};
+const range=()=>{const t=today();if(S.day)return[S.day,S.day];if(S.when==='today')return[t,t];if(S.when==='30')return[t,plus(t,30)];
+ if(S.when==='we'){const w=dt(t).getDay(),fri=w===0?-2:w===6?-1:5-w;const a=plus(t,fri);return[a<t?t:a,plus(t,fri+2)]}
+ if(S.when==='trip'){const r=S.trips[S.city]||{};return[r.from||t,r.to||'9999-12-31']}return[t,'9999-12-31']};
+const base=()=>D.events.filter(e=>(!S.city||e.city===S.city)&&live(e));
+const isNew=e=>e.added&&e.added>=plus(today(),-7);
+const fits=e=>(!S.genres.length||S.genres.includes(e.genre))&&(!S.fav||S.favs.includes(e.id))&&(!S.new||isNew(e))&&S.q.toLowerCase().split(/\s+/).every(w=>[e.title,e.venue,e.place,G[e.genre]].join(' ').toLowerCase().includes(w));
+const span=e=>{if(e.start===e.end)return f(e.start,{day:'numeric',month:'short'});const a=dt(e.start),b=dt(e.end);return a.getMonth()===b.getMonth()&&a.getFullYear()===b.getFullYear()?`${a.getDate()}–${f(e.end,{day:'numeric',month:'short'})}`:`${f(e.start,{day:'numeric',month:'short'})} – ${f(e.end,{day:'numeric',month:'short'})}`};
+const coming=e=>{const n=nowIn(e.city);return e.sessions.filter(s=>s>=n)};
+const sub=e=>{const c=coming(e);if(e.start===e.end)return f(e.start,{weekday:'long'})+(c[0]?', ore '+c[0].slice(11):'');return c.length>1?c.length+' repliche':c.length?'ultima: '+f(c[0],{weekday:'short',day:'numeric'})+' ore '+c[0].slice(11):'più date'};
+const cal=(e,s)=>{const c=s=>s.replace(/[-:]/g,'');let d;if(s){const t=new Date(s+':00Z');t.setUTCHours(t.getUTCHours()+2);d=c(s)+'00/'+c(t.toISOString().slice(0,19))}else d=c(e.start)+'/'+c(plus(e.end,1));
+ return'https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:e.title,dates:d,location:[e.venue,e.place].filter(Boolean).join(', '),details:e.links[0].url,ctz:tzOf(e.city)})};
+const chip=(k,v,on)=>`<button class="chip" data-k="${esc(k)}" aria-pressed="${on}">${esc(v)}</button>`;
+const city=id=>D.cities.find(c=>c.id===id)?.name||'';
+const left=e=>Math.round((dt(e.end)-dt(today()))/864e5);
+const expo=e=>{const n=left(e);return e.start>today()?[span(e),'']:['fino al '+f(e.end,{day:'numeric',month:'short'}),n===0?'ultimo giorno':n===1?'chiude domani':n<=14?`chiude tra ${n} giorni`:'']};
+const row=e=>{const L=LONG.includes(e.genre)&&e.start!==e.end,[big,small]=L?expo(e):[span(e),sub(e)];const c=coming(e),fav=S.favs.includes(e.id),multi=c.length>1,more=multi||e.links.length>1;
+return`<li><div class="d">${esc(big)}<small>${esc(small)}</small></div><div class="t"><h3><a href="${esc(url(e.links[0].url))}" target="_blank" rel="noopener">${esc(e.title)}</a></h3>
+<p class="m"><b>${esc(e.venue)}</b>${e.place&&!e.venue.toLowerCase().includes(e.place.toLowerCase())?', '+esc(e.place):''} · ${esc(G[e.genre]||e.genre)}${S.city?'':' · '+esc(city(e.city))}${e.status?' · <span class="out">Esaurito</span>':''}${isNew(e)?' · <span class="tag">Nuovo</span>':''}</p>
+${more?`<details class="s"><summary>${multi?'Tutte le repliche':'Altre fonti'}</summary>${multi?c.map(s=>`<p>${esc(f(s,{weekday:'long',day:'numeric',month:'long'}))}, ore ${esc(s.slice(11))} · <a href="${esc(cal(e,s))}" target="_blank" rel="noopener">al calendario</a></p>`).join(''):''}${e.links.length>1?`<p>${e.links.map(l=>`<a href="${esc(url(l.url))}" target="_blank" rel="noopener">${esc(l.name)}</a>`).join(' · ')}</p>`:''}</details>`:''}</div>
+<div class="a">${e.tickets&&!e.status?`<a class="ic" href="${esc(url(e.tickets))}" target="_blank" rel="noopener" aria-label="Biglietti per ${esc(e.title)}" title="Biglietti"><svg viewBox="0 0 24 24"><path d="M3 7h18v3.5a1.7 1.7 0 000 3.4V17H3v-3.1a1.7 1.7 0 000-3.4zM14 7v10"/></svg></a>`:''}
+<a class="ic" href="${esc(cal(e,c[0]))}" target="_blank" rel="noopener" aria-label="Aggiungi ${esc(e.title)} a Google Calendar" title="Google Calendar"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M12 12.500v5M9.500 15h5"/></svg></a>
+<button class="ic" data-fav="${esc(e.id)}" aria-pressed="${fav}" aria-label="${fav?'Togli dai':'Aggiungi ai'} preferiti: ${esc(e.title)}" title="Preferito"><svg viewBox="0 0 24 24"><path d="M12 3.500l2.600 5.400 5.900.8-4.300 4.100 1 5.900L12 16.900l-5.200 2.800 1-5.900L3.500 9.700l5.900-.8z"/></svg></button></div></li>`};
+const pressed=()=>document.activeElement?.dataset?.k!==undefined?[document.activeElement.parentElement?.id,document.activeElement.dataset.k]:null;
+function draw(){const foc=pressed(),t=today(),B=base(),[a,b]=range();
+$('cities').innerHTML=[...D.cities.map(c=>[c.id,c.name]),['','Tutte']].map(([k,v])=>`<button data-k="${esc(k)}" aria-pressed="${S.city===k}">${esc(v)}</button>`).join('');
+// Sul palco solo date certe: una rassegna in corso senza giorni noti va in scena solo se non c'è altro.
+const sure=B.filter(e=>e.genre!=='incontro'&&!LONG.includes(e.genre)&&(coming(e).length||e.start>=t));
+const nx=(sure.length?sure:B.filter(e=>!LONG.includes(e.genre))).map(e=>({e,s:coming(e)[0]||(e.start<t?t:e.start)})).sort((x,y)=>x.s.slice(0,10)<y.s.slice(0,10)?-1:x.s.slice(0,10)>y.s.slice(0,10)?1:(y.e.watch-x.e.watch)||(y.e.sessions.length>0)-(x.e.sessions.length>0))[0];
+$('next').innerHTML=nx?`<p>${nx.s.slice(0,10)===t?'Oggi in scena':nx.s.slice(0,10)===plus(t,1)?'Domani in scena':'Prossimo in scena'}${S.city?' a '+esc(city(S.city)):''}</p><h2>${esc(nx.e.title.split(/ [–|•-] /)[0])}</h2><p>${esc(nx.e.venue)}<br>${esc(f(nx.s,{weekday:'long',day:'numeric',month:'long'}))}${nx.s.length>10?', ore '+esc(nx.s.slice(11,16)):''}</p><a class="go" href="${esc(url(nx.e.links[0].url))}" target="_blank" rel="noopener">Vedi lo spettacolo</a>`:'<h2>Nessuno spettacolo in programma</h2>';
+// Ricerca, preferiti e novità guardano dappertutto; altrimenti vale la vista scelta.
+const VB=S.fav||S.new||S.q?B:B.filter(e=>LONG.includes(e.genre)===(S.view==='expo')),F=VB.filter(fits),days=[...Array(31)].map((_,i)=>plus(t,i)),n=days.map(d=>F.filter(e=>onIn(e,d,d)).length),mx=Math.max(4,...n);
+$('days').innerHTML=days.map((d,i)=>`<button data-k="${d}" class="${[0,6].includes(dt(d).getDay())?'we':''}" aria-pressed="${S.day===d}" aria-label="${esc(f(d,{weekday:'long',day:'numeric',month:'long'}))}: ${n[i]}"><i style="height:${n[i]/mx*40}px"></i><b>${dt(d).getDate()}</b><span>${esc(i===0||dt(d).getDate()===1?f(d,{month:'short'}):f(d,{weekday:'short'}))}</span></button>`).join('');
+$('view').innerHTML=V.map(([k,v])=>`<button data-k="${k}" aria-pressed="${S.view===k}">${v} <span>${B.filter(e=>LONG.includes(e.genre)===(k==='expo')).length}</span></button>`).join('');
+$('when').innerHTML=W.map(([k,v])=>chip(k,v,!S.day&&S.when===k)).join('')+(S.day?chip('day',f(S.day,{weekday:'short',day:'numeric',month:'short'})+' ×',true):'');
+$('trip').hidden=S.day||S.when!=='trip';const r=S.trips[S.city]||{};for(const k of['from','to'])if(document.activeElement!==$(k))$(k).value=r[k]||'';$('tripnote').textContent=S.city?'Ricordate per '+city(S.city):'';
+const have=Object.keys(G).filter(g=>VB.some(e=>e.genre===g)||S.genres.includes(g));
+$('genres').innerHTML=have.map(g=>chip(g,G[g],S.genres.includes(g))).join('');
+$('fav').setAttribute('aria-pressed',S.fav);$('new').setAttribute('aria-pressed',S.new);if(document.activeElement!==$('q'))$('q').value=S.q;
+const L=F.filter(e=>onIn(e,a,b)),by=new Map();
+if(S.view==='expo')L.sort((x,y)=>(x.start>t)-(y.start>t)||(x.start>t?(x.start<y.start?-1:1):(x.end<y.end?-1:1)));
+for(const e of L){const first=e.start<t?t:e.start,k=e.start<=t&&LONG.includes(e.genre)&&e.end>t?'Aperte ora':e.start<t?'In corso':f(first,{month:'long',year:'numeric'});by.set(k,[...(by.get(k)||[]),e])}
+$('count').textContent=L.length===1?'1 risultato':L.length+' risultati';
+const open=S.fav||S.new||S.q||S.genres.length||S.day||S.when!=='all';
+$('list').innerHTML=L.length?[...by].map(([k,v])=>`<h2>${esc(k)}</h2><ul>${v.map(row).join('')}</ul>`).join(''):`<div class="none"><p>${S.fav&&!S.favs.length?'Non hai ancora preferiti. Tocca la stella accanto a uno spettacolo per ritrovarlo qui.':S.new&&!B.some(isNew)?'Nessuna novità negli ultimi 7 giorni. Gli spettacoli appena annunciati compariranno qui.':'Niente in programma con questi filtri.'}</p>${open?'<button class="chip" id="reset">Togli i filtri</button>':''}</div>`;
+if(foc)document.querySelector(`#${foc[0]} [data-k="${CSS.escape(foc[1])}"]`)?.focus({preventScroll:true});save()}
+function foot(){const old=(Date.now()-new Date(D.updated))/36e5;
+$('upd').textContent='Ultima raccolta: '+new Date(D.updated).toLocaleString('it-IT',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+(old>50?'. I dati hanno più di due giorni.':'.');
+const m=new Map();for(const s of D.sources){const o=m.get(s.name)||{n:0,ok:true,url:s.url};o.n+=s.count;o.ok&&=s.ok;m.set(s.name,o)}
+$('src').innerHTML=[...m].map(([k,o])=>`<li><a href="${esc(url(o.url))}" target="_blank" rel="noopener">${esc(k)}</a><span>${o.ok?o.n+' date':'non risponde, dati precedenti'}</span></li>`).join('');
+// Feed e modulo città esistono solo sulla versione GitHub Pages
+const h=location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i);if(h){const repo=`https://github.com/${h[1]}/${location.pathname.split('/')[1]}`,root=location.host+location.pathname.replace(/[^/]*$/,'');
+$('own').hidden=false;$('add').href=repo+'/actions/workflows/add-city.yml';$('radar').href=repo+'/edit/main/cities.json';
+$('feeds').innerHTML=D.cities.map(c=>`<a class="chip" href="webcal://${esc(root)}feeds/${esc(c.id)}.ics">${esc(c.name)}</a><a class="chip" href="webcal://${esc(root)}feeds/${esc(c.id)}-comicita.ics">${esc(c.name)}, solo stand-up</a><a class="chip" href="webcal://${esc(root)}feeds/${esc(c.id)}-mostre.ics">${esc(c.name)}, mostre</a>`).join('')}}
+const on=(id,fn)=>$(id).addEventListener('click',ev=>{const b=ev.target.closest('[data-k]');if(b){fn(b.dataset.k);draw()}});
+on('cities',k=>{S.city=k;S.day='';S.genres=[];history.replaceState(null,'','#'+(k||'tutte'))});
+on('days',k=>S.day=S.day===k?'':k);on('when',k=>{S.day='';if(k!=='day')S.when=k});
+on('view',k=>{S.view=k;S.genres=[];S.day=''});on('genres',k=>S.genres=S.genres.includes(k)?S.genres.filter(g=>g!==k):[...S.genres,k]);
+for(const k of['fav','new'])$(k).addEventListener('click',()=>{S[k]=!S[k];draw()});
+$('q').addEventListener('input',ev=>{S.q=ev.target.value.trim();draw()});
+for(const k of['from','to'])$(k).addEventListener('change',ev=>{S.trips[S.city]={...S.trips[S.city],[k]:ev.target.value};draw()});
+$('list').addEventListener('click',ev=>{const b=ev.target.closest('[data-fav]');if(b){const i=b.dataset.fav;S.favs=S.favs.includes(i)?S.favs.filter(x=>x!==i):[...S.favs,i];
+ if(S.fav)draw();else{b.setAttribute('aria-pressed',S.favs.includes(i));save()}}
+ if(ev.target.id==='reset'){Object.assign(S,{when:'all',day:'',genres:[],q:'',fav:false,new:false});$('q').value='';draw()}});
+const hash=()=>{const h=location.hash.slice(1);if(h==='tutte')S.city='';else if(D.cities.some(c=>c.id===h))S.city=h;else return false;return true};
+addEventListener('hashchange',()=>{if(D&&hash())draw()});
+// Velluto: pieghe del sipario
+const fold=(x,w,b)=>`<path d="M${x} 0h${w}Q${x+w*1.05} 220 ${x+w*b} 412h${-w}Q${x+w*.05} 220 ${x} 0z" fill="url(#v)"/>`;
+$('cl').innerHTML=[0,1,2,3,4].map(i=>fold(i*44-20,46,1-i*.17)).join('');$('cr').innerHTML=`<g transform="translate(1200) scale(-1 1)">${$('cl').innerHTML}</g>`;
+$('val').innerHTML=[...Array(10)].map((_,i)=>`<path d="M${i*120} 0h120v26q-60 46-120 0z" fill="url(#v)"/><path d="M${i*120} 26q60 46 120 0" fill="none" stroke="#f0b7c0" stroke-width="3"/>`).join('');
+fetch('data/events.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;if(!hash()&&(S.city===''&&!localStorageHas()||S.city&&!d.cities.some(c=>c.id===S.city)))S.city=d.cities[0].id;S.day='';draw();foot()})
+.catch(()=>{$('next').innerHTML='<h2>Cartellone non disponibile</h2><p>Controlla la connessione e ricarica la pagina.</p>'});
+function localStorageHas(){try{return!!localStorage.getItem(KEY)}catch{return false}}
+}
+</script>
+</body>
+</html>

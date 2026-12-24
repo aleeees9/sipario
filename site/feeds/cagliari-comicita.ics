@@ -1,0 +1,227 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sipario//IT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Stand-up a Cagliari
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3449998c3844@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:LERCIO A TEATRO - Campidarte
+LOCATION:Agriturismo Campidarte\, Ussana
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.it/e/bigliett
+ i-lercio-a-teatro-campidarte-2006407516894
+URL:https://www.eventbrite.it/e/biglietti-lercio-a-teatro-campidarte-2006
+ 407516894
+END:VEVENT
+BEGIN:VEVENT
+UID:47cdd6e33b06-202701122100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270112T210000
+DTEND;TZID=Europe/Rome:20270112T230000
+SUMMARY:Panpers - Terapia di coppia
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/332146.html
+URL:https://iltaccodibacco.it/sardegna/eventi/332146.html
+END:VEVENT
+BEGIN:VEVENT
+UID:6929681e4307@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+SUMMARY:Cerca di diventare bravo - Sandro Cappai
+LOCATION:Agriturismo Campidarte\, Ussana
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.it/e/bigliett
+ i-cerca-di-diventare-bravo-sandro-cappai-2007205478619
+URL:https://www.eventbrite.it/e/biglietti-cerca-di-diventare-bravo-sandro
+ -cappai-2007205478619
+END:VEVENT
+BEGIN:VEVENT
+UID:02bc92ded229-202702012100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270201T210000
+DTEND;TZID=Europe/Rome:20270201T230000
+SUMMARY:Ale e Franz - Capitol'Ho
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/335340.html
+URL:https://iltaccodibacco.it/sardegna/eventi/335340.html
+END:VEVENT
+BEGIN:VEVENT
+UID:4e619702a496@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:Galattica di Alice Mangione
+LOCATION:Teatro Doglio\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://boxofficesardegna.it/it/gala
+ ttica-di-alice-mangione
+URL:https://boxofficesardegna.it/it/galattica-di-alice-mangione
+END:VEVENT
+BEGIN:VEVENT
+UID:e0e35176c42d@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+TRANSP:TRANSPARENT
+SUMMARY:Luca Ravenna
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/335341.html
+URL:https://iltaccodibacco.it/sardegna/eventi/335341.html
+END:VEVENT
+BEGIN:VEVENT
+UID:c0f0417ea57f-202702222100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270222T210000
+DTEND;TZID=Europe/Rome:20270222T230000
+SUMMARY:Tiziano La Bella - In buona fede
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/336081.html
+URL:https://iltaccodibacco.it/sardegna/eventi/336081.html
+END:VEVENT
+BEGIN:VEVENT
+UID:5f5a789cfad1@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+TRANSP:TRANSPARENT
+SUMMARY:the biggest Problem in the world • Victor Patrascan in Cagliari
+LOCATION:EXMA - Centro Comunale d'Arte e Cultura\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.co.uk/e/the-b
+ iggest-problem-in-the-world-victor-patrascan-in-cagliari-tickets-2005639
+ 637145
+URL:https://www.eventbrite.co.uk/e/the-biggest-problem-in-the-world-victo
+ r-patrascan-in-cagliari-tickets-2005639637145
+END:VEVENT
+BEGIN:VEVENT
+UID:e6a3ce9919a5@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+TRANSP:TRANSPARENT
+SUMMARY:Federica Camba e Gianluca Scintilla Fubelli - Io Marte\, tu Merco
+ le R-Evolution
+LOCATION:Teatro Doglio\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/337477.html
+URL:https://iltaccodibacco.it/sardegna/eventi/337477.html
+END:VEVENT
+BEGIN:VEVENT
+UID:7b6d6f0b2824@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+TRANSP:TRANSPARENT
+SUMMARY:Abbi Pazienza di Pierluca Mariti
+LOCATION:Teatro Doglio\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://boxofficesardegna.it/it/abbi
+ -pazienza-di-pierluca-mariti
+URL:https://boxofficesardegna.it/it/abbi-pazienza-di-pierluca-mariti
+END:VEVENT
+BEGIN:VEVENT
+UID:3207f5aec9f8-202704042100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270404T210000
+DTEND;TZID=Europe/Rome:20270404T230000
+SUMMARY:Ruggero De I Timidi - Timidissimo Me
+LOCATION:Teatro Si' e Boi Selargius\, Selargius
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/329078.html
+URL:https://iltaccodibacco.it/sardegna/eventi/329078.html
+END:VEVENT
+BEGIN:VEVENT
+UID:bae34864f8ed@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+TRANSP:TRANSPARENT
+SUMMARY:Daniele Gattano -MINIMI SISTEMI E POCO ALTRO
+LOCATION:Teatro Doglio\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://boxofficesardegna.it/it/dani
+ ele-gattano-minimi-sistemi-e-poco-altro
+URL:https://boxofficesardegna.it/it/daniele-gattano-minimi-sistemi-e-poco
+ -altro
+END:VEVENT
+BEGIN:VEVENT
+UID:214399da1b09@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270501
+TRANSP:TRANSPARENT
+SUMMARY:Angelo Duro - Chiedo scusa a tutti
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/336127.html
+URL:https://iltaccodibacco.it/sardegna/eventi/336127.html
+END:VEVENT
+BEGIN:VEVENT
+UID:279a04dc6ab4-202705042100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270504T210000
+DTEND;TZID=Europe/Rome:20270504T230000
+SUMMARY:Ubaldo Pantani - Inimitabile
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/330973.html
+URL:https://iltaccodibacco.it/sardegna/eventi/330973.html
+END:VEVENT
+BEGIN:VEVENT
+UID:49c4902121a6-202705252100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270525T210000
+DTEND;TZID=Europe/Rome:20270525T230000
+SUMMARY:Katia Follesa - No Vabbe' Mi Adoro
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/335343.html
+URL:https://iltaccodibacco.it/sardegna/eventi/335343.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a1b04076f8a9@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+TRANSP:TRANSPARENT
+SUMMARY:Eleazaro Rossi - KAMIKAZE
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/335344.html
+URL:https://iltaccodibacco.it/sardegna/eventi/335344.html
+END:VEVENT
+BEGIN:VEVENT
+UID:c46d6588d182-202705301700@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270530T170000
+DTEND;TZID=Europe/Rome:20270530T190000
+SUMMARY:Giuseppe Ninno Citofonare casa Imbarazzi
+LOCATION:Teatro Massimo\, Cagliari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/335345.html
+URL:https://iltaccodibacco.it/sardegna/eventi/335345.html
+END:VEVENT
+END:VCALENDAR

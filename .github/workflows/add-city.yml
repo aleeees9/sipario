@@ -1,0 +1,38 @@
+name: Aggiungi una città
+on:
+  workflow_dispatch:
+    inputs:
+      city:
+        description: "Città (es. Bologna)"
+        required: true
+      country:
+        description: "Paese"
+        type: choice
+        options: [IT, GB, FR, ES, DE, IE, PT, NL]
+        default: IT
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - env:
+          CITY: ${{ inputs.city }}
+          COUNTRY: ${{ inputs.country }}
+        run: python -m collector.add_city
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Aggiungi una città"
+          git pull --rebase origin main
+          git push
+  refresh:
+    needs: add
+    uses: ./.github/workflows/update.yml

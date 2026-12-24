@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sipario//IT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Mostre e feste a Cagliari
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d0c129f2a1cf@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:Oltre il confine
+LOCATION:Galleria Comunale d’Arte\, Cagliari
+DESCRIPTION:Mostre – https://sistemamuseale.museicivicicagliari.it/oltr
+ e-il-confine/
+URL:https://sistemamuseale.museicivicicagliari.it/oltre-il-confine/
+END:VEVENT
+BEGIN:VEVENT
+UID:661a40627e5a@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261225
+TRANSP:TRANSPARENT
+SUMMARY:Emergency apre il Negozio di Natale a Cagliari
+LOCATION:Cagliari\, Cagliari
+DESCRIPTION:Feste e mercatini – https://sardegnaeventi24.it/eventi/emer
+ gency-apre-il-negozio-di-natale-a-cagliari/
+URL:https://sardegnaeventi24.it/eventi/emergency-apre-il-negozio-di-natal
+ e-a-cagliari/
+END:VEVENT
+BEGIN:VEVENT
+UID:d7d6281d29c1@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261225
+TRANSP:TRANSPARENT
+SUMMARY:Christmas is Coming 2026 - V Edizione
+LOCATION:Quartu Sant'Elena\, Quartu Sant'Elena
+DESCRIPTION:Feste e mercatini – https://sardegnaeventi24.it/eventi/chri
+ stmas-is-coming-2026-v-edizione/
+URL:https://sardegnaeventi24.it/eventi/christmas-is-coming-2026-v-edizion
+ e/
+END:VEVENT
+BEGIN:VEVENT
+UID:ee18d2bee9ff@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:Miles Davis 100 – Listen To This!
+LOCATION:Palazzo di Città\, Cagliari
+DESCRIPTION:Mostre – https://sistemamuseale.museicivicicagliari.it/mile
+ s-davis-100-listen-to-this/
+URL:https://sistemamuseale.museicivicicagliari.it/miles-davis-100-listen-
+ to-this/
+END:VEVENT
+BEGIN:VEVENT
+UID:5960deed9912@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:"OLTRE L'ORIZZONTE" - Viaggio nell'immaginario artistico - Mostra
+  collettiva d'arte contemporanea…
+LOCATION:Cagliari\, Cagliari
+DESCRIPTION:Mostre – https://sardegnaeventi24.it/eventi/oltre-lorizzont
+ e-viaggio-nellimmaginario-artistico-mostra-collettiva-darte-contemporane
+ a-alla-galleria-nova-karel/
+URL:https://sardegnaeventi24.it/eventi/oltre-lorizzonte-viaggio-nellimmag
+ inario-artistico-mostra-collettiva-darte-contemporanea-alla-galleria-nov
+ a-karel/
+END:VEVENT
+BEGIN:VEVENT
+UID:8c825db48980@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Mostra Archeologica Janas: Vivere Credere Morire Nella Sardegna P
+ reistorica
+LOCATION:Viale Armando Diaz\, 221\, Cagliari
+DESCRIPTION:Mostre – https://www.eventbrite.it/e/mostra-archeologica-ja
+ nas-vivere-credere-morire-nella-sardegna-preistorica-tickets-20051894767
+ 03
+URL:https://www.eventbrite.it/e/mostra-archeologica-janas-vivere-credere-
+ morire-nella-sardegna-preistorica-tickets-2005189476703
+END:VEVENT
+BEGIN:VEVENT
+UID:ef58cac02090@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:“EGIZIANI” Ovvero l'abito fa il monaco - Mostra fotografica d
+ i Nabil BOUTROS all'A.C. "Cornetto…
+LOCATION:Cagliari\, Cagliari
+DESCRIPTION:Mostre – https://sardegnaeventi24.it/eventi/egiziani-ovvero
+ -labito-fa-il-monaco-mostra-fotografica-di-nabil-boutros-alla-c-cornetto
+ -acustico-aps-di-cagliari/
+URL:https://sardegnaeventi24.it/eventi/egiziani-ovvero-labito-fa-il-monac
+ o-mostra-fotografica-di-nabil-boutros-alla-c-cornetto-acustico-aps-di-ca
+ gliari/
+END:VEVENT
+END:VCALENDAR

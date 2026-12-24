@@ -1,0 +1,363 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sipario//IT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Stand-up a Leeds
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:24fac26731da@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+TRANSP:TRANSPARENT
+SUMMARY:Next Stop Comedy at Cold Bath Brewing Co! - Harrogate\, England
+LOCATION:Cold Bath Brewing Co\, Harrogate
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.com/e/next-st
+ op-comedy-at-cold-bath-brewing-co-harrogate-england-tickets-200230491088
+ 9
+URL:https://www.eventbrite.com/e/next-stop-comedy-at-cold-bath-brewing-co
+ -harrogate-england-tickets-2002304910889
+END:VEVENT
+BEGIN:VEVENT
+UID:cd1ca1002c5b@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+TRANSP:TRANSPARENT
+SUMMARY:Horsforth Brew Ha Ha comedy night
+LOCATION:Horsforth Brewery\, Horsforth
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.com/e/horsfor
+ th-brew-ha-ha-comedy-night-tickets-1986854966690
+URL:https://www.eventbrite.com/e/horsforth-brew-ha-ha-comedy-night-ticket
+ s-1986854966690
+END:VEVENT
+BEGIN:VEVENT
+UID:7da51c9751a1@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:Stand-up Comedy Night Knaresborough - Adam Bloom
+LOCATION:Knaresborough Working Mens Club\, Knaresborough
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.co.uk/e/stand
+ -up-comedy-night-knaresborough-adam-bloom-tickets-2005797978749
+URL:https://www.eventbrite.co.uk/e/stand-up-comedy-night-knaresborough-ad
+ am-bloom-tickets-2005797978749
+END:VEVENT
+BEGIN:VEVENT
+UID:ce19c908113b@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+TRANSP:TRANSPARENT
+SUMMARY:Andy Zaltzman: The Certifiable History
+LOCATION:City Varieties Music Hall\, Leeds
+DESCRIPTION:Stand-up e comicità – https://leedsheritagetheatres.com/wh
+ ats-on/andy-zaltzman-2027/
+URL:https://leedsheritagetheatres.com/whats-on/andy-zaltzman-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:d8c9d4c6533c@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+TRANSP:TRANSPARENT
+SUMMARY:Pierre Novellie: Okay\, One More Then Bedtime
+LOCATION:City Varieties Music Hall\, Leeds
+DESCRIPTION:Stand-up e comicità – https://leedsheritagetheatres.com/wh
+ ats-on/pierre-novellie-2027/
+URL:https://leedsheritagetheatres.com/whats-on/pierre-novellie-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:c7aa4274bd1c@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:Arabs & Asians Stand-up Comedy Show Bradford
+LOCATION:Bradford Arts Centre\, Bradford
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.co.uk/e/arabs
+ -asians-stand-up-comedy-show-bradford-tickets-2004517748546
+URL:https://www.eventbrite.co.uk/e/arabs-asians-stand-up-comedy-show-brad
+ ford-tickets-2004517748546
+END:VEVENT
+BEGIN:VEVENT
+UID:2be82165b862@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:Larry Dean: Hellbent
+LOCATION:City Varieties Music Hall\, Leeds
+DESCRIPTION:Stand-up e comicità – https://leedsheritagetheatres.com/wh
+ ats-on/larry-dean-2026/
+URL:https://leedsheritagetheatres.com/whats-on/larry-dean-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:6601d45b082a@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:Will Mars: Life's A Joke - UK & Ireland Tour (Leeds)
+LOCATION:Left Bank Leeds\, Burley
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.co.uk/e/will-
+ mars-lifes-a-joke-uk-ireland-tour-leeds-tickets-2005106179559
+URL:https://www.eventbrite.co.uk/e/will-mars-lifes-a-joke-uk-ireland-tour
+ -leeds-tickets-2005106179559
+END:VEVENT
+BEGIN:VEVENT
+UID:eb83a38be735@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+TRANSP:TRANSPARENT
+SUMMARY:COBO : Comedy Shutdown - Leeds
+LOCATION:The Wardrobe\, Leeds
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.co.uk/e/cobo-
+ comedy-shutdown-leeds-tickets-2004375468984
+URL:https://www.eventbrite.co.uk/e/cobo-comedy-shutdown-leeds-tickets-200
+ 4375468984
+END:VEVENT
+BEGIN:VEVENT
+UID:50a662ab7e7e@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+TRANSP:TRANSPARENT
+SUMMARY:Double Trouble : Richard Blackwood & Tommy Sandhu – Leeds
+LOCATION:The Wardrobe\, Leeds
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.co.uk/e/doubl
+ e-trouble-richard-blackwood-tommy-sandhu-leeds-tickets-2004613957309
+URL:https://www.eventbrite.co.uk/e/double-trouble-richard-blackwood-tommy
+ -sandhu-leeds-tickets-2004613957309
+END:VEVENT
+BEGIN:VEVENT
+UID:a2dbd22b5459@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:Lucy Beaumont presents... Bad at Quiz Shows\, Good with Weirdos
+LOCATION:City Varieties Music Hall\, Leeds
+DESCRIPTION:Stand-up e comicità – https://leedsheritagetheatres.com/wh
+ ats-on/lucy-beaumont-2027/
+URL:https://leedsheritagetheatres.com/whats-on/lucy-beaumont-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:b613340f149a@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+TRANSP:TRANSPARENT
+SUMMARY:Chuckl. comedy club
+LOCATION:Leeds Playhouse\, Leeds
+DESCRIPTION:Stand-up e comicità – https://www.leedsplayhouse.org.uk/ev
+ ent/chuckl-comedy-club-2/
+URL:https://www.leedsplayhouse.org.uk/event/chuckl-comedy-club-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:8fc9b8534211@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+TRANSP:TRANSPARENT
+SUMMARY:Dima Watermelon: Fake European in Leeds
+LOCATION:The HiFi Club\, Leeds
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.de/e/dima-wat
+ ermelon-fake-european-in-leeds-tickets-2007438435399
+URL:https://www.eventbrite.de/e/dima-watermelon-fake-european-in-leeds-ti
+ ckets-2007438435399
+END:VEVENT
+BEGIN:VEVENT
+UID:2702a67c60ce@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:Henry Paker: Pencil Case
+LOCATION:Leeds Playhouse\, Leeds
+DESCRIPTION:Stand-up e comicità – https://www.leedsplayhouse.org.uk/ev
+ ent/henry-paker-pencil-case/
+URL:https://www.leedsplayhouse.org.uk/event/henry-paker-pencil-case/
+END:VEVENT
+BEGIN:VEVENT
+UID:5ca210e2897c@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+TRANSP:TRANSPARENT
+SUMMARY:Michael McIntyre: New Material
+LOCATION:City Varieties Music Hall\, Leeds
+DESCRIPTION:Stand-up e comicità – https://leedsheritagetheatres.com/wh
+ ats-on/michael-mcintyre-2027/
+URL:https://leedsheritagetheatres.com/whats-on/michael-mcintyre-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:417b0f8b740f@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+TRANSP:TRANSPARENT
+SUMMARY:The Stand-up Experience
+LOCATION:Wavio Room\, Leeds
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.co.uk/e/the-s
+ tand-up-experience-tickets-2005498952353
+URL:https://www.eventbrite.co.uk/e/the-stand-up-experience-tickets-200549
+ 8952353
+END:VEVENT
+BEGIN:VEVENT
+UID:b1efaf333df5@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:Keighley Comedy Corner 4
+LOCATION:The MAC\, Keighley
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.co.uk/e/keigh
+ ley-comedy-corner-4-tickets-2001688833184
+URL:https://www.eventbrite.co.uk/e/keighley-comedy-corner-4-tickets-20016
+ 88833184
+END:VEVENT
+BEGIN:VEVENT
+UID:78e6bb001939@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:Stand Up to Suicide
+LOCATION:Mapplewell & Staincross Village Hall Ltd\, Mapplewell
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.co.uk/e/stand
+ -up-to-suicide-tickets-1998549839369
+URL:https://www.eventbrite.co.uk/e/stand-up-to-suicide-tickets-1998549839
+ 369
+END:VEVENT
+BEGIN:VEVENT
+UID:b827120af52b@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+TRANSP:TRANSPARENT
+SUMMARY:The Stand-up Experience
+LOCATION:The Snug @ Hyde Park Book Club\, Leeds
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.co.uk/e/the-s
+ tand-up-experience-tickets-2002747968085
+URL:https://www.eventbrite.co.uk/e/the-stand-up-experience-tickets-200274
+ 7968085
+END:VEVENT
+BEGIN:VEVENT
+UID:922b4351e5d8@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+TRANSP:TRANSPARENT
+SUMMARY:Simon Evans is Staring at the Sun
+LOCATION:City Varieties Music Hall\, Leeds
+DESCRIPTION:Stand-up e comicità – https://leedsheritagetheatres.com/wh
+ ats-on/simon-evans-2027/
+URL:https://leedsheritagetheatres.com/whats-on/simon-evans-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:34e060ca0c8d@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+TRANSP:TRANSPARENT
+SUMMARY:Count Binface: Face of the Establishment
+LOCATION:City Varieties Music Hall\, Leeds
+DESCRIPTION:Stand-up e comicità – https://leedsheritagetheatres.com/wh
+ ats-on/count-binface-2027/
+URL:https://leedsheritagetheatres.com/whats-on/count-binface-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:488ab65c2ec3@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+TRANSP:TRANSPARENT
+SUMMARY:Keighley Comedy Corner 5 - An Evening With Sol Bernstein
+LOCATION:The MAC\, Keighley
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.co.uk/e/keigh
+ ley-comedy-corner-5-an-evening-with-sol-bernstein-tickets-2002519356301
+URL:https://www.eventbrite.co.uk/e/keighley-comedy-corner-5-an-evening-wi
+ th-sol-bernstein-tickets-2002519356301
+END:VEVENT
+BEGIN:VEVENT
+UID:18aef05addf6@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270912
+TRANSP:TRANSPARENT
+SUMMARY:Scott Bennett: Stuff
+LOCATION:City Varieties Music Hall\, Leeds
+DESCRIPTION:Stand-up e comicità – https://leedsheritagetheatres.com/wh
+ ats-on/scott-bennett-2027/
+URL:https://leedsheritagetheatres.com/whats-on/scott-bennett-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:c2fae942a562@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+TRANSP:TRANSPARENT
+SUMMARY:We Saw That: Don't Die on that Hill
+LOCATION:City Varieties Music Hall\, Leeds
+DESCRIPTION:Stand-up e comicità – https://leedsheritagetheatres.com/wh
+ ats-on/we-saw-that-2027/
+URL:https://leedsheritagetheatres.com/whats-on/we-saw-that-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:36a12b53e9bb@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:Scott Bennett: Blood Sugar Baby
+LOCATION:City Varieties Music Hall\, Leeds
+DESCRIPTION:Stand-up e comicità – https://leedsheritagetheatres.com/wh
+ ats-on/scott-bennett-oct-2027/
+URL:https://leedsheritagetheatres.com/whats-on/scott-bennett-oct-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:836eabf85174@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+TRANSP:TRANSPARENT
+SUMMARY:COBO : Comedy Shutdown Black History Month Special – Leeds
+LOCATION:The Wardrobe\, Leeds
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.co.uk/e/cobo-
+ comedy-shutdown-black-history-month-special-leeds-tickets-2005499544123
+URL:https://www.eventbrite.co.uk/e/cobo-comedy-shutdown-black-history-mon
+ th-special-leeds-tickets-2005499544123
+END:VEVENT
+BEGIN:VEVENT
+UID:e3979037a72c@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20280504
+DTEND;VALUE=DATE:20280505
+TRANSP:TRANSPARENT
+SUMMARY:George Lewis: It Goes By So Fast
+LOCATION:City Varieties Music Hall\, Leeds
+DESCRIPTION:Stand-up e comicità – https://leedsheritagetheatres.com/wh
+ ats-on/george-lewis-2028/
+URL:https://leedsheritagetheatres.com/whats-on/george-lewis-2028/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,147 @@
+{
+  "watch": [
+    "Schiaccianoci"
+  ],
+  "cities": [
+    {
+      "id": "cagliari",
+      "name": "Cagliari",
+      "country": "IT",
+      "tz": "Europe/Rome",
+      "lat": 39.2238,
+      "lon": 9.1217,
+      "radius_km": 45,
+      "sources": [
+        {
+          "type": "lirico"
+        },
+        {
+          "type": "jsonld",
+          "id": "massimo",
+          "name": "Teatro Massimo",
+          "url": "https://teatromassimocagliari.it/",
+          "official": true
+        },
+        {
+          "type": "taccodibacco",
+          "slug": "cagliari"
+        },
+        {
+          "type": "boxoffice",
+          "match": [
+            "cagliari",
+            "quartu",
+            "assemini",
+            "sinnai",
+            "selargius",
+            "monserrato",
+            "capoterra",
+            "pula"
+          ]
+        },
+        {
+          "type": "eventbrite",
+          "slug": "italy--cagliari"
+        },
+        {
+          "type": "musei_cagliari"
+        },
+        {
+          "type": "sardegnaeventi24",
+          "match": [
+            "cagliari",
+            "quartu",
+            "assemini",
+            "sinnai",
+            "selargius",
+            "monserrato",
+            "capoterra",
+            "pula",
+            "elmas",
+            "sestu",
+            "decimomannu",
+            "villasimius",
+            "dolianova"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sassari",
+      "name": "Sassari",
+      "country": "IT",
+      "tz": "Europe/Rome",
+      "lat": 40.7259,
+      "lon": 8.5557,
+      "radius_km": 45,
+      "sources": [
+        {
+          "type": "taccodibacco",
+          "slug": "sassari"
+        },
+        {
+          "type": "boxoffice",
+          "match": [
+            "sassari",
+            "alghero",
+            "porto torres",
+            "sorso",
+            "ozieri"
+          ]
+        },
+        {
+          "type": "eventbrite",
+          "slug": "italy--sassari"
+        },
+        {
+          "type": "sardegnaeventi24",
+          "match": [
+            "sassari",
+            "alghero",
+            "porto torres",
+            "sorso",
+            "ozieri",
+            "stintino",
+            "castelsardo",
+            "sennori",
+            "ploaghe",
+            "bosa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leeds",
+      "name": "Leeds",
+      "country": "GB",
+      "tz": "Europe/London",
+      "lat": 53.8008,
+      "lon": -1.5491,
+      "radius_km": 25,
+      "sources": [
+        {
+          "type": "leeds_heritage"
+        },
+        {
+          "type": "leeds_playhouse"
+        },
+        {
+          "type": "opera_north"
+        },
+        {
+          "type": "eventbrite",
+          "slug": "united-kingdom--leeds"
+        },
+        {
+          "type": "henry_moore"
+        },
+        {
+          "type": "hepworth"
+        },
+        {
+          "type": "ysp"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sipario//IT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Spettacoli a Sassari
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3f2df974177d@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Natale all'Opera
+LOCATION:Teatro Civico\, Alghero
+DESCRIPTION:Opera – https://boxofficesardegna.it/it/natale-all-opera
+URL:https://boxofficesardegna.it/it/natale-all-opera
+END:VEVENT
+BEGIN:VEVENT
+UID:b90a07dd78af@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:Orchestra Filarmonica Della Sardegna
+LOCATION:Tendostruttura Anfiteatro Ivan Graziani\, Alghero
+DESCRIPTION:Classica – https://www.eventbrite.it/e/orchestra-filarmonic
+ a-della-sardegna-tickets-2007753057442
+URL:https://www.eventbrite.it/e/orchestra-filarmonica-della-sardegna-tick
+ ets-2007753057442
+END:VEVENT
+BEGIN:VEVENT
+UID:d1cbf4528fe5@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:PREZIOSO DJ
+LOCATION:Tendostruttura Anfiteatro Ivan Graziani\, Alghero
+DESCRIPTION:Musica – https://www.eventbrite.it/e/prezioso-dj-tickets-20
+ 07754778590
+URL:https://www.eventbrite.it/e/prezioso-dj-tickets-2007754778590
+END:VEVENT
+BEGIN:VEVENT
+UID:b5a4f8380826@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+TRANSP:TRANSPARENT
+SUMMARY:NOISE DJ
+LOCATION:Tendostruttura Anfiteatro Ivan Graziani\, Alghero
+DESCRIPTION:Musica – https://www.eventbrite.it/e/noise-dj-tickets-20077
+ 56265036
+URL:https://www.eventbrite.it/e/noise-dj-tickets-2007756265036
+END:VEVENT
+BEGIN:VEVENT
+UID:bd3e630693a8@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:Pino E Gli Anticorpi
+LOCATION:Tendostruttura Anfiteatro Ivan Graziani\, Alghero
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.it/e/pino-e-g
+ li-anticorpi-tickets-2007756480681
+URL:https://www.eventbrite.it/e/pino-e-gli-anticorpi-tickets-200775648068
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:b61f218fd6fc@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:Queen In Rock
+LOCATION:Tendostruttura Anfiteatro Ivan Graziani\, Alghero
+DESCRIPTION:Musica – https://www.eventbrite.it/e/queen-in-rock-tickets-
+ 2007757666227
+URL:https://www.eventbrite.it/e/queen-in-rock-tickets-2007757666227
+END:VEVENT
+BEGIN:VEVENT
+UID:a53d613579f3@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:Anistema Litfiba Tribut Band
+LOCATION:Tendostruttura Anfiteatro Ivan Graziani\, Alghero
+DESCRIPTION:Musica – https://www.eventbrite.it/e/anistema-litfiba-tribu
+ t-band-tickets-2007757938040
+URL:https://www.eventbrite.it/e/anistema-litfiba-tribut-band-tickets-2007
+ 757938040
+END:VEVENT
+BEGIN:VEVENT
+UID:650dc26ec29d@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:BENITO URGU
+LOCATION:Tendostruttura Anfiteatro Ivan Graziani\, Alghero
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.it/e/benito-u
+ rgu-tickets-2007757461615
+URL:https://www.eventbrite.it/e/benito-urgu-tickets-2007757461615
+END:VEVENT
+BEGIN:VEVENT
+UID:2c3f797a2728@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:Concerto Lumen tributo a Lucio Dalla
+LOCATION:Palazzo Civico\, Sassari
+DESCRIPTION:Musica – https://boxofficesardegna.it/it/concerto-lumen-tri
+ buto-a-lucio-dalla
+URL:https://boxofficesardegna.it/it/concerto-lumen-tributo-a-lucio-dalla
+END:VEVENT
+BEGIN:VEVENT
+UID:2085c57f5102-202701132100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270113T210000
+DTEND;TZID=Europe/Rome:20270113T230000
+SUMMARY:Panpers - Terapia di coppia
+LOCATION:Teatro Comunale\, Sassari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/332145.html
+URL:https://iltaccodibacco.it/sardegna/eventi/332145.html
+END:VEVENT
+BEGIN:VEVENT
+UID:9b661cac6167@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+TRANSP:TRANSPARENT
+SUMMARY:Ale e Franz - Capitol'Ho
+LOCATION:Teatro Comunale\, Sassari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/339973.html
+URL:https://iltaccodibacco.it/sardegna/eventi/339973.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e15ab791c8ba@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+TRANSP:TRANSPARENT
+SUMMARY:Luca Tramatzu A.I. Apparenza e Ignoranza
+LOCATION:Palazzo Civico\, Sassari
+DESCRIPTION:Stand-up e comicità – https://boxofficesardegna.it/it/luca
+ -tramatzu-a-i-apparenza-e-ignoranza
+URL:https://boxofficesardegna.it/it/luca-tramatzu-a-i-apparenza-e-ignoran
+ za
+END:VEVENT
+BEGIN:VEVENT
+UID:c028633657dd@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+TRANSP:TRANSPARENT
+SUMMARY:Tosca
+LOCATION:Teatro Politeama Verdi\, Sassari
+DESCRIPTION:Musica – https://iltaccodibacco.it/sardegna/eventi/336072.h
+ tml
+URL:https://iltaccodibacco.it/sardegna/eventi/336072.html
+END:VEVENT
+BEGIN:VEVENT
+UID:6adee99a6eb7@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+TRANSP:TRANSPARENT
+SUMMARY:Luca Ravenna
+LOCATION:Teatro Comunale\, Sassari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/340030.html
+URL:https://iltaccodibacco.it/sardegna/eventi/340030.html
+END:VEVENT
+BEGIN:VEVENT
+UID:464634935691-202702162100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270216T210000
+DTEND;TZID=Europe/Rome:20270216T230000
+SUMMARY:Fuorigregge Tour - Matteo Gracis
+LOCATION:Teatro Civico Sassari\, Sassari
+DESCRIPTION:Teatro – https://iltaccodibacco.it/sardegna/eventi/331838.h
+ tml
+URL:https://iltaccodibacco.it/sardegna/eventi/331838.html
+END:VEVENT
+BEGIN:VEVENT
+UID:811490385175-202702192030@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270219T203000
+DTEND;TZID=Europe/Rome:20270219T223000
+SUMMARY:Gianrico Carofiglio
+LOCATION:Teatro Comunale\, Sassari
+DESCRIPTION:Teatro – https://iltaccodibacco.it/sardegna/eventi/332185.h
+ tml
+URL:https://iltaccodibacco.it/sardegna/eventi/332185.html
+END:VEVENT
+BEGIN:VEVENT
+UID:26b54c001920@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+TRANSP:TRANSPARENT
+SUMMARY:Tiziano La Bella - In buona fede
+LOCATION:Palazzo di Citta' Sassari\, Sassari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/339059.html
+URL:https://iltaccodibacco.it/sardegna/eventi/339059.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f2cacda43381@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:EDOARDO LEO in Ti racconto una storia
+LOCATION:Nuovo Teatro Comunale\, Sassari
+DESCRIPTION:Teatro – https://boxofficesardegna.it/it/edoardo-leo-in-ti-
+ racconto-una-storia
+URL:https://boxofficesardegna.it/it/edoardo-leo-in-ti-racconto-una-storia
+END:VEVENT
+BEGIN:VEVENT
+UID:57881796d820@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+TRANSP:TRANSPARENT
+SUMMARY:Casa Abis - Ancora in 2
+LOCATION:Teatro Politeama Verdi\, Sassari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/340105.html
+URL:https://iltaccodibacco.it/sardegna/eventi/340105.html
+END:VEVENT
+BEGIN:VEVENT
+UID:088e9c81385b@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+TRANSP:TRANSPARENT
+SUMMARY:WALTER VELTRONI - Le emozioni che abbiamo vissuto. Gli anni '70\,
+  sole e luna
+LOCATION:Nuovo Teatro Comunale\, Sassari
+DESCRIPTION:Teatro – https://boxofficesardegna.it/it/walter-veltroni-le
+ -emozioni-che-abbiamo-vissuto-gli-anni-70-sole-e-luna-1
+URL:https://boxofficesardegna.it/it/walter-veltroni-le-emozioni-che-abbia
+ mo-vissuto-gli-anni-70-sole-e-luna-1
+END:VEVENT
+BEGIN:VEVENT
+UID:458ad3d85488@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+TRANSP:TRANSPARENT
+SUMMARY:Paolo Nori racconta Il Maestro e Margherita -Sympathy for the Dev
+ il
+LOCATION:Teatro Verdi\, Sassari
+DESCRIPTION:Teatro – https://boxofficesardegna.it/it/paolo-nori-raccont
+ a-il-maestro-e-margherita-sympathy-for-the-devil
+URL:https://boxofficesardegna.it/it/paolo-nori-racconta-il-maestro-e-marg
+ herita-sympathy-for-the-devil
+END:VEVENT
+BEGIN:VEVENT
+UID:bf31841b3186@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+TRANSP:TRANSPARENT
+SUMMARY:Fabio Concato - Altro di Me
+LOCATION:Teatro Comunale\, Sassari
+DESCRIPTION:Musica – https://iltaccodibacco.it/sardegna/eventi/336093.h
+ tml
+URL:https://iltaccodibacco.it/sardegna/eventi/336093.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e1de3f308d9e@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+TRANSP:TRANSPARENT
+SUMMARY:PFM -On the Road again
+LOCATION:Nuovo Teatro Comunale\, Sassari
+DESCRIPTION:Musica – https://boxofficesardegna.it/it/pfm-on-the-road-ag
+ ain-1
+URL:https://boxofficesardegna.it/it/pfm-on-the-road-again-1
+END:VEVENT
+BEGIN:VEVENT
+UID:6b4813694a49-202704032100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270403T210000
+DTEND;TZID=Europe/Rome:20270403T230000
+SUMMARY:Ruggero De I Timidi - Timidissimo Me
+LOCATION:Teatro Politeama Verdi\, Sassari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/329079.html
+URL:https://iltaccodibacco.it/sardegna/eventi/329079.html
+END:VEVENT
+BEGIN:VEVENT
+UID:15f6cc35d475@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:Sigfrido Ranucci
+LOCATION:Teatro Civico Gavino Ballero\, Alghero
+DESCRIPTION:Teatro – https://iltaccodibacco.it/sardegna/eventi/340018.h
+ tml
+URL:https://iltaccodibacco.it/sardegna/eventi/340018.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a1bdfcdcdaf0@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+TRANSP:TRANSPARENT
+SUMMARY:Marco Masini
+LOCATION:Teatro Comunale\, Sassari
+DESCRIPTION:Musica – https://iltaccodibacco.it/sardegna/eventi/339255.h
+ tml
+URL:https://iltaccodibacco.it/sardegna/eventi/339255.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1b0e3ac2e5d4@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+TRANSP:TRANSPARENT
+SUMMARY:Angelo Duro - Chiedo scusa a tutti
+LOCATION:Teatro Comunale\, Sassari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/336146.html
+URL:https://iltaccodibacco.it/sardegna/eventi/336146.html
+END:VEVENT
+BEGIN:VEVENT
+UID:10c392a132ec@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+TRANSP:TRANSPARENT
+SUMMARY:Signora Agnese : Il Mistero della Goccia
+LOCATION:Teatro Verdi\, Sassari
+DESCRIPTION:Teatro – https://boxofficesardegna.it/it/signora-agnese-il-
+ mistero-della-goccia
+URL:https://boxofficesardegna.it/it/signora-agnese-il-mistero-della-gocci
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:802a5c7fafc4-202705122030@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270512T203000
+DTEND;TZID=Europe/Rome:20270512T223000
+SUMMARY:Paolo Crepet - Riprendersi L'Anima
+LOCATION:Teatro Comunale\, Sassari
+DESCRIPTION:Teatro – https://iltaccodibacco.it/sardegna/eventi/328224.h
+ tml
+URL:https://iltaccodibacco.it/sardegna/eventi/328224.html
+END:VEVENT
+BEGIN:VEVENT
+UID:0d92160b649f@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+TRANSP:TRANSPARENT
+SUMMARY:Katia Follesa - No Vabbe' Mi Adoro
+LOCATION:Teatro Comunale\, Sassari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/337771.html
+URL:https://iltaccodibacco.it/sardegna/eventi/337771.html
+END:VEVENT
+BEGIN:VEVENT
+UID:21114f349ee9@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+TRANSP:TRANSPARENT
+SUMMARY:Claudio Baglioni
+LOCATION:Anfiteatro Ivan Graziani Alghero\, Alghero
+DESCRIPTION:Musica – https://iltaccodibacco.it/sardegna/eventi/338359.h
+ tml
+URL:https://iltaccodibacco.it/sardegna/eventi/338359.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e38d4e790631@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270817
+TRANSP:TRANSPARENT
+SUMMARY:Time in Jazz 2027 con Paolo Fresu
+LOCATION:Piazza del Popolo Berchidda\, Berchidda
+DESCRIPTION:Musica – https://iltaccodibacco.it/sardegna/eventi/340724.h
+ tml
+URL:https://iltaccodibacco.it/sardegna/eventi/340724.html
+END:VEVENT
+BEGIN:VEVENT
+UID:3a97fd920bfe@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:European Jazz Conference – Alghero Music Week
+LOCATION:Alghero Alghero\, Alghero
+DESCRIPTION:Musica – https://iltaccodibacco.it/sardegna/eventi/331989.h
+ tml
+URL:https://iltaccodibacco.it/sardegna/eventi/331989.html
+END:VEVENT
+END:VCALENDAR

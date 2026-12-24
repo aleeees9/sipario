@@ -1,0 +1,4554 @@
+{
+"updated": "2026-12-24T15:01:24+00:00",
+"cities": [
+{
+"id": "cagliari",
+"name": "Cagliari",
+"country": "IT",
+"tz": "Europe/Rome"
+},
+{
+"id": "sassari",
+"name": "Sassari",
+"country": "IT",
+"tz": "Europe/Rome"
+},
+{
+"id": "leeds",
+"name": "Leeds",
+"country": "GB",
+"tz": "Europe/London"
+}
+],
+"sources": [
+{
+"id": "cagliari/lirico",
+"city": "cagliari",
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/",
+"ok": true,
+"error": "",
+"count": 32,
+"last_ok": "2026-12-24T15:01:24+00:00"
+},
+{
+"id": "cagliari/massimo",
+"city": "cagliari",
+"name": "Teatro Massimo",
+"url": "https://teatromassimocagliari.it/",
+"ok": true,
+"error": "",
+"count": 3,
+"last_ok": "2026-12-24T15:01:24+00:00"
+},
+{
+"id": "cagliari/taccodibacco",
+"city": "cagliari",
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/",
+"ok": true,
+"error": "",
+"count": 30,
+"last_ok": "2026-12-24T15:01:24+00:00"
+},
+{
+"id": "cagliari/boxoffice",
+"city": "cagliari",
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/",
+"ok": true,
+"error": "",
+"count": 16,
+"last_ok": "2026-12-24T15:01:24+00:00"
+},
+{
+"id": "cagliari/eventbrite",
+"city": "cagliari",
+"name": "Eventbrite",
+"url": "https://www.eventbrite.it/",
+"ok": true,
+"error": "",
+"count": 5,
+"last_ok": "2026-12-24T15:01:24+00:00"
+},
+{
+"id": "cagliari/musei_cagliari",
+"city": "cagliari",
+"name": "Musei Civici di Cagliari",
+"url": "https://sistemamuseale.museicivicicagliari.it/",
+"ok": true,
+"error": "",
+"count": 2,
+"last_ok": "2026-12-24T15:01:24+00:00"
+},
+{
+"id": "cagliari/sardegnaeventi24",
+"city": "cagliari",
+"name": "Sardegna Eventi 24",
+"url": "https://sardegnaeventi24.it/",
+"ok": true,
+"error": "",
+"count": 5,
+"last_ok": "2026-12-24T15:01:24+00:00"
+},
+{
+"id": "sassari/taccodibacco",
+"city": "sassari",
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/",
+"ok": true,
+"error": "",
+"count": 18,
+"last_ok": "2026-12-24T15:01:24+00:00"
+},
+{
+"id": "sassari/boxoffice",
+"city": "sassari",
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/",
+"ok": true,
+"error": "",
+"count": 9,
+"last_ok": "2026-12-24T15:01:24+00:00"
+},
+{
+"id": "sassari/eventbrite",
+"city": "sassari",
+"name": "Eventbrite",
+"url": "https://www.eventbrite.it/",
+"ok": true,
+"error": "",
+"count": 7,
+"last_ok": "2026-12-24T15:01:24+00:00"
+},
+{
+"id": "sassari/sardegnaeventi24",
+"city": "sassari",
+"name": "Sardegna Eventi 24",
+"url": "https://sardegnaeventi24.it/",
+"ok": true,
+"error": "",
+"count": 0,
+"last_ok": "2026-12-24T15:01:24+00:00"
+},
+{
+"id": "leeds/leeds_heritage",
+"city": "leeds",
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/",
+"ok": true,
+"error": "",
+"count": 37,
+"last_ok": "2026-12-24T15:01:24+00:00"
+},
+{
+"id": "leeds/leeds_playhouse",
+"city": "leeds",
+"name": "Leeds Playhouse",
+"url": "https://www.leedsplayhouse.org.uk/whats-on/",
+"ok": true,
+"error": "",
+"count": 9,
+"last_ok": "2026-12-24T15:01:24+00:00"
+},
+{
+"id": "leeds/opera_north",
+"city": "leeds",
+"name": "Opera North",
+"url": "https://www.operanorth.co.uk/whats-on/",
+"ok": true,
+"error": "",
+"count": 3,
+"last_ok": "2026-12-24T15:01:24+00:00"
+},
+{
+"id": "leeds/eventbrite",
+"city": "leeds",
+"name": "Eventbrite",
+"url": "https://www.eventbrite.it/",
+"ok": true,
+"error": "",
+"count": 25,
+"last_ok": "2026-12-24T15:01:24+00:00"
+},
+{
+"id": "leeds/henry_moore",
+"city": "leeds",
+"name": "Henry Moore Institute e Leeds Art Gallery",
+"url": "https://henry-moore.org/henry-moore-institute/whats-on-henry-moore-institute/",
+"ok": true,
+"error": "",
+"count": 5,
+"last_ok": "2026-12-24T15:01:24+00:00"
+},
+{
+"id": "leeds/hepworth",
+"city": "leeds",
+"name": "The Hepworth Wakefield",
+"url": "https://hepworthwakefield.org/whats-on/",
+"ok": true,
+"error": "",
+"count": 2,
+"last_ok": "2026-12-24T15:01:24+00:00"
+},
+{
+"id": "leeds/ysp",
+"city": "leeds",
+"name": "Yorkshire Sculpture Park",
+"url": "https://ysp.org.uk/whats-on/exhibitions",
+"ok": true,
+"error": "",
+"count": 12,
+"last_ok": "2026-12-24T15:01:24+00:00"
+}
+],
+"events": [
+{
+"title": "Ebb & Flow: Bookworks by Yoko Terauchi from the Research Library",
+"start": "2026-05-15",
+"end": "2027-01-10",
+"venue": "Henry Moore Institute",
+"place": "Leeds",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Henry Moore Institute e Leeds Art Gallery",
+"url": "https://henry-moore.org/whats-on/ebb-flow-bookworks-by-yoko-terauchi-from-the-research-library/"
+}
+],
+"id": "c89c108baa73",
+"added": "",
+"watch": false
+},
+{
+"title": "Hold to This Earth: Works by Contemporary Indigenous North American Artists from Tia Collection",
+"start": "2026-06-13",
+"end": "2027-04-18",
+"venue": "Yorkshire Sculpture Park",
+"place": "West Bretton",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Yorkshire Sculpture Park",
+"url": "https://ysp.org.uk/whats-on/exhibitions/hold-to-this-earth-works-by-contemporary-indigenous-north-american-artists-from-tia-collection"
+}
+],
+"id": "09f2fae75dc5",
+"added": "",
+"watch": false
+},
+{
+"title": "Oltre il confine",
+"start": "2026-07-16",
+"end": "2027-01-17",
+"venue": "Galleria Comunale d’Arte",
+"place": "Cagliari",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Musei Civici di Cagliari",
+"url": "https://sistemamuseale.museicivicicagliari.it/oltre-il-confine/"
+}
+],
+"id": "d0c129f2a1cf",
+"added": "",
+"watch": false
+},
+{
+"title": "Olivia Bax: Double Take",
+"start": "2026-09-26",
+"end": "2027-03-14",
+"venue": "Yorkshire Sculpture Park",
+"place": "West Bretton",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Yorkshire Sculpture Park",
+"url": "https://ysp.org.uk/whats-on/exhibitions/olivia-bax-double-take"
+}
+],
+"id": "854ed9607d97",
+"added": "",
+"watch": false
+},
+{
+"title": "Sagarika Sundaram: Reservoir",
+"start": "2026-09-30",
+"end": "2027-01-10",
+"venue": "Henry Moore Institute",
+"place": "Leeds",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Henry Moore Institute e Leeds Art Gallery",
+"url": "https://henry-moore.org/whats-on/sagarika-sundaram-reservoir/"
+}
+],
+"id": "b85d72ab60c1",
+"added": "",
+"watch": false
+},
+{
+"title": "MADE",
+"start": "2026-10-20",
+"end": "2027-04-11",
+"venue": "Yorkshire Sculpture Park",
+"place": "West Bretton",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Yorkshire Sculpture Park",
+"url": "https://ysp.org.uk/whats-on/exhibitions/made"
+}
+],
+"id": "76adee0c50b5",
+"added": "",
+"watch": false
+},
+{
+"title": "Word and Motion: Poetry and Material Experimentation post 1965",
+"start": "2026-11-03",
+"end": "2027-01-09",
+"venue": "Henry Moore Institute",
+"place": "Leeds",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Henry Moore Institute e Leeds Art Gallery",
+"url": "https://henry-moore.org/whats-on/word-and-motion-poetry-and-material-experimentation-post-1965/"
+}
+],
+"id": "b837132d44a1",
+"added": "",
+"watch": false
+},
+{
+"title": "Angela Harding: A Chronicle of Birds and Beasts",
+"start": "2026-11-14",
+"end": "2027-02-28",
+"venue": "Yorkshire Sculpture Park",
+"place": "West Bretton",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Yorkshire Sculpture Park",
+"url": "https://ysp.org.uk/whats-on/exhibitions/angela-harding-a-chronicle-of-birds-and-beasts"
+}
+],
+"id": "8143789509aa",
+"added": "",
+"watch": false
+},
+{
+"title": "Dr Seuss’s How The Grinch Stole Christmas! The Musical",
+"start": "2026-11-19",
+"end": "2027-01-16",
+"venue": "Leeds Playhouse",
+"place": "Leeds",
+"genre": "musical",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Playhouse",
+"url": "https://www.leedsplayhouse.org.uk/event/dr-seuss-how-the-grinch-stole-christmas-the-musical/"
+}
+],
+"id": "5edd461d7b12",
+"added": "",
+"watch": false
+},
+{
+"title": "Ida Ekblad: WORLD'S LARGEST METAPHOR",
+"start": "2026-11-21",
+"end": "2027-05-03",
+"venue": "The Hepworth Wakefield",
+"place": "Wakefield",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "The Hepworth Wakefield",
+"url": "https://hepworthwakefield.org/whats-on/ida-ekblad-worlds-largest-metaphor/"
+}
+],
+"id": "24b21e63fbca",
+"added": "",
+"watch": false
+},
+{
+"title": "Marc Chagall: The Circus",
+"start": "2026-11-21",
+"end": "2027-04-25",
+"venue": "The Hepworth Wakefield",
+"place": "Wakefield",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "The Hepworth Wakefield",
+"url": "https://hepworthwakefield.org/whats-on/marc-chagall-the-circus/"
+}
+],
+"id": "26e655dc244c",
+"added": "",
+"watch": false
+},
+{
+"title": "Emergency apre il Negozio di Natale a Cagliari",
+"start": "2026-11-22",
+"end": "2026-12-24",
+"venue": "Cagliari",
+"place": "Cagliari",
+"genre": "feste",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Sardegna Eventi 24",
+"url": "https://sardegnaeventi24.it/eventi/emergency-apre-il-negozio-di-natale-a-cagliari/"
+}
+],
+"id": "661a40627e5a",
+"added": "",
+"watch": false
+},
+{
+"title": "Christmas is Coming 2026 - V Edizione",
+"start": "2026-12-05",
+"end": "2026-12-24",
+"venue": "Quartu Sant'Elena",
+"place": "Quartu Sant'Elena",
+"genre": "feste",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Sardegna Eventi 24",
+"url": "https://sardegnaeventi24.it/eventi/christmas-is-coming-2026-v-edizione/"
+}
+],
+"id": "d7d6281d29c1",
+"added": "",
+"watch": false
+},
+{
+"title": "Melanie Tangaere Baldwin: Kaua e Mate Wheke, Me Mate Ururoa",
+"start": "2026-12-05",
+"end": "2027-02-28",
+"venue": "Yorkshire Sculpture Park",
+"place": "West Bretton",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Yorkshire Sculpture Park",
+"url": "https://ysp.org.uk/whats-on/exhibitions/melanie-tangaere-baldwin-kaua-e-mate-wheke-me-mate-ururoa"
+}
+],
+"id": "0744c4959e2c",
+"added": "",
+"watch": false
+},
+{
+"title": "Miles Davis 100 – Listen To This!",
+"start": "2026-12-05",
+"end": "2027-05-02",
+"venue": "Palazzo di Città",
+"place": "Cagliari",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Musei Civici di Cagliari",
+"url": "https://sistemamuseale.museicivicicagliari.it/miles-davis-100-listen-to-this/"
+},
+{
+"name": "Sardegna Eventi 24",
+"url": "https://sardegnaeventi24.it/eventi/miles-davis-100-listen-to-this-mostra-dedicata-al-grande-miles-davis-visitabile-c-o-il-palazzo-di-citta-a-cagliari/"
+}
+],
+"tickets": "",
+"id": "ee18d2bee9ff",
+"added": "",
+"watch": false
+},
+{
+"title": "Paranormal Activity",
+"start": "2026-12-09",
+"end": "2026-12-24",
+"venue": "Leeds Playhouse",
+"place": "Leeds",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Playhouse",
+"url": "https://www.leedsplayhouse.org.uk/event/paranormal-activity-2/"
+}
+],
+"id": "e98a912cce95",
+"added": "",
+"watch": false
+},
+{
+"title": "\"OLTRE L'ORIZZONTE\" - Viaggio nell'immaginario artistico - Mostra collettiva d'arte contemporanea…",
+"start": "2026-12-19",
+"end": "2026-12-31",
+"venue": "Cagliari",
+"place": "Cagliari",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Sardegna Eventi 24",
+"url": "https://sardegnaeventi24.it/eventi/oltre-lorizzonte-viaggio-nellimmaginario-artistico-mostra-collettiva-darte-contemporanea-alla-galleria-nova-karel/"
+}
+],
+"id": "5960deed9912",
+"added": "",
+"watch": false
+},
+{
+"title": "Un Natale Immaginifico 2026 con Andrea Congia",
+"start": "2026-12-21",
+"end": "2026-12-29",
+"venue": "Biblioteca delle Minoranze Linguistiche e della Lingua Sarda Flumini di Quartu Sant'Elena",
+"place": "Flumini di Quartu Sant'Elena",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/341481.html"
+}
+],
+"id": "cd1d536a5b9f",
+"added": "",
+"watch": false
+},
+{
+"title": "Lo schiaccianoci – Istanbul State Opera and Ballet",
+"start": "2026-12-22",
+"end": "2026-12-24",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "danza",
+"sessions": [
+"2026-12-22T20:00",
+"2026-12-23T15:30",
+"2026-12-23T20:30",
+"2026-12-24T11:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/lo-schiaccianoci-2/"
+},
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/341300.html"
+}
+],
+"tickets": "",
+"id": "84fbbd36efb9",
+"added": "",
+"watch": true
+},
+{
+"title": "La Spada nella Roccia",
+"start": "2026-12-26",
+"end": "2026-12-30",
+"venue": "Teatro delle Saline",
+"place": "Cagliari",
+"genre": "famiglie",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/341746.html"
+}
+],
+"id": "d043de89045d",
+"added": "",
+"watch": false
+},
+{
+"title": "Rapunzel: The Rock 'n' Roll Panto",
+"start": "2026-12-26",
+"end": "2027-01-10",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "famiglie",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/the-rock-n-roll-panto-2026-27/"
+}
+],
+"id": "27598c3d6dfb",
+"added": "",
+"watch": false
+},
+{
+"title": "Mostra Archeologica Janas: Vivere Credere Morire Nella Sardegna Preistorica",
+"start": "2026-12-27",
+"end": "2026-12-27",
+"venue": "Viale Armando Diaz, 221",
+"place": "Cagliari",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.it/e/mostra-archeologica-janas-vivere-credere-morire-nella-sardegna-preistorica-tickets-2005189476703"
+}
+],
+"id": "8c825db48980",
+"added": "",
+"watch": false
+},
+{
+"title": "Natale all'Opera",
+"start": "2026-12-27",
+"end": "2026-12-27",
+"venue": "Teatro Civico",
+"place": "Alghero",
+"genre": "opera",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/644451/natale-allopera-teatro-civico-alghero",
+"city": "sassari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/natale-all-opera"
+}
+],
+"id": "3f2df974177d",
+"added": "",
+"watch": false
+},
+{
+"title": "Northern Ballet's Cinderella",
+"start": "2026-12-27",
+"end": "2027-01-02",
+"venue": "Leeds Grand Theatre",
+"place": "Leeds",
+"genre": "danza",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/nb-cinderella-2026/"
+}
+],
+"id": "26f2805f5ae8",
+"added": "",
+"watch": false
+},
+{
+"title": "Freddie Mercury – The Show Must Go On",
+"start": "2026-12-28",
+"end": "2026-12-28",
+"venue": "Sala M1 - Teatro Massimo",
+"place": "Cagliari",
+"genre": "musica",
+"sessions": [
+"2026-12-28T21:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Massimo",
+"url": "https://teatromassimocagliari.it/eventi/freddie-mercury-the-show-must-go-on/?occurrence=2026-12-28"
+},
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/335338.html"
+}
+],
+"tickets": "",
+"id": "3b68947e0960",
+"added": "",
+"watch": false
+},
+{
+"title": "K-pop Dream – Missione Natale",
+"start": "2026-12-28",
+"end": "2026-12-28",
+"venue": "Sala M1 - Teatro Massimo",
+"place": "Cagliari",
+"genre": "danza",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Massimo",
+"url": "https://teatromassimocagliari.it/eventi/k-pop-dream-missione-natale/?occurrence=2026-12-28"
+}
+],
+"id": "a39037e4e439",
+"added": "",
+"watch": false
+},
+{
+"title": "Fabri Fibra In Concerto -29 Dicembre 2026- Stadio Santa Lucia Assemini (ca)",
+"start": "2026-12-29",
+"end": "2026-12-29",
+"venue": "Stadio Comunale Santa Lucia",
+"place": "Assemini",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.com/e/fabri-fibra-in-concerto-29-dicembre-2026-stadio-santa-lucia-assemini-ca-tickets-2005416849782"
+}
+],
+"id": "10c2c667768b",
+"added": "",
+"watch": false
+},
+{
+"title": "Irene Fornaciari Acoustic Duo",
+"start": "2026-12-29",
+"end": "2026-12-29",
+"venue": "BFlat",
+"place": "Cagliari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-ticket/644347/irene-fornaciari-acoustic-duo-bflat-cagliari",
+"city": "cagliari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/irene-fornaciari-acoustic-duo"
+}
+],
+"id": "fa336a661278",
+"added": "",
+"watch": false
+},
+{
+"title": "Nicola Piovani",
+"start": "2026-12-30",
+"end": "2026-12-30",
+"venue": "Sala M1 - Teatro Massimo",
+"place": "Cagliari",
+"genre": "classica",
+"sessions": [
+"2026-12-30T21:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Massimo",
+"url": "https://teatromassimocagliari.it/eventi/kme-nicola-piovani/?occurrence=2026-12-30"
+},
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/341739.html"
+}
+],
+"tickets": "",
+"id": "f8fee0d0faa9",
+"added": "",
+"watch": false
+},
+{
+"title": "Stefano Bollani and Friends – concerto di fine anno",
+"start": "2026-12-31",
+"end": "2026-12-31",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "musica",
+"sessions": [
+"2026-12-31T18:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/stefano-bollani-and-friends/"
+}
+],
+"id": "6df53c3a91a8",
+"added": "",
+"watch": false
+},
+{
+"title": "Orchestra Filarmonica Della Sardegna",
+"start": "2027-01-01",
+"end": "2027-01-01",
+"venue": "Tendostruttura Anfiteatro Ivan Graziani",
+"place": "Alghero",
+"genre": "classica",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.it/e/orchestra-filarmonica-della-sardegna-tickets-2007753057442"
+}
+],
+"id": "b90a07dd78af",
+"added": "",
+"watch": false
+},
+{
+"title": "PREZIOSO DJ",
+"start": "2027-01-01",
+"end": "2027-01-01",
+"venue": "Tendostruttura Anfiteatro Ivan Graziani",
+"place": "Alghero",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.it/e/prezioso-dj-tickets-2007754778590"
+}
+],
+"id": "d1cbf4528fe5",
+"added": "",
+"watch": false
+},
+{
+"title": "Elena Maya",
+"start": "2027-01-02",
+"end": "2027-01-02",
+"venue": "The Domino Club",
+"place": "Leeds",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/elena-maya-tickets-2005913289647"
+}
+],
+"id": "9d1596c6c670",
+"added": "",
+"watch": false
+},
+{
+"title": "NOISE DJ",
+"start": "2027-01-02",
+"end": "2027-01-02",
+"venue": "Tendostruttura Anfiteatro Ivan Graziani",
+"place": "Alghero",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.it/e/noise-dj-tickets-2007756265036"
+}
+],
+"id": "b5a4f8380826",
+"added": "",
+"watch": false
+},
+{
+"title": "Pino E Gli Anticorpi",
+"start": "2027-01-03",
+"end": "2027-01-03",
+"venue": "Tendostruttura Anfiteatro Ivan Graziani",
+"place": "Alghero",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.it/e/pino-e-gli-anticorpi-tickets-2007756480681"
+}
+],
+"id": "bd3e630693a8",
+"added": "",
+"watch": false
+},
+{
+"title": "Queen In Rock",
+"start": "2027-01-03",
+"end": "2027-01-03",
+"venue": "Tendostruttura Anfiteatro Ivan Graziani",
+"place": "Alghero",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.it/e/queen-in-rock-tickets-2007757666227"
+}
+],
+"id": "b61f218fd6fc",
+"added": "",
+"watch": false
+},
+{
+"title": "“EGIZIANI” Ovvero l'abito fa il monaco - Mostra fotografica di Nabil BOUTROS all'A.C. \"Cornetto…",
+"start": "2027-01-04",
+"end": "2027-01-16",
+"venue": "Cagliari",
+"place": "Cagliari",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Sardegna Eventi 24",
+"url": "https://sardegnaeventi24.it/eventi/egiziani-ovvero-labito-fa-il-monaco-mostra-fotografica-di-nabil-boutros-alla-c-cornetto-acustico-aps-di-cagliari/"
+}
+],
+"id": "ef58cac02090",
+"added": "",
+"watch": false
+},
+{
+"title": "Anistema Litfiba Tribut Band",
+"start": "2027-01-05",
+"end": "2027-01-05",
+"venue": "Tendostruttura Anfiteatro Ivan Graziani",
+"place": "Alghero",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.it/e/anistema-litfiba-tribut-band-tickets-2007757938040"
+}
+],
+"id": "a53d613579f3",
+"added": "",
+"watch": false
+},
+{
+"title": "BENITO URGU",
+"start": "2027-01-05",
+"end": "2027-01-05",
+"venue": "Tendostruttura Anfiteatro Ivan Graziani",
+"place": "Alghero",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.it/e/benito-urgu-tickets-2007757461615"
+}
+],
+"id": "650dc26ec29d",
+"added": "",
+"watch": false
+},
+{
+"title": "Concerto Lumen tributo a Lucio Dalla",
+"start": "2027-01-05",
+"end": "2027-01-05",
+"venue": "Palazzo Civico",
+"place": "Sassari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/644336/concerto-lumen-tributo-a-lucio-dalla-teatro-civico-palazzo-di-citta-sassari",
+"city": "sassari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/concerto-lumen-tributo-a-lucio-dalla"
+}
+],
+"id": "2c3f797a2728",
+"added": "",
+"watch": false
+},
+{
+"title": "Next Stop Comedy at Cold Bath Brewing Co! - Harrogate, England",
+"start": "2027-01-08",
+"end": "2027-01-08",
+"venue": "Cold Bath Brewing Co",
+"place": "Harrogate",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.com/e/next-stop-comedy-at-cold-bath-brewing-co-harrogate-england-tickets-2002304910889"
+}
+],
+"id": "24fac26731da",
+"added": "",
+"watch": false
+},
+{
+"title": "3rd SPACE",
+"start": "2027-01-09",
+"end": "2027-01-09",
+"venue": "Cardigan Arms",
+"place": "Burley",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.com/e/3rd-space-tickets-2004168290307"
+}
+],
+"id": "7953f02a5932",
+"added": "",
+"watch": false
+},
+{
+"title": "Jack Pearce Quintet",
+"start": "2027-01-09",
+"end": "2027-01-09",
+"venue": "Howard Assembly Room",
+"place": "Leeds",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Opera North",
+"url": "https://www.operanorth.co.uk/whats-on/jack-pearce-quintet/"
+}
+],
+"id": "a674bbf756d9",
+"added": "",
+"watch": false
+},
+{
+"title": "LERCIO A TEATRO - Campidarte",
+"start": "2027-01-09",
+"end": "2027-01-09",
+"venue": "Agriturismo Campidarte",
+"place": "Ussana",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.it/e/biglietti-lercio-a-teatro-campidarte-2006407516894"
+}
+],
+"id": "3449998c3844",
+"added": "",
+"watch": false
+},
+{
+"title": "New Year Family Matinee Ilkley Philharmonic/ Academy of Northern Ballet",
+"start": "2027-01-09",
+"end": "2027-01-09",
+"venue": "King’s Hall & Winter Garden",
+"place": "Ilkley",
+"genre": "danza",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/new-year-family-matinee-ilkley-philharmonic-academy-of-northern-ballet-tickets-1996328235492"
+},
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/new-years-gala-concert-ilkley-philharmonic-academy-of-northern-ballet-tickets-1996327469200"
+}
+],
+"tickets": "",
+"id": "852b00017341",
+"added": "",
+"watch": false
+},
+{
+"title": "Panpers - Terapia di coppia",
+"start": "2027-01-12",
+"end": "2027-01-12",
+"venue": "Teatro Massimo",
+"place": "Cagliari",
+"genre": "comicita",
+"sessions": [
+"2027-01-12T21:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/332146.html"
+}
+],
+"id": "47cdd6e33b06",
+"added": "",
+"watch": false
+},
+{
+"title": "Horsforth Brew Ha Ha comedy night",
+"start": "2027-01-13",
+"end": "2027-01-13",
+"venue": "Horsforth Brewery",
+"place": "Horsforth",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.com/e/horsforth-brew-ha-ha-comedy-night-tickets-1986854966690"
+}
+],
+"id": "cd1ca1002c5b",
+"added": "",
+"watch": false
+},
+{
+"title": "Panpers - Terapia di coppia",
+"start": "2027-01-13",
+"end": "2027-01-13",
+"venue": "Teatro Comunale",
+"place": "Sassari",
+"genre": "comicita",
+"sessions": [
+"2027-01-13T21:00"
+],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/332145.html"
+}
+],
+"id": "2085c57f5102",
+"added": "",
+"watch": false
+},
+{
+"title": "Loose Chippings: Victoria Wood on Love, Life and Loss",
+"start": "2027-01-14",
+"end": "2027-01-14",
+"venue": "Howard Assembly Room",
+"place": "Leeds",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Opera North",
+"url": "https://www.operanorth.co.uk/whats-on/loose-chippings-victoria-wood-on-love-life-and-loss/"
+}
+],
+"id": "c78357b80bd8",
+"added": "",
+"watch": false
+},
+{
+"title": "Everybody's Talking About Jamie",
+"start": "2027-01-15",
+"end": "2027-01-23",
+"venue": "Leeds Grand Theatre",
+"place": "Leeds",
+"genre": "musical",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/everybodys-talking-about-jamie-2027/"
+}
+],
+"id": "625ed7a05dc6",
+"added": "",
+"watch": false
+},
+{
+"title": "Here, There be Monsters",
+"start": "2027-01-15",
+"end": "2027-01-15",
+"venue": "Howard Assembly Room",
+"place": "Leeds",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Opera North",
+"url": "https://www.operanorth.co.uk/whats-on/the-here-there-be-monsters/"
+}
+],
+"id": "27ffa8f89e57",
+"added": "",
+"watch": false
+},
+{
+"title": "Aaron Stainthorpe & Dead Space Chamber Music - At Halifax Minster",
+"start": "2027-01-16",
+"end": "2027-01-16",
+"venue": "The Minster Church of St. John the Baptist",
+"place": "Halifax",
+"genre": "classica",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/aaron-stainthorpe-dead-space-chamber-music-at-halifax-minster-tickets-1999126508201"
+}
+],
+"id": "9fdf33e641a8",
+"added": "",
+"watch": false
+},
+{
+"title": "Stand-up Comedy Night Knaresborough - Adam Bloom",
+"start": "2027-01-16",
+"end": "2027-01-16",
+"venue": "Knaresborough Working Mens Club",
+"place": "Knaresborough",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/stand-up-comedy-night-knaresborough-adam-bloom-tickets-2005797978749"
+}
+],
+"id": "7da51c9751a1",
+"added": "",
+"watch": false
+},
+{
+"title": "Al Compas Del Querer: Daniel Martinez Flamenco Company",
+"start": "2027-01-17",
+"end": "2027-01-17",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "danza",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/daniel-martinez-flamenco-2027/"
+}
+],
+"id": "23491e964774",
+"added": "",
+"watch": false
+},
+{
+"title": "Parliamo d’opera: Don Carlos – incontro d'approfondimento",
+"start": "2027-01-17",
+"end": "2027-01-17",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "incontro",
+"sessions": [
+"2027-01-17T11:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/parliamo-dopera-don-carlos/"
+}
+],
+"id": "ff12bb162d59",
+"added": "",
+"watch": false
+},
+{
+"title": "Andy Zaltzman: The Certifiable History",
+"start": "2027-01-19",
+"end": "2027-01-19",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/andy-zaltzman-2027/"
+}
+],
+"id": "ce19c908113b",
+"added": "",
+"watch": false
+},
+{
+"title": "Don Carlos – Giuseppe Verdi",
+"start": "2027-01-22",
+"end": "2027-01-30",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "opera",
+"sessions": [
+"2027-01-22T19:00",
+"2027-01-24T17:00",
+"2027-01-26T19:00",
+"2027-01-28T19:00",
+"2027-01-30T19:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/don-carlos/"
+},
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/331938.html"
+}
+],
+"tickets": "",
+"id": "81c7991d6015",
+"added": "",
+"watch": false
+},
+{
+"title": "Gianmarco Carroccia - Emozioni",
+"start": "2027-01-22",
+"end": "2027-01-22",
+"venue": "Auditorium del Conservatorio di musica di Cagliari",
+"place": "Cagliari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/335339.html"
+}
+],
+"id": "61c8031cb21a",
+"added": "",
+"watch": false
+},
+{
+"title": "Cerca di diventare bravo - Sandro Cappai",
+"start": "2027-01-23",
+"end": "2027-01-23",
+"venue": "Agriturismo Campidarte",
+"place": "Ussana",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.it/e/biglietti-cerca-di-diventare-bravo-sandro-cappai-2007205478619"
+}
+],
+"id": "6929681e4307",
+"added": "",
+"watch": false
+},
+{
+"title": "Le confessioni di Sant'Agostino con Alessandro Preziosi",
+"start": "2027-01-24",
+"end": "2027-01-24",
+"venue": "Teatro Massimo",
+"place": "Cagliari",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/640438/le-confessioni-di-santagostino-con-alessandro-preziosi-teatro-massimo-cagliari",
+"city": "cagliari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/le-confessioni-di-sant-agostino-con-alessandro-preziosi-1"
+}
+],
+"id": "286ff354c224",
+"added": "",
+"watch": false
+},
+{
+"title": "Daisy Through The Looking Glass",
+"start": "2027-01-25",
+"end": "2027-01-25",
+"venue": "Left Bank Leeds",
+"place": "Burley",
+"genre": "famiglie",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/daisy-through-the-looking-glass-tickets-2003135866299"
+}
+],
+"id": "0e947cac630c",
+"added": "",
+"watch": false
+},
+{
+"title": "Pierre Novellie: Okay, One More Then Bedtime",
+"start": "2027-01-26",
+"end": "2027-01-26",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/pierre-novellie-2027/"
+}
+],
+"id": "d8c9d4c6533c",
+"added": "",
+"watch": false
+},
+{
+"title": "The Curious Incident of the Dog in the Night-Time",
+"start": "2027-01-26",
+"end": "2027-01-30",
+"venue": "Leeds Playhouse",
+"place": "Leeds",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Playhouse",
+"url": "https://www.leedsplayhouse.org.uk/event/the-curious-incident-of-the-dog-in-the-night-time/"
+}
+],
+"id": "bd45292450dd",
+"added": "",
+"watch": false
+},
+{
+"title": "How Far Away Are They?: An Evening with the Cast of Phoenix Nights",
+"start": "2027-01-28",
+"end": "2027-01-28",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/the-cast-of-phoenix-nights-2027/"
+}
+],
+"id": "badfa4d4dc01",
+"added": "",
+"watch": false
+},
+{
+"title": "Arabs & Asians Stand-up Comedy Show Bradford",
+"start": "2027-01-30",
+"end": "2027-01-30",
+"venue": "Bradford Arts Centre",
+"place": "Bradford",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/arabs-asians-stand-up-comedy-show-bradford-tickets-2004517748546"
+}
+],
+"id": "c7aa4274bd1c",
+"added": "",
+"watch": false
+},
+{
+"title": "Ale e Franz - Capitol'Ho",
+"start": "2027-02-01",
+"end": "2027-02-01",
+"venue": "Teatro Massimo",
+"place": "Cagliari",
+"genre": "comicita",
+"sessions": [
+"2027-02-01T21:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/335340.html"
+}
+],
+"id": "02bc92ded229",
+"added": "",
+"watch": false
+},
+{
+"title": "Larry Dean: Hellbent",
+"start": "2027-02-01",
+"end": "2027-02-01",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/larry-dean-2026/"
+}
+],
+"id": "2be82165b862",
+"added": "",
+"watch": false
+},
+{
+"title": "Ale e Franz - Capitol'Ho",
+"start": "2027-02-02",
+"end": "2027-02-02",
+"venue": "Teatro Comunale",
+"place": "Sassari",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/339973.html"
+}
+],
+"id": "9b661cac6167",
+"added": "",
+"watch": false
+},
+{
+"title": "Janet Street-Porter is Still Off the Leash at 80!",
+"start": "2027-02-03",
+"end": "2027-02-03",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/janet-street-porter-2027/"
+}
+],
+"id": "a02637282d27",
+"added": "",
+"watch": false
+},
+{
+"title": "Reviving Her",
+"start": "2027-02-04",
+"end": "2027-02-06",
+"venue": "Leeds Playhouse",
+"place": "Leeds",
+"genre": "danza",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Playhouse",
+"url": "https://www.leedsplayhouse.org.uk/event/reviving-her/"
+}
+],
+"id": "ab72eff5ff1a",
+"added": "",
+"watch": false
+},
+{
+"title": "Tosca",
+"start": "2027-02-04",
+"end": "2027-02-04",
+"venue": "Teatro Massimo",
+"place": "Cagliari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/336066.html"
+}
+],
+"id": "e04524382deb",
+"added": "",
+"watch": false
+},
+{
+"title": "An Incidental Story: Mieko Shiomi and Fluxus",
+"start": "2027-02-05",
+"end": "2027-05-16",
+"venue": "Henry Moore Institute",
+"place": "Leeds",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Henry Moore Institute e Leeds Art Gallery",
+"url": "https://henry-moore.org/whats-on/an-incidental-story-mieko-shiomi-and-fluxus/"
+}
+],
+"id": "4490f9df131f",
+"added": "",
+"watch": false
+},
+{
+"title": "Luca Tramatzu A.I. Apparenza e Ignoranza",
+"start": "2027-02-05",
+"end": "2027-02-05",
+"venue": "Palazzo Civico",
+"place": "Sassari",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/645240/luca-tramatzu-ai-apparenza-e-ignoranza-teatro-civico-palazzo-di-citta-sassari",
+"city": "sassari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/luca-tramatzu-a-i-apparenza-e-ignoranza"
+}
+],
+"id": "e15ab791c8ba",
+"added": "",
+"watch": false
+},
+{
+"title": "War Requiem / Axelrod",
+"start": "2027-02-05",
+"end": "2027-02-06",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "classica",
+"sessions": [
+"2027-02-05T20:00",
+"2027-02-06T19:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/war-requiem-axelrod/"
+}
+],
+"id": "24a7c385fa4b",
+"added": "",
+"watch": false
+},
+{
+"title": "Galattica di Alice Mangione",
+"start": "2027-02-06",
+"end": "2027-02-06",
+"venue": "Teatro Doglio",
+"place": "Cagliari",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/618567/galattica-di-alice-mangione-teatro-doglio-cagliari",
+"city": "cagliari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/galattica-di-alice-mangione"
+}
+],
+"id": "4e619702a496",
+"added": "",
+"watch": false
+},
+{
+"title": "The London Arab Orchestra",
+"start": "2027-02-06",
+"end": "2027-02-06",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "classica",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/the-london-arab-orchestra-2027/"
+}
+],
+"id": "9d73f82e603d",
+"added": "",
+"watch": false
+},
+{
+"title": "Will Mars: Life's A Joke - UK & Ireland Tour (Leeds)",
+"start": "2027-02-06",
+"end": "2027-02-06",
+"venue": "Left Bank Leeds",
+"place": "Burley",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/will-mars-lifes-a-joke-uk-ireland-tour-leeds-tickets-2005106179559"
+}
+],
+"id": "6601d45b082a",
+"added": "",
+"watch": false
+},
+{
+"title": "COBO : Comedy Shutdown - Leeds",
+"start": "2027-02-07",
+"end": "2027-02-07",
+"venue": "The Wardrobe",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/cobo-comedy-shutdown-leeds-tickets-2004375468984"
+},
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/cobo-comedy-shutdown-leeds-tickets-2004616185975"
+}
+],
+"tickets": "",
+"id": "eb83a38be735",
+"added": "",
+"watch": false
+},
+{
+"title": "Double Trouble : Richard Blackwood & Tommy Sandhu – Leeds",
+"start": "2027-02-07",
+"end": "2027-02-07",
+"venue": "The Wardrobe",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/double-trouble-richard-blackwood-tommy-sandhu-leeds-tickets-2004613957309"
+}
+],
+"id": "50a662ab7e7e",
+"added": "",
+"watch": false
+},
+{
+"title": "Tosca",
+"start": "2027-02-07",
+"end": "2027-02-07",
+"venue": "Teatro Politeama Verdi",
+"place": "Sassari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/336072.html"
+}
+],
+"id": "c028633657dd",
+"added": "",
+"watch": false
+},
+{
+"title": "Lucy Beaumont presents... Bad at Quiz Shows, Good with Weirdos",
+"start": "2027-02-11",
+"end": "2027-06-20",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/lucy-beaumont-2027/"
+}
+],
+"id": "a2dbd22b5459",
+"added": "",
+"watch": false
+},
+{
+"title": "Coppélia – Ballet de l’Opéra National du Capitole de Toulouse",
+"start": "2027-02-12",
+"end": "2027-02-14",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "danza",
+"sessions": [
+"2027-02-12T20:00",
+"2027-02-13T19:00",
+"2027-02-14T17:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/coppelia/"
+}
+],
+"id": "97c17cd1ea9c",
+"added": "",
+"watch": false
+},
+{
+"title": "Hansel & Gretel and the Witch",
+"start": "2027-02-12",
+"end": "2027-02-13",
+"venue": "Leeds Playhouse",
+"place": "Leeds",
+"genre": "famiglie",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Playhouse",
+"url": "https://www.leedsplayhouse.org.uk/event/hansel-gretel-and-the-witch/"
+}
+],
+"id": "acb3ed4296ae",
+"added": "",
+"watch": false
+},
+{
+"title": "Andy Goldsworthy",
+"start": "2027-02-13",
+"end": "2027-11-07",
+"venue": "Yorkshire Sculpture Park",
+"place": "West Bretton",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Yorkshire Sculpture Park",
+"url": "https://ysp.org.uk/whats-on/exhibitions/andy-goldsworthy"
+}
+],
+"id": "b5a97dfbd549",
+"added": "",
+"watch": false
+},
+{
+"title": "Chuckl. comedy club",
+"start": "2027-02-13",
+"end": "2027-02-13",
+"venue": "Leeds Playhouse",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Playhouse",
+"url": "https://www.leedsplayhouse.org.uk/event/chuckl-comedy-club-2/"
+}
+],
+"id": "b613340f149a",
+"added": "",
+"watch": false
+},
+{
+"title": "Luca Ravenna",
+"start": "2027-02-13",
+"end": "2027-02-13",
+"venue": "Teatro Comunale",
+"place": "Sassari",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/340030.html"
+}
+],
+"id": "6adee99a6eb7",
+"added": "",
+"watch": false
+},
+{
+"title": "Fuorigregge Tour - Matteo Gracis",
+"start": "2027-02-15",
+"end": "2027-02-15",
+"venue": "Teatro Civico Sinnai",
+"place": "Sinnai",
+"genre": "teatro",
+"sessions": [
+"2027-02-15T21:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/331837.html"
+}
+],
+"id": "398757d1d4cd",
+"added": "",
+"watch": false
+},
+{
+"title": "Luca Ravenna",
+"start": "2027-02-15",
+"end": "2027-02-15",
+"venue": "Teatro Massimo",
+"place": "Cagliari",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/335341.html"
+}
+],
+"id": "e0e35176c42d",
+"added": "",
+"watch": false
+},
+{
+"title": "Dima Watermelon: Fake European in Leeds",
+"start": "2027-02-16",
+"end": "2027-02-16",
+"venue": "The HiFi Club",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.de/e/dima-watermelon-fake-european-in-leeds-tickets-2007438435399"
+}
+],
+"id": "8fc9b8534211",
+"added": "",
+"watch": false
+},
+{
+"title": "Fuorigregge Tour - Matteo Gracis",
+"start": "2027-02-16",
+"end": "2027-02-16",
+"venue": "Teatro Civico Sassari",
+"place": "Sassari",
+"genre": "teatro",
+"sessions": [
+"2027-02-16T21:00"
+],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/331838.html"
+}
+],
+"id": "464634935691",
+"added": "",
+"watch": false
+},
+{
+"title": "Eduardo De Crescenzo - Essenze Jazz",
+"start": "2027-02-18",
+"end": "2027-02-18",
+"venue": "Teatro Massimo",
+"place": "Cagliari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/336074.html"
+}
+],
+"id": "95773b86507d",
+"added": "",
+"watch": false
+},
+{
+"title": "Gianrico Carofiglio",
+"start": "2027-02-19",
+"end": "2027-02-19",
+"venue": "Teatro Comunale",
+"place": "Sassari",
+"genre": "teatro",
+"sessions": [
+"2027-02-19T20:30"
+],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/332185.html"
+}
+],
+"id": "811490385175",
+"added": "",
+"watch": false
+},
+{
+"title": "Čajkovskij / Sini / Pagano",
+"start": "2027-02-19",
+"end": "2027-02-20",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "classica",
+"sessions": [
+"2027-02-19T20:00",
+"2027-02-20T19:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/cajkovskij-sini-pagano/"
+}
+],
+"id": "e784d5ba5195",
+"added": "",
+"watch": false
+},
+{
+"title": "Henry Paker: Pencil Case",
+"start": "2027-02-20",
+"end": "2027-02-20",
+"venue": "Leeds Playhouse",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Playhouse",
+"url": "https://www.leedsplayhouse.org.uk/event/henry-paker-pencil-case/"
+}
+],
+"id": "2702a67c60ce",
+"added": "",
+"watch": false
+},
+{
+"title": "RPM",
+"start": "2027-02-20",
+"end": "2027-02-20",
+"venue": "Leeds Playhouse",
+"place": "Leeds",
+"genre": "danza",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Playhouse",
+"url": "https://www.leedsplayhouse.org.uk/event/rpm/"
+}
+],
+"id": "3043a6297a57",
+"added": "",
+"watch": false
+},
+{
+"title": "The School of Magic",
+"start": "2027-02-20",
+"end": "2027-02-20",
+"venue": "Teatro Doglio",
+"place": "Cagliari",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/621191",
+"city": "cagliari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/the-school-of-magic"
+}
+],
+"id": "7724ae877ac9",
+"added": "",
+"watch": false
+},
+{
+"title": "Michael McIntyre: New Material",
+"start": "2027-02-22",
+"end": "2027-02-22",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/michael-mcintyre-2027/"
+}
+],
+"id": "5ca210e2897c",
+"added": "",
+"watch": false
+},
+{
+"title": "Tiziano La Bella - In buona fede",
+"start": "2027-02-22",
+"end": "2027-02-22",
+"venue": "Teatro Massimo",
+"place": "Cagliari",
+"genre": "comicita",
+"sessions": [
+"2027-02-22T21:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/336081.html"
+}
+],
+"id": "c0f0417ea57f",
+"added": "",
+"watch": false
+},
+{
+"title": "The Other Side of Murder",
+"start": "2027-02-23",
+"end": "2027-02-27",
+"venue": "Leeds Playhouse",
+"place": "Leeds",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Playhouse",
+"url": "https://www.leedsplayhouse.org.uk/event/the-other-side-of-murder/"
+}
+],
+"id": "0bd20ac8dc86",
+"added": "",
+"watch": false
+},
+{
+"title": "Tiziano La Bella - In buona fede",
+"start": "2027-02-23",
+"end": "2027-02-23",
+"venue": "Palazzo di Citta' Sassari",
+"place": "Sassari",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/339059.html"
+}
+],
+"id": "26b54c001920",
+"added": "",
+"watch": false
+},
+{
+"title": "The Stand-up Experience",
+"start": "2027-02-25",
+"end": "2027-02-25",
+"venue": "Wavio Room",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/the-stand-up-experience-tickets-2005498952353"
+}
+],
+"id": "417b0f8b740f",
+"added": "",
+"watch": false
+},
+{
+"title": "the biggest Problem in the world • Victor Patrascan in Cagliari",
+"start": "2027-02-26",
+"end": "2027-02-26",
+"venue": "EXMA - Centro Comunale d'Arte e Cultura",
+"place": "Cagliari",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/the-biggest-problem-in-the-world-victor-patrascan-in-cagliari-tickets-2005639637145"
+}
+],
+"id": "5f5a789cfad1",
+"added": "",
+"watch": false
+},
+{
+"title": "Dente e Guido Catalano - Ancora Insieme",
+"start": "2027-02-27",
+"end": "2027-02-27",
+"venue": "Teatro Doglio",
+"place": "Cagliari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/641949/dente-e-guido-catalano-ancora-insieme-teatro-doglio-cagliari",
+"city": "cagliari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/dente-e-guido-catalano-ancora-insieme"
+}
+],
+"id": "a60693552456",
+"added": "",
+"watch": false
+},
+{
+"title": "Federica Camba e Gianluca Scintilla Fubelli - Io Marte, tu Mercole R-Evolution",
+"start": "2027-03-06",
+"end": "2027-03-06",
+"venue": "Teatro Doglio",
+"place": "Cagliari",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/337477.html"
+}
+],
+"id": "e6a3ce9919a5",
+"added": "",
+"watch": false
+},
+{
+"title": "EDOARDO LEO in Ti racconto una storia",
+"start": "2027-03-07",
+"end": "2027-03-07",
+"venue": "Nuovo Teatro Comunale",
+"place": "Sassari",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/644058/edoardo-leo-in-ti-racconto-una-storia-teatro-comunale-sassari",
+"city": "sassari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/edoardo-leo-in-ti-racconto-una-storia"
+}
+],
+"id": "f2cacda43381",
+"added": "",
+"watch": false
+},
+{
+"title": "Parliamo d’opera: Alcina – incontro d'approfondimento",
+"start": "2027-03-07",
+"end": "2027-03-07",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "incontro",
+"sessions": [
+"2027-03-07T11:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/parliamo-dopera-alcina/"
+}
+],
+"id": "ffd36ba0482c",
+"added": "",
+"watch": false
+},
+{
+"title": "EDOARDO LEO in Ti racconto una storia",
+"start": "2027-03-08",
+"end": "2027-03-08",
+"venue": "Auditorium del Conservatorio",
+"place": "Cagliari",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/644322/edoardo-leo-in-ti-racconto-una-storia-",
+"city": "cagliari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/edoardo-leo-in-ti-racconto-una-storia-1"
+}
+],
+"id": "77cc7396ba49",
+"added": "",
+"watch": false
+},
+{
+"title": "Casa Abis - Ancora in 2",
+"start": "2027-03-09",
+"end": "2027-03-09",
+"venue": "Teatro Politeama Verdi",
+"place": "Sassari",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/340105.html"
+}
+],
+"id": "57881796d820",
+"added": "",
+"watch": false
+},
+{
+"title": "WALTER VELTRONI - Le emozioni che abbiamo vissuto. Gli anni '70, sole e luna",
+"start": "2027-03-09",
+"end": "2027-03-09",
+"venue": "Auditorium del Conservatorio",
+"place": "Cagliari",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/643842/walter-veltroni-le-emozioni-che-abbiamo-vissuto-gli-anni-70-sole-e-luna-auditorium-del-conservatorio",
+"city": "cagliari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/walter-veltroni-le-emozioni-che-abbiamo-vissuto-gli-anni-70-sole-e-luna"
+}
+],
+"id": "ffe87ccf672c",
+"added": "",
+"watch": false
+},
+{
+"title": "Alcina – Georg Friedrich Händel",
+"start": "2027-03-10",
+"end": "2027-03-14",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "opera",
+"sessions": [
+"2027-03-10T20:00",
+"2027-03-11T19:00",
+"2027-03-12T20:00",
+"2027-03-13T19:00",
+"2027-03-14T17:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/alcina/"
+},
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/331939.html"
+}
+],
+"tickets": "",
+"id": "70b2222ed03b",
+"added": "",
+"watch": false
+},
+{
+"title": "WALTER VELTRONI - Le emozioni che abbiamo vissuto. Gli anni '70, sole e luna",
+"start": "2027-03-10",
+"end": "2027-03-10",
+"venue": "Nuovo Teatro Comunale",
+"place": "Sassari",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/644116/walter-veltroni-le-emozioni-che-abbiamo-vissuto-gli-anni-70-sole-e-luna-",
+"city": "sassari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/walter-veltroni-le-emozioni-che-abbiamo-vissuto-gli-anni-70-sole-e-luna-1"
+}
+],
+"id": "088e9c81385b",
+"added": "",
+"watch": false
+},
+{
+"title": "Abbi Pazienza di Pierluca Mariti",
+"start": "2027-03-13",
+"end": "2027-03-13",
+"venue": "Teatro Doglio",
+"place": "Cagliari",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/617991/abbi-pazienza-di-pierluca-mariti-teatro-doglio-cagliari",
+"city": "cagliari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/abbi-pazienza-di-pierluca-mariti"
+}
+],
+"id": "7b6d6f0b2824",
+"added": "",
+"watch": false
+},
+{
+"title": "Matt Johnson: Twigs for a Nest",
+"start": "2027-03-13",
+"end": "2027-06-27",
+"venue": "Yorkshire Sculpture Park",
+"place": "West Bretton",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Yorkshire Sculpture Park",
+"url": "https://ysp.org.uk/whats-on/exhibitions/matt-johnson-twigs-for-a-nest"
+}
+],
+"id": "9440406c561c",
+"added": "",
+"watch": false
+},
+{
+"title": "9 to 5 the Musical",
+"start": "2027-03-16",
+"end": "2027-03-21",
+"venue": "Leeds Grand Theatre",
+"place": "Leeds",
+"genre": "musical",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/laos-9-to-5-2027/"
+}
+],
+"id": "08fd5a1bf4ce",
+"added": "",
+"watch": false
+},
+{
+"title": "Paolo Nori racconta Il Maestro e Margherita -Sympathy for the Devil",
+"start": "2027-03-17",
+"end": "2027-03-17",
+"venue": "Teatro Verdi",
+"place": "Sassari",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/643153/paolo-nori-racconta-il-maestro-e-margherita-sympathy-for-the-devil-teatro-verdi-sassari",
+"city": "sassari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/paolo-nori-racconta-il-maestro-e-margherita-sympathy-for-the-devil"
+}
+],
+"id": "458ad3d85488",
+"added": "",
+"watch": false
+},
+{
+"title": "Beethoven 5 / Mahler 5 / Battistoni",
+"start": "2027-03-19",
+"end": "2027-03-20",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "classica",
+"sessions": [
+"2027-03-19T20:00",
+"2027-03-20T19:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/beethoven-5-mahler-5-battistoni/"
+}
+],
+"id": "fb222af27737",
+"added": "",
+"watch": false
+},
+{
+"title": "Fabio Concato - Altro di Me",
+"start": "2027-03-20",
+"end": "2027-03-20",
+"venue": "Auditorium del Conservatorio di musica di Cagliari",
+"place": "Cagliari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/336094.html"
+}
+],
+"id": "62c33d65a76c",
+"added": "",
+"watch": false
+},
+{
+"title": "Keighley Comedy Corner 4",
+"start": "2027-03-20",
+"end": "2027-03-20",
+"venue": "The MAC",
+"place": "Keighley",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/keighley-comedy-corner-4-tickets-2001688833184"
+}
+],
+"id": "b1efaf333df5",
+"added": "",
+"watch": false
+},
+{
+"title": "L’Ape Maia – Il Musical",
+"start": "2027-03-20",
+"end": "2027-03-20",
+"venue": "Teatro Doglio",
+"place": "Cagliari",
+"genre": "musical",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/621198",
+"city": "cagliari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/l-ape-maia-il-musical"
+}
+],
+"id": "a242af77dd8b",
+"added": "",
+"watch": false
+},
+{
+"title": "Stand Up to Suicide",
+"start": "2027-03-20",
+"end": "2027-03-20",
+"venue": "Mapplewell & Staincross Village Hall Ltd",
+"place": "Mapplewell",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/stand-up-to-suicide-tickets-1998549839369"
+}
+],
+"id": "78e6bb001939",
+"added": "",
+"watch": false
+},
+{
+"title": "Blazin’ Fiddles with Natalie MacMaster and Donnell Leahy",
+"start": "2027-03-21",
+"end": "2027-03-21",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/blazin-fiddles-2027/"
+}
+],
+"id": "c89e6335f13e",
+"added": "",
+"watch": false
+},
+{
+"title": "Fabio Concato - Altro di Me",
+"start": "2027-03-21",
+"end": "2027-03-21",
+"venue": "Teatro Comunale",
+"place": "Sassari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/336093.html"
+}
+],
+"id": "bf31841b3186",
+"added": "",
+"watch": false
+},
+{
+"title": "Andy Irvine",
+"start": "2027-03-23",
+"end": "2027-03-23",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/andy-irvine-2027/"
+}
+],
+"id": "f02d681abd9f",
+"added": "",
+"watch": false
+},
+{
+"title": "Hadestown",
+"start": "2027-03-23",
+"end": "2027-03-27",
+"venue": "Leeds Grand Theatre",
+"place": "Leeds",
+"genre": "musical",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/hadestown-2027/"
+}
+],
+"id": "8d9e1f122f5f",
+"added": "",
+"watch": false
+},
+{
+"title": "Matthäus-Passion / Currentzis",
+"start": "2027-03-24",
+"end": "2027-03-24",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "classica",
+"sessions": [
+"2027-03-24T20:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/matthaus-passion-currentzis/"
+}
+],
+"id": "68d963e6c026",
+"added": "",
+"watch": false
+},
+{
+"title": "John Chamberlain",
+"start": "2027-03-26",
+"end": "2027-09-05",
+"venue": "Yorkshire Sculpture Park",
+"place": "West Bretton",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Yorkshire Sculpture Park",
+"url": "https://ysp.org.uk/whats-on/exhibitions/john-chamberlain"
+}
+],
+"id": "01628895b214",
+"added": "",
+"watch": false
+},
+{
+"title": "Singin' in the Rain",
+"start": "2027-03-30",
+"end": "2027-04-03",
+"venue": "Leeds Grand Theatre",
+"place": "Leeds",
+"genre": "musical",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/singin-in-the-rain-2027/"
+}
+],
+"id": "f94f0647ccad",
+"added": "",
+"watch": false
+},
+{
+"title": "PFM - On the Road again",
+"start": "2027-04-01",
+"end": "2027-04-01",
+"venue": "Auditorium del Conservatorio",
+"place": "Cagliari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/642279/pfm-on-the-road-again-auditorium-del-conservatorio-cagliari",
+"city": "cagliari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/pfm-on-the-road-again"
+}
+],
+"id": "b4ff407acce3",
+"added": "",
+"watch": false
+},
+{
+"title": "PFM -On the Road again",
+"start": "2027-04-02",
+"end": "2027-04-02",
+"venue": "Nuovo Teatro Comunale",
+"place": "Sassari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/642282",
+"city": "sassari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/pfm-on-the-road-again-1"
+}
+],
+"id": "e1de3f308d9e",
+"added": "",
+"watch": false
+},
+{
+"title": "James Bond Concert Spectacular at Victoria Theatre Halifax",
+"start": "2027-04-03",
+"end": "2027-04-03",
+"venue": "Victoria Theatre Halifax",
+"place": "Halifax",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/james-bond-concert-spectacular-at-victoria-theatre-halifax-tickets-2002994571683"
+}
+],
+"id": "006e8880f0e1",
+"added": "",
+"watch": false
+},
+{
+"title": "Nanowar Of Steel",
+"start": "2027-04-03",
+"end": "2027-04-03",
+"venue": "CUEVAROCK",
+"place": "Quartucciu",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-ticket/645063/nanowar-of-steel-cuevarock-quartucciu",
+"city": "cagliari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/nanowar-of-steel"
+}
+],
+"id": "85e635019e48",
+"added": "",
+"watch": false
+},
+{
+"title": "Ruggero De I Timidi - Timidissimo Me",
+"start": "2027-04-03",
+"end": "2027-04-03",
+"venue": "Teatro Politeama Verdi",
+"place": "Sassari",
+"genre": "comicita",
+"sessions": [
+"2027-04-03T21:00"
+],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/329079.html"
+}
+],
+"id": "6b4813694a49",
+"added": "",
+"watch": false
+},
+{
+"title": "Parliamo d’opera: Die Zauberflöte – incontro d'approfondimento",
+"start": "2027-04-04",
+"end": "2027-04-04",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "incontro",
+"sessions": [
+"2027-04-04T11:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/parliamo-dopera-die-zauberflote/"
+}
+],
+"id": "489c0a6ddf8c",
+"added": "",
+"watch": false
+},
+{
+"title": "Ruggero De I Timidi - Timidissimo Me",
+"start": "2027-04-04",
+"end": "2027-04-04",
+"venue": "Teatro Si' e Boi Selargius",
+"place": "Selargius",
+"genre": "comicita",
+"sessions": [
+"2027-04-04T21:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/329078.html"
+}
+],
+"id": "3207f5aec9f8",
+"added": "",
+"watch": false
+},
+{
+"title": "i MUSICI DI GUCCINI : Libera Nos Domine",
+"start": "2027-04-08",
+"end": "2027-04-08",
+"venue": "Auditorium del Conservatorio",
+"place": "Cagliari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/645323/i-musici-di-guccini--libera-nos-domine-auditorium-del-conservatorio-cagliari",
+"city": "cagliari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/i-musici-di-guccini-libera-nos-domine"
+}
+],
+"id": "4fbc94ab944c",
+"added": "",
+"watch": false
+},
+{
+"title": "ABBATIME – Tribute Show",
+"start": "2027-04-09",
+"end": "2027-04-09",
+"venue": "Teatro Doglio",
+"place": "Cagliari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/645081/abbatime--tribute-show-teatro-doglio-cagliari",
+"city": "cagliari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/abbatime-tribute-show"
+}
+],
+"id": "a48cd684362e",
+"added": "",
+"watch": false
+},
+{
+"title": "Die Zauberflöte – Wolfgang Amadeus Mozart",
+"start": "2027-04-09",
+"end": "2027-04-17",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "opera",
+"sessions": [
+"2027-04-09T20:00",
+"2027-04-10T19:00",
+"2027-04-11T17:00",
+"2027-04-13T20:00",
+"2027-04-14T20:00",
+"2027-04-15T19:00",
+"2027-04-16T20:00",
+"2027-04-17T19:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/die-zauberflote/"
+},
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/331940.html"
+}
+],
+"tickets": "",
+"id": "b3ad9e6a199e",
+"added": "",
+"watch": false
+},
+{
+"title": "Daniele Gattano -MINIMI SISTEMI E POCO ALTRO",
+"start": "2027-04-10",
+"end": "2027-04-10",
+"venue": "Teatro Doglio",
+"place": "Cagliari",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/621258/minimi-sistemi-e-poco-altro-di-daniele-gattano-teatro-doglio-cagliari",
+"city": "cagliari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/daniele-gattano-minimi-sistemi-e-poco-altro"
+}
+],
+"id": "bae34864f8ed",
+"added": "",
+"watch": false
+},
+{
+"title": "Sigfrido Ranucci - DIARIO DI UN TRAPEZISTA",
+"start": "2027-04-10",
+"end": "2027-04-10",
+"venue": "Auditorium del Conservatorio",
+"place": "Cagliari",
+"genre": "teatro",
+"sessions": [
+"2027-04-10T21:00"
+],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/613620/sigfrido-ranucci-diario-di-un-trapezista-auditorium-del-conservatorio",
+"city": "cagliari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/sigfrido-ranucci-diario-di-un-trapezista-1"
+},
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/335342.html"
+}
+],
+"id": "1d25c28d2e68",
+"added": "",
+"watch": false
+},
+{
+"title": "Sigfrido Ranucci",
+"start": "2027-04-11",
+"end": "2027-04-11",
+"venue": "Teatro Civico Gavino Ballero",
+"place": "Alghero",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/340018.html"
+}
+],
+"id": "15f6cc35d475",
+"added": "",
+"watch": false
+},
+{
+"title": "The Stand-up Experience",
+"start": "2027-04-12",
+"end": "2027-04-12",
+"venue": "The Snug @ Hyde Park Book Club",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/the-stand-up-experience-tickets-2002747968085"
+}
+],
+"id": "b827120af52b",
+"added": "",
+"watch": false
+},
+{
+"title": "To Sir, With Love",
+"start": "2027-04-15",
+"end": "2027-05-01",
+"venue": "Leeds Grand Theatre",
+"place": "Leeds",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/to-sir-with-love-2027/"
+}
+],
+"id": "aa4a124407ba",
+"added": "",
+"watch": false
+},
+{
+"title": "A Night at the Opera and Ballet Concert - Ilkley Philharmonic",
+"start": "2027-04-17",
+"end": "2027-04-17",
+"venue": "King’s Hall & Winter Garden",
+"place": "Ilkley",
+"genre": "danza",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/a-night-at-the-opera-and-ballet-concert-ilkley-philharmonic-tickets-1996327814232"
+}
+],
+"id": "3b3f6f05e60d",
+"added": "",
+"watch": false
+},
+{
+"title": "Marco Masini",
+"start": "2027-04-17",
+"end": "2027-04-17",
+"venue": "Teatro Comunale",
+"place": "Sassari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/339255.html"
+},
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/marco-masini"
+}
+],
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/643502/marco-masini-teatro-comunale-sassari",
+"id": "a1bdfcdcdaf0",
+"added": "",
+"watch": false
+},
+{
+"title": "ROBERTO VECCHIONI - Ancora sogni",
+"start": "2027-04-21",
+"end": "2027-04-21",
+"venue": "Teatro Lirico",
+"place": "Cagliari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/645070/roberto-vecchioni-teatro-lirico-cagliari",
+"city": "cagliari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/roberto-vecchioni-ancora-sogni"
+}
+],
+"id": "39629ea275c6",
+"added": "",
+"watch": false
+},
+{
+"title": "Simon Evans is Staring at the Sun",
+"start": "2027-04-21",
+"end": "2027-04-21",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/simon-evans-2027/"
+}
+],
+"id": "922b4351e5d8",
+"added": "",
+"watch": false
+},
+{
+"title": "Angelo Duro - Chiedo scusa a tutti",
+"start": "2027-04-27",
+"end": "2027-04-27",
+"venue": "Teatro Comunale",
+"place": "Sassari",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/336146.html"
+}
+],
+"id": "1b0e3ac2e5d4",
+"added": "",
+"watch": false
+},
+{
+"title": "Carmen – Compañía Antonio Gades",
+"start": "2027-04-27",
+"end": "2027-04-29",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "danza",
+"sessions": [
+"2027-04-27T20:00",
+"2027-04-28T20:00",
+"2027-04-29T20:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/carmen/"
+}
+],
+"id": "51ad11be6817",
+"added": "",
+"watch": false
+},
+{
+"title": "Daniele Silvestri",
+"start": "2027-04-27",
+"end": "2027-04-28",
+"venue": "Teatro Massimo",
+"place": "Cagliari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/336108.html"
+}
+],
+"id": "773098629ccf",
+"added": "",
+"watch": false
+},
+{
+"title": "Angelo Duro - Chiedo scusa a tutti",
+"start": "2027-04-29",
+"end": "2027-04-30",
+"venue": "Teatro Massimo",
+"place": "Cagliari",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/336127.html"
+}
+],
+"id": "214399da1b09",
+"added": "",
+"watch": false
+},
+{
+"title": "The Uncrackable Case",
+"start": "2027-05-01",
+"end": "2027-05-01",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/the-uncrackable-case-2027/"
+}
+],
+"id": "a45acd2c28cf",
+"added": "",
+"watch": false
+},
+{
+"title": "Joanne Shaw Taylor",
+"start": "2027-05-03",
+"end": "2027-05-03",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/joanne-shaw-taylor-2027/"
+}
+],
+"id": "88da948622e0",
+"added": "",
+"watch": false
+},
+{
+"title": "Ubaldo Pantani - Inimitabile",
+"start": "2027-05-04",
+"end": "2027-05-04",
+"venue": "Teatro Massimo",
+"place": "Cagliari",
+"genre": "comicita",
+"sessions": [
+"2027-05-04T21:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/330973.html"
+}
+],
+"id": "279a04dc6ab4",
+"added": "",
+"watch": false
+},
+{
+"title": "Duo Dallagnese / Virtuosismo a 4 mani",
+"start": "2027-05-05",
+"end": "2027-05-05",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "classica",
+"sessions": [
+"2027-05-05T20:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/duo-dallagnese-virtuosismo-a-4-mani/"
+}
+],
+"id": "3e4b2a46068e",
+"added": "",
+"watch": false
+},
+{
+"title": "Signora Agnese : Il Mistero della Goccia",
+"start": "2027-05-08",
+"end": "2027-05-08",
+"venue": "Teatro Verdi",
+"place": "Sassari",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/644176/il-mistero-della-goccia-teatro-verdi-sassari",
+"city": "sassari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/signora-agnese-il-mistero-della-goccia"
+}
+],
+"id": "10c392a132ec",
+"added": "",
+"watch": false
+},
+{
+"title": "Blood Brothers",
+"start": "2027-05-11",
+"end": "2027-05-15",
+"venue": "Leeds Grand Theatre",
+"place": "Leeds",
+"genre": "musical",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/blood-brothers-2027/"
+}
+],
+"id": "5dca29781702",
+"added": "",
+"watch": false
+},
+{
+"title": "Count Binface: Face of the Establishment",
+"start": "2027-05-11",
+"end": "2027-05-11",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/count-binface-2027/"
+}
+],
+"id": "34e060ca0c8d",
+"added": "",
+"watch": false
+},
+{
+"title": "Paolo Crepet - Riprendersi L'Anima",
+"start": "2027-05-12",
+"end": "2027-05-12",
+"venue": "Teatro Comunale",
+"place": "Sassari",
+"genre": "teatro",
+"sessions": [
+"2027-05-12T20:30"
+],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/328224.html"
+}
+],
+"id": "802a5c7fafc4",
+"added": "",
+"watch": false
+},
+{
+"title": "Parliamo d’opera: Maria Stuarda – incontro d'approfondimento",
+"start": "2027-05-16",
+"end": "2027-05-16",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "incontro",
+"sessions": [
+"2027-05-16T11:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/parliamo-dopera-maria-stuarda/"
+}
+],
+"id": "235ea15c1e86",
+"added": "",
+"watch": false
+},
+{
+"title": "Dirty Dancing: The Classic Story on Stage",
+"start": "2027-05-18",
+"end": "2027-05-22",
+"venue": "Leeds Grand Theatre",
+"place": "Leeds",
+"genre": "musical",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/dirty-dancing-2027/"
+}
+],
+"id": "8b35cfe118c6",
+"added": "",
+"watch": false
+},
+{
+"title": "Maria Stuarda – Gaetano Donizetti",
+"start": "2027-05-19",
+"end": "2027-05-23",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "opera",
+"sessions": [
+"2027-05-19T20:00",
+"2027-05-20T19:00",
+"2027-05-21T20:00",
+"2027-05-22T19:00",
+"2027-05-23T17:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/maria-stuarda/"
+},
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/331941.html"
+}
+],
+"tickets": "",
+"id": "b97b91156251",
+"added": "",
+"watch": false
+},
+{
+"title": "Katia Follesa - No Vabbe' Mi Adoro",
+"start": "2027-05-24",
+"end": "2027-05-25",
+"venue": "Teatro Massimo",
+"place": "Cagliari",
+"genre": "comicita",
+"sessions": [
+"2027-05-25T21:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/335343.html"
+}
+],
+"id": "49c4902121a6",
+"added": "",
+"watch": false
+},
+{
+"title": "Katia Follesa - No Vabbe' Mi Adoro",
+"start": "2027-05-26",
+"end": "2027-05-26",
+"venue": "Teatro Comunale",
+"place": "Sassari",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/337771.html"
+}
+],
+"id": "0d92160b649f",
+"added": "",
+"watch": false
+},
+{
+"title": "Bach / Mozart / Sarasate / Milenkovich",
+"start": "2027-05-28",
+"end": "2027-05-29",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "classica",
+"sessions": [
+"2027-05-28T20:00",
+"2027-05-29T19:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/bach-mozart-sarasate-milenkovich/"
+}
+],
+"id": "157b8ebe4ef6",
+"added": "",
+"watch": false
+},
+{
+"title": "Eleazaro Rossi - KAMIKAZE",
+"start": "2027-05-29",
+"end": "2027-05-29",
+"venue": "Teatro Massimo",
+"place": "Cagliari",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/335344.html"
+}
+],
+"id": "a1b04076f8a9",
+"added": "",
+"watch": false
+},
+{
+"title": "Fifty: 50 UK-based artists born in YSP's lifetime",
+"start": "2027-05-29",
+"end": "2027-10-03",
+"venue": "Yorkshire Sculpture Park",
+"place": "West Bretton",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Yorkshire Sculpture Park",
+"url": "https://ysp.org.uk/whats-on/exhibitions/fifty"
+}
+],
+"id": "8afe1b74431c",
+"added": "",
+"watch": false
+},
+{
+"title": "Giuseppe Ninno Citofonare casa Imbarazzi",
+"start": "2027-05-30",
+"end": "2027-05-30",
+"venue": "Teatro Massimo",
+"place": "Cagliari",
+"genre": "comicita",
+"sessions": [
+"2027-05-30T17:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/335345.html"
+}
+],
+"id": "c46d6588d182",
+"added": "",
+"watch": false
+},
+{
+"title": "Grease",
+"start": "2027-05-31",
+"end": "2027-06-05",
+"venue": "Leeds Grand Theatre",
+"place": "Leeds",
+"genre": "musical",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/grease-2027/"
+}
+],
+"id": "7e95e89bf10f",
+"added": "",
+"watch": false
+},
+{
+"title": "Cenerentola – Les Ballets de Monte Carlo",
+"start": "2027-06-04",
+"end": "2027-06-06",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "danza",
+"sessions": [
+"2027-06-04T20:00",
+"2027-06-05T19:00",
+"2027-06-06T17:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/cenerentola/"
+}
+],
+"id": "ceae2ff43a25",
+"added": "",
+"watch": false
+},
+{
+"title": "Jersey Boys",
+"start": "2027-06-07",
+"end": "2027-06-19",
+"venue": "Leeds Grand Theatre",
+"place": "Leeds",
+"genre": "musical",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/jersey-boys-2027/"
+}
+],
+"id": "efabe740bbac",
+"added": "",
+"watch": false
+},
+{
+"title": "Beethoven / Liszt / Abel / Armellini",
+"start": "2027-06-11",
+"end": "2027-06-12",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "classica",
+"sessions": [
+"2027-06-11T20:00",
+"2027-06-12T19:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/beethoven-liszt-abel-armellini/"
+}
+],
+"id": "58e99ae0de61",
+"added": "",
+"watch": false
+},
+{
+"title": "Keighley Comedy Corner 5 - An Evening With Sol Bernstein",
+"start": "2027-06-12",
+"end": "2027-06-12",
+"venue": "The MAC",
+"place": "Keighley",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/keighley-comedy-corner-5-an-evening-with-sol-bernstein-tickets-2002519356301"
+}
+],
+"id": "488ab65c2ec3",
+"added": "",
+"watch": false
+},
+{
+"title": "CONCERTS 2026-27 - Ilkley Philharmonic Orchestra",
+"start": "2027-06-13",
+"end": "2027-06-13",
+"venue": "All Saints' Parish Church, Ilkley",
+"place": "Ilkley",
+"genre": "classica",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/concerts-2026-27-ilkley-philharmonic-orchestra-tickets-1996327184348"
+}
+],
+"id": "0aed1d77b482",
+"added": "",
+"watch": false
+},
+{
+"title": "Alpensinfonie / Bignamini",
+"start": "2027-06-18",
+"end": "2027-06-19",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "classica",
+"sessions": [
+"2027-06-18T20:00",
+"2027-06-19T19:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/alpensinfonie-bignamini/"
+}
+],
+"id": "1136c52521ce",
+"added": "",
+"watch": false
+},
+{
+"title": "Legends of the Ashes with Simon Hughes",
+"start": "2027-06-24",
+"end": "2027-06-24",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/legends-of-the-ashes-2027/"
+}
+],
+"id": "1b8cfa323ab2",
+"added": "",
+"watch": false
+},
+{
+"title": "Henry Moore Maquettes",
+"start": "2027-07-02",
+"end": "2028-01-09",
+"venue": "Henry Moore Institute",
+"place": "Leeds",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Henry Moore Institute e Leeds Art Gallery",
+"url": "https://henry-moore.org/whats-on/henry-moore-maquettes/"
+}
+],
+"id": "6a86a57cfd1b",
+"added": "",
+"watch": false
+},
+{
+"title": "Scott Bennett: Stuff",
+"start": "2027-07-04",
+"end": "2027-09-11",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/scott-bennett-2027/"
+}
+],
+"id": "18aef05addf6",
+"added": "",
+"watch": false
+},
+{
+"title": "Agatha Christie's The Mousetrap",
+"start": "2027-07-06",
+"end": "2027-07-10",
+"venue": "Leeds Grand Theatre",
+"place": "Leeds",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/the-mousetrap-2027/"
+}
+],
+"id": "f3a6ace2a1c6",
+"added": "",
+"watch": false
+},
+{
+"title": "Penfold Press: Partners in Print",
+"start": "2027-07-10",
+"end": "2027-11-07",
+"venue": "Yorkshire Sculpture Park",
+"place": "West Bretton",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Yorkshire Sculpture Park",
+"url": "https://ysp.org.uk/whats-on/exhibitions/penfold-press-partners-in-print"
+}
+],
+"id": "30861184d9c3",
+"added": "",
+"watch": false
+},
+{
+"title": "LGYT's Cinderella",
+"start": "2027-07-23",
+"end": "2027-07-25",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/lgyt-cinderella-2027/"
+}
+],
+"id": "fa4ed73cc0a6",
+"added": "",
+"watch": false
+},
+{
+"title": "Claudio Baglioni",
+"start": "2027-08-03",
+"end": "2027-08-03",
+"venue": "Anfiteatro Ivan Graziani Alghero",
+"place": "Alghero",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/338359.html"
+}
+],
+"id": "21114f349ee9",
+"added": "",
+"watch": false
+},
+{
+"title": "Time in Jazz 2027 con Paolo Fresu",
+"start": "2027-08-06",
+"end": "2027-08-16",
+"venue": "Piazza del Popolo Berchidda",
+"place": "Berchidda",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/340724.html"
+}
+],
+"id": "e38d4e790631",
+"added": "",
+"watch": false
+},
+{
+"title": "The Rod Stewart SONGBOOK",
+"start": "2027-08-07",
+"end": "2027-08-07",
+"venue": "Halifax Minster",
+"place": "HALIFAX",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/the-rod-stewart-songbook-tickets-2004645974072"
+}
+],
+"id": "59419e85ab32",
+"added": "",
+"watch": false
+},
+{
+"title": "Cecilia Bartoli / Les Musiciens du Prince",
+"start": "2027-09-18",
+"end": "2027-09-18",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "classica",
+"sessions": [
+"2027-09-18T20:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/cecilia-bartoli-les-musiciens-du-prince/"
+}
+],
+"id": "fd41821d84c5",
+"added": "",
+"watch": false
+},
+{
+"title": "We Saw That: Don't Die on that Hill",
+"start": "2027-09-19",
+"end": "2027-09-19",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/we-saw-that-2027/"
+}
+],
+"id": "c2fae942a562",
+"added": "",
+"watch": false
+},
+{
+"title": "Parliamo d’opera: La bohème – incontro d'approfondimento",
+"start": "2027-09-26",
+"end": "2027-09-26",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "incontro",
+"sessions": [
+"2027-09-26T11:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/parliamo-dopera-la-boheme/"
+}
+],
+"id": "549cad303d4a",
+"added": "",
+"watch": false
+},
+{
+"title": "La bohème – Giacomo Puccini",
+"start": "2027-09-28",
+"end": "2027-10-03",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "opera",
+"sessions": [
+"2027-09-28T20:00",
+"2027-09-29T20:00",
+"2027-09-30T19:00",
+"2027-10-01T20:00",
+"2027-10-02T19:00",
+"2027-10-03T17:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/la-boheme/"
+},
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/331942.html"
+}
+],
+"tickets": "",
+"id": "5739e5a78d4a",
+"added": "",
+"watch": false
+},
+{
+"title": "European Jazz Conference – Alghero Music Week",
+"start": "2027-09-30",
+"end": "2027-10-03",
+"venue": "Alghero Alghero",
+"place": "Alghero",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "sassari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/331989.html"
+}
+],
+"id": "3a97fd920bfe",
+"added": "",
+"watch": false
+},
+{
+"title": "Scott Bennett: Blood Sugar Baby",
+"start": "2027-10-03",
+"end": "2027-10-03",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/scott-bennett-oct-2027/"
+}
+],
+"id": "36a12b53e9bb",
+"added": "",
+"watch": false
+},
+{
+"title": "Missa solemnis / Steinberg",
+"start": "2027-10-08",
+"end": "2027-10-09",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "classica",
+"sessions": [
+"2027-10-08T20:00",
+"2027-10-09T19:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/missa-solemnis-steinberg/"
+}
+],
+"id": "0f33ed70fef1",
+"added": "",
+"watch": false
+},
+{
+"title": "COBO : Comedy Shutdown Black History Month Special – Leeds",
+"start": "2027-10-24",
+"end": "2027-10-24",
+"venue": "The Wardrobe",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/cobo-comedy-shutdown-black-history-month-special-leeds-tickets-2005499544123"
+}
+],
+"id": "836eabf85174",
+"added": "",
+"watch": false
+},
+{
+"title": "Parliamo d’opera: Candide – incontro d'approfondimento",
+"start": "2027-10-24",
+"end": "2027-10-24",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "incontro",
+"sessions": [
+"2027-10-24T11:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/parliamo-dopera-candide/"
+}
+],
+"id": "d56204c87788",
+"added": "",
+"watch": false
+},
+{
+"title": "Candide – Leonard Bernstein",
+"start": "2027-10-27",
+"end": "2027-11-03",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "opera",
+"sessions": [
+"2027-10-27T20:00",
+"2027-10-28T19:00",
+"2027-10-29T20:00",
+"2027-11-02T20:00",
+"2027-11-03T20:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/candide/"
+},
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/331943.html"
+}
+],
+"tickets": "",
+"id": "fbb446f05180",
+"added": "",
+"watch": false
+},
+{
+"title": "Cornelia Parker",
+"start": "2027-11-06",
+"end": "2028-04-23",
+"venue": "Yorkshire Sculpture Park",
+"place": "West Bretton",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Yorkshire Sculpture Park",
+"url": "https://ysp.org.uk/whats-on/exhibitions/cornelia-parker"
+}
+],
+"id": "6336c6b13dfd",
+"added": "",
+"watch": false
+},
+{
+"title": "Café Müller / La sagra della Primavera – Tanztheater Wuppertal Pina Bausch",
+"start": "2027-11-11",
+"end": "2027-11-14",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "danza",
+"sessions": [
+"2027-11-11T20:00",
+"2027-11-12T20:00",
+"2027-11-13T19:00",
+"2027-11-14T17:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/cafe-muller-la-sagra-della-primavera/"
+}
+],
+"id": "59a43795ae78",
+"added": "",
+"watch": false
+},
+{
+"title": "Mnozil Brass",
+"start": "2027-11-17",
+"end": "2027-11-17",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "classica",
+"sessions": [
+"2027-11-17T20:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/mnozil-brass/"
+}
+],
+"id": "77dee20cac91",
+"added": "",
+"watch": false
+},
+{
+"title": "Kate Jenkins: Kate’s Table",
+"start": "2027-11-20",
+"end": "2028-02-27",
+"venue": "Yorkshire Sculpture Park",
+"place": "West Bretton",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Yorkshire Sculpture Park",
+"url": "https://ysp.org.uk/whats-on/exhibitions/kate-jenkins-kates-table"
+}
+],
+"id": "5bf57374bef6",
+"added": "",
+"watch": false
+},
+{
+"title": "Richard O’Brien’s Rocky Horror Show",
+"start": "2027-11-22",
+"end": "2027-11-27",
+"venue": "Leeds Grand Theatre",
+"place": "Leeds",
+"genre": "musical",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/rocky-horror-show-2027/"
+}
+],
+"id": "d4dfa480696d",
+"added": "",
+"watch": false
+},
+{
+"title": "The Rock 'n' Roll Panto (2027-28)",
+"start": "2027-11-26",
+"end": "2028-01-09",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "famiglie",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/the-rock-n-roll-panto-2027-28/"
+}
+],
+"id": "13e13c33270a",
+"added": "",
+"watch": false
+},
+{
+"title": "Man in the Mirror: The Ultimate Tribute to Michael Jackson",
+"start": "2027-12-05",
+"end": "2027-12-05",
+"venue": "Leeds Grand Theatre",
+"place": "Leeds",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/man-in-the-mirror-2027/"
+}
+],
+"id": "8b1bead03b33",
+"added": "",
+"watch": false
+},
+{
+"title": "Parliamo d’opera: Falstaff – incontro d'approfondimento",
+"start": "2027-12-12",
+"end": "2027-12-12",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "incontro",
+"sessions": [
+"2027-12-12T11:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/parliamo-dopera-falstaff/"
+}
+],
+"id": "52b957663790",
+"added": "",
+"watch": false
+},
+{
+"title": "Northern Ballet's Swan Lake",
+"start": "2027-12-14",
+"end": "2027-12-31",
+"venue": "Leeds Grand Theatre",
+"place": "Leeds",
+"genre": "danza",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/nb-swan-lake-2027/"
+}
+],
+"id": "7f3c52b6f606",
+"added": "",
+"watch": false
+},
+{
+"title": "Falstaff – Giuseppe Verdi",
+"start": "2027-12-15",
+"end": "2027-12-19",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "opera",
+"sessions": [
+"2027-12-15T20:00",
+"2027-12-16T19:00",
+"2027-12-17T20:00",
+"2027-12-18T19:00",
+"2027-12-19T17:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/falstaff/"
+},
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/331944.html"
+}
+],
+"tickets": "",
+"id": "d217b184e3db",
+"added": "",
+"watch": false
+},
+{
+"title": "Giselle – Balletto del Teatro Nazionale Serbo",
+"start": "2027-12-23",
+"end": "2027-12-26",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "danza",
+"sessions": [
+"2027-12-23T20:00",
+"2027-12-24T16:00",
+"2027-12-26T17:00"
+],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Teatro Lirico di Cagliari",
+"url": "https://www.liricocagliari.it/evento/giselle/"
+}
+],
+"id": "120170b6e423",
+"added": "",
+"watch": false
+},
+{
+"title": "George Lewis: It Goes By So Fast",
+"start": "2028-05-04",
+"end": "2028-05-04",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/george-lewis-2028/"
+}
+],
+"id": "e3979037a72c",
+"added": "",
+"watch": false
+}
+]
+}

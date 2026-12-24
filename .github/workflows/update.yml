@@ -1,0 +1,59 @@
+name: Aggiorna spettacoli
+on:
+  schedule:
+    - cron: "23 5 * * *"   # ogni mattina, 6:23 ora solare italiana
+  workflow_dispatch:
+  workflow_call:
+  push:
+    branches: [main]
+    paths: [cities.json, names.json, "collector/**", "site/index.html"]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+concurrency:
+  group: sipario
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest -q tests.test_collector
+      - run: python -m collector.run
+      - name: Salva i dati
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data site/feeds cache.json raw.json
+          git diff --cached --quiet || git commit -m "Aggiorna spettacoli $(date -u +%F)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Avvisa delle novità
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+          REPO: ${{ github.repository }}
+          PAGE: ${{ steps.deploy.outputs.page_url }}
+        run: |
+          [ -f digest.md ] || { echo "Nessuna novità oggi"; exit 0; }
+          { printf '@%s\n\n' "$OWNER"; head -c 60000 digest.md; printf '\n\n[Apri il cartellone](%s)\n' "$PAGE"; } > body.md
+          gh issue list -R "$REPO" --author "app/github-actions" --state open --search "Sipario in:title" --json number -q '.[].number' |
+            while read -r n; do gh issue close "$n" -R "$REPO"; done
+          gh issue create -R "$REPO" --title "Sipario: novità del $(date +%d/%m/%Y)" --body-file body.md --assignee "$OWNER"

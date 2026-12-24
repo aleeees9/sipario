@@ -1,0 +1,156 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sipario//IT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Stand-up a Sassari
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bd3e630693a8@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:Pino E Gli Anticorpi
+LOCATION:Tendostruttura Anfiteatro Ivan Graziani\, Alghero
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.it/e/pino-e-g
+ li-anticorpi-tickets-2007756480681
+URL:https://www.eventbrite.it/e/pino-e-gli-anticorpi-tickets-200775648068
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:650dc26ec29d@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:BENITO URGU
+LOCATION:Tendostruttura Anfiteatro Ivan Graziani\, Alghero
+DESCRIPTION:Stand-up e comicità – https://www.eventbrite.it/e/benito-u
+ rgu-tickets-2007757461615
+URL:https://www.eventbrite.it/e/benito-urgu-tickets-2007757461615
+END:VEVENT
+BEGIN:VEVENT
+UID:2085c57f5102-202701132100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270113T210000
+DTEND;TZID=Europe/Rome:20270113T230000
+SUMMARY:Panpers - Terapia di coppia
+LOCATION:Teatro Comunale\, Sassari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/332145.html
+URL:https://iltaccodibacco.it/sardegna/eventi/332145.html
+END:VEVENT
+BEGIN:VEVENT
+UID:9b661cac6167@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+TRANSP:TRANSPARENT
+SUMMARY:Ale e Franz - Capitol'Ho
+LOCATION:Teatro Comunale\, Sassari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/339973.html
+URL:https://iltaccodibacco.it/sardegna/eventi/339973.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e15ab791c8ba@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+TRANSP:TRANSPARENT
+SUMMARY:Luca Tramatzu A.I. Apparenza e Ignoranza
+LOCATION:Palazzo Civico\, Sassari
+DESCRIPTION:Stand-up e comicità – https://boxofficesardegna.it/it/luca
+ -tramatzu-a-i-apparenza-e-ignoranza
+URL:https://boxofficesardegna.it/it/luca-tramatzu-a-i-apparenza-e-ignoran
+ za
+END:VEVENT
+BEGIN:VEVENT
+UID:6adee99a6eb7@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+TRANSP:TRANSPARENT
+SUMMARY:Luca Ravenna
+LOCATION:Teatro Comunale\, Sassari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/340030.html
+URL:https://iltaccodibacco.it/sardegna/eventi/340030.html
+END:VEVENT
+BEGIN:VEVENT
+UID:26b54c001920@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+TRANSP:TRANSPARENT
+SUMMARY:Tiziano La Bella - In buona fede
+LOCATION:Palazzo di Citta' Sassari\, Sassari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/339059.html
+URL:https://iltaccodibacco.it/sardegna/eventi/339059.html
+END:VEVENT
+BEGIN:VEVENT
+UID:57881796d820@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+TRANSP:TRANSPARENT
+SUMMARY:Casa Abis - Ancora in 2
+LOCATION:Teatro Politeama Verdi\, Sassari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/340105.html
+URL:https://iltaccodibacco.it/sardegna/eventi/340105.html
+END:VEVENT
+BEGIN:VEVENT
+UID:6b4813694a49-202704032100@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;TZID=Europe/Rome:20270403T210000
+DTEND;TZID=Europe/Rome:20270403T230000
+SUMMARY:Ruggero De I Timidi - Timidissimo Me
+LOCATION:Teatro Politeama Verdi\, Sassari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/329079.html
+URL:https://iltaccodibacco.it/sardegna/eventi/329079.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1b0e3ac2e5d4@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+TRANSP:TRANSPARENT
+SUMMARY:Angelo Duro - Chiedo scusa a tutti
+LOCATION:Teatro Comunale\, Sassari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/336146.html
+URL:https://iltaccodibacco.it/sardegna/eventi/336146.html
+END:VEVENT
+BEGIN:VEVENT
+UID:0d92160b649f@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+TRANSP:TRANSPARENT
+SUMMARY:Katia Follesa - No Vabbe' Mi Adoro
+LOCATION:Teatro Comunale\, Sassari
+DESCRIPTION:Stand-up e comicità – https://iltaccodibacco.it/sardegna/e
+ venti/337771.html
+URL:https://iltaccodibacco.it/sardegna/eventi/337771.html
+END:VEVENT
+END:VCALENDAR

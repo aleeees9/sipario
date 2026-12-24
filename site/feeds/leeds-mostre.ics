@@ -1,0 +1,260 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sipario//IT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Mostre e feste a Leeds
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c89c108baa73@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:Ebb & Flow: Bookworks by Yoko Terauchi from the Research Library
+LOCATION:Henry Moore Institute\, Leeds
+DESCRIPTION:Mostre – https://henry-moore.org/whats-on/ebb-flow-bookwork
+ s-by-yoko-terauchi-from-the-research-library/
+URL:https://henry-moore.org/whats-on/ebb-flow-bookworks-by-yoko-terauchi-
+ from-the-research-library/
+END:VEVENT
+BEGIN:VEVENT
+UID:09f2fae75dc5@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:Hold to This Earth: Works by Contemporary Indigenous North Americ
+ an Artists from Tia Collection
+LOCATION:Yorkshire Sculpture Park\, West Bretton
+DESCRIPTION:Mostre – https://ysp.org.uk/whats-on/exhibitions/hold-to-th
+ is-earth-works-by-contemporary-indigenous-north-american-artists-from-ti
+ a-collection
+URL:https://ysp.org.uk/whats-on/exhibitions/hold-to-this-earth-works-by-c
+ ontemporary-indigenous-north-american-artists-from-tia-collection
+END:VEVENT
+BEGIN:VEVENT
+UID:854ed9607d97@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:Olivia Bax: Double Take
+LOCATION:Yorkshire Sculpture Park\, West Bretton
+DESCRIPTION:Mostre – https://ysp.org.uk/whats-on/exhibitions/olivia-bax
+ -double-take
+URL:https://ysp.org.uk/whats-on/exhibitions/olivia-bax-double-take
+END:VEVENT
+BEGIN:VEVENT
+UID:b85d72ab60c1@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:Sagarika Sundaram: Reservoir
+LOCATION:Henry Moore Institute\, Leeds
+DESCRIPTION:Mostre – https://henry-moore.org/whats-on/sagarika-sundaram
+ -reservoir/
+URL:https://henry-moore.org/whats-on/sagarika-sundaram-reservoir/
+END:VEVENT
+BEGIN:VEVENT
+UID:76adee0c50b5@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:MADE
+LOCATION:Yorkshire Sculpture Park\, West Bretton
+DESCRIPTION:Mostre – https://ysp.org.uk/whats-on/exhibitions/made
+URL:https://ysp.org.uk/whats-on/exhibitions/made
+END:VEVENT
+BEGIN:VEVENT
+UID:b837132d44a1@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:Word and Motion: Poetry and Material Experimentation post 1965
+LOCATION:Henry Moore Institute\, Leeds
+DESCRIPTION:Mostre – https://henry-moore.org/whats-on/word-and-motion-p
+ oetry-and-material-experimentation-post-1965/
+URL:https://henry-moore.org/whats-on/word-and-motion-poetry-and-material-
+ experimentation-post-1965/
+END:VEVENT
+BEGIN:VEVENT
+UID:8143789509aa@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:Angela Harding: A Chronicle of Birds and Beasts
+LOCATION:Yorkshire Sculpture Park\, West Bretton
+DESCRIPTION:Mostre – https://ysp.org.uk/whats-on/exhibitions/angela-har
+ ding-a-chronicle-of-birds-and-beasts
+URL:https://ysp.org.uk/whats-on/exhibitions/angela-harding-a-chronicle-of
+ -birds-and-beasts
+END:VEVENT
+BEGIN:VEVENT
+UID:24b21e63fbca@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270504
+TRANSP:TRANSPARENT
+SUMMARY:Ida Ekblad: WORLD'S LARGEST METAPHOR
+LOCATION:The Hepworth Wakefield\, Wakefield
+DESCRIPTION:Mostre – https://hepworthwakefield.org/whats-on/ida-ekblad-
+ worlds-largest-metaphor/
+URL:https://hepworthwakefield.org/whats-on/ida-ekblad-worlds-largest-meta
+ phor/
+END:VEVENT
+BEGIN:VEVENT
+UID:26e655dc244c@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270426
+TRANSP:TRANSPARENT
+SUMMARY:Marc Chagall: The Circus
+LOCATION:The Hepworth Wakefield\, Wakefield
+DESCRIPTION:Mostre – https://hepworthwakefield.org/whats-on/marc-chagal
+ l-the-circus/
+URL:https://hepworthwakefield.org/whats-on/marc-chagall-the-circus/
+END:VEVENT
+BEGIN:VEVENT
+UID:0744c4959e2c@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:Melanie Tangaere Baldwin: Kaua e Mate Wheke\, Me Mate Ururoa
+LOCATION:Yorkshire Sculpture Park\, West Bretton
+DESCRIPTION:Mostre – https://ysp.org.uk/whats-on/exhibitions/melanie-ta
+ ngaere-baldwin-kaua-e-mate-wheke-me-mate-ururoa
+URL:https://ysp.org.uk/whats-on/exhibitions/melanie-tangaere-baldwin-kaua
+ -e-mate-wheke-me-mate-ururoa
+END:VEVENT
+BEGIN:VEVENT
+UID:4490f9df131f@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:An Incidental Story: Mieko Shiomi and Fluxus
+LOCATION:Henry Moore Institute\, Leeds
+DESCRIPTION:Mostre – https://henry-moore.org/whats-on/an-incidental-sto
+ ry-mieko-shiomi-and-fluxus/
+URL:https://henry-moore.org/whats-on/an-incidental-story-mieko-shiomi-and
+ -fluxus/
+END:VEVENT
+BEGIN:VEVENT
+UID:b5a97dfbd549@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20271108
+TRANSP:TRANSPARENT
+SUMMARY:Andy Goldsworthy
+LOCATION:Yorkshire Sculpture Park\, West Bretton
+DESCRIPTION:Mostre – https://ysp.org.uk/whats-on/exhibitions/andy-golds
+ worthy
+URL:https://ysp.org.uk/whats-on/exhibitions/andy-goldsworthy
+END:VEVENT
+BEGIN:VEVENT
+UID:9440406c561c@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270628
+TRANSP:TRANSPARENT
+SUMMARY:Matt Johnson: Twigs for a Nest
+LOCATION:Yorkshire Sculpture Park\, West Bretton
+DESCRIPTION:Mostre – https://ysp.org.uk/whats-on/exhibitions/matt-johns
+ on-twigs-for-a-nest
+URL:https://ysp.org.uk/whats-on/exhibitions/matt-johnson-twigs-for-a-nest
+END:VEVENT
+BEGIN:VEVENT
+UID:01628895b214@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270906
+TRANSP:TRANSPARENT
+SUMMARY:John Chamberlain
+LOCATION:Yorkshire Sculpture Park\, West Bretton
+DESCRIPTION:Mostre – https://ysp.org.uk/whats-on/exhibitions/john-chamb
+ erlain
+URL:https://ysp.org.uk/whats-on/exhibitions/john-chamberlain
+END:VEVENT
+BEGIN:VEVENT
+UID:8afe1b74431c@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:Fifty: 50 UK-based artists born in YSP's lifetime
+LOCATION:Yorkshire Sculpture Park\, West Bretton
+DESCRIPTION:Mostre – https://ysp.org.uk/whats-on/exhibitions/fifty
+URL:https://ysp.org.uk/whats-on/exhibitions/fifty
+END:VEVENT
+BEGIN:VEVENT
+UID:6a86a57cfd1b@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20280110
+TRANSP:TRANSPARENT
+SUMMARY:Henry Moore Maquettes
+LOCATION:Henry Moore Institute\, Leeds
+DESCRIPTION:Mostre – https://henry-moore.org/whats-on/henry-moore-maque
+ ttes/
+URL:https://henry-moore.org/whats-on/henry-moore-maquettes/
+END:VEVENT
+BEGIN:VEVENT
+UID:30861184d9c3@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20271108
+TRANSP:TRANSPARENT
+SUMMARY:Penfold Press: Partners in Print
+LOCATION:Yorkshire Sculpture Park\, West Bretton
+DESCRIPTION:Mostre – https://ysp.org.uk/whats-on/exhibitions/penfold-pr
+ ess-partners-in-print
+URL:https://ysp.org.uk/whats-on/exhibitions/penfold-press-partners-in-pri
+ nt
+END:VEVENT
+BEGIN:VEVENT
+UID:6336c6b13dfd@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20280424
+TRANSP:TRANSPARENT
+SUMMARY:Cornelia Parker
+LOCATION:Yorkshire Sculpture Park\, West Bretton
+DESCRIPTION:Mostre – https://ysp.org.uk/whats-on/exhibitions/cornelia-p
+ arker
+URL:https://ysp.org.uk/whats-on/exhibitions/cornelia-parker
+END:VEVENT
+BEGIN:VEVENT
+UID:5bf57374bef6@sipario
+DTSTAMP:20261224T150141Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20280228
+TRANSP:TRANSPARENT
+SUMMARY:Kate Jenkins: Kate’s Table
+LOCATION:Yorkshire Sculpture Park\, West Bretton
+DESCRIPTION:Mostre – https://ysp.org.uk/whats-on/exhibitions/kate-jenki
+ ns-kates-table
+URL:https://ysp.org.uk/whats-on/exhibitions/kate-jenkins-kates-table
+END:VEVENT
+END:VCALENDAR
