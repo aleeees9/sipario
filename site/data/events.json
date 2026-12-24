@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T15:03:42+00:00",
+"updated": "2026-12-24T15:04:29+00:00",
 "cities": [
 {
 "id": "cagliari",
@@ -29,7 +29,7 @@
 "ok": true,
 "error": "",
 "count": 32,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"last_ok": "2026-12-24T15:04:29+00:00"
 },
 {
 "id": "cagliari/massimo",
@@ -39,7 +39,7 @@
 "ok": true,
 "error": "",
 "count": 3,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"last_ok": "2026-12-24T15:04:29+00:00"
 },
 {
 "id": "cagliari/taccodibacco",
@@ -49,7 +49,7 @@
 "ok": true,
 "error": "",
 "count": 30,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"last_ok": "2026-12-24T15:04:29+00:00"
 },
 {
 "id": "cagliari/boxoffice",
@@ -59,15 +59,15 @@
 "ok": true,
 "error": "",
 "count": 16,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"last_ok": "2026-12-24T15:04:29+00:00"
 },
 {
 "id": "cagliari/eventbrite",
 "city": "cagliari",
 "name": "Eventbrite",
 "url": "https://www.eventbrite.it/",
-"ok": true,
-"error": "",
+"ok": false,
+"error": "HTTPError: HTTP Error 405: Not Allowed",
 "count": 5,
 "last_ok": "2026-12-24T15:03:42+00:00"
 },
@@ -79,7 +79,7 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"last_ok": "2026-12-24T15:04:29+00:00"
 },
 {
 "id": "cagliari/sardegnaeventi24",
@@ -89,7 +89,7 @@
 "ok": true,
 "error": "",
 "count": 5,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"last_ok": "2026-12-24T15:04:29+00:00"
 },
 {
 "id": "sassari/taccodibacco",
@@ -99,7 +99,7 @@
 "ok": true,
 "error": "",
 "count": 18,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"last_ok": "2026-12-24T15:04:29+00:00"
 },
 {
 "id": "sassari/boxoffice",
@@ -109,15 +109,15 @@
 "ok": true,
 "error": "",
 "count": 9,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"last_ok": "2026-12-24T15:04:29+00:00"
 },
 {
 "id": "sassari/eventbrite",
 "city": "sassari",
 "name": "Eventbrite",
 "url": "https://www.eventbrite.it/",
-"ok": true,
-"error": "",
+"ok": false,
+"error": "HTTPError: HTTP Error 405: Not Allowed",
 "count": 7,
 "last_ok": "2026-12-24T15:03:42+00:00"
 },
@@ -129,7 +129,7 @@
 "ok": true,
 "error": "",
 "count": 0,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"last_ok": "2026-12-24T15:04:29+00:00"
 },
 {
 "id": "leeds/leeds_heritage",
@@ -139,7 +139,7 @@
 "ok": true,
 "error": "",
 "count": 37,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"last_ok": "2026-12-24T15:04:29+00:00"
 },
 {
 "id": "leeds/leeds_playhouse",
@@ -149,7 +149,7 @@
 "ok": true,
 "error": "",
 "count": 9,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"last_ok": "2026-12-24T15:04:29+00:00"
 },
 {
 "id": "leeds/opera_north",
@@ -159,15 +159,15 @@
 "ok": true,
 "error": "",
 "count": 3,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"last_ok": "2026-12-24T15:04:29+00:00"
 },
 {
 "id": "leeds/eventbrite",
 "city": "leeds",
 "name": "Eventbrite",
 "url": "https://www.eventbrite.it/",
-"ok": true,
-"error": "",
+"ok": false,
+"error": "HTTPError: HTTP Error 405: Not Allowed",
 "count": 25,
 "last_ok": "2026-12-24T15:03:42+00:00"
 },
@@ -179,7 +179,7 @@
 "ok": true,
 "error": "",
 "count": 5,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"last_ok": "2026-12-24T15:04:29+00:00"
 },
 {
 "id": "leeds/hepworth",
@@ -189,7 +189,7 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"last_ok": "2026-12-24T15:04:29+00:00"
 },
 {
 "id": "leeds/ysp",
@@ -199,7 +199,7 @@
 "ok": true,
 "error": "",
 "count": 12,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"last_ok": "2026-12-24T15:04:29+00:00"
 }
 ],
 "events": [
