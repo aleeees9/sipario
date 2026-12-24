@@ -598,53 +598,7 @@
 "sid": "cagliari/lirico"
 }
 ],
-"cagliari/massimo": [
-{
-"title": "K-pop Dream – Missione Natale",
-"start": "2026-12-28",
-"end": "2026-12-28",
-"venue": "Sala M1 - Teatro Massimo",
-"place": "Cagliari",
-"url": "https://teatromassimocagliari.it/eventi/k-pop-dream-missione-natale/?occurrence=2026-12-28",
-"genre": "danza",
-"sessions": [],
-"status": "",
-"official": true,
-"city": "cagliari",
-"source_name": "Teatro Massimo",
-"sid": "cagliari/massimo"
-},
-{
-"title": "Freddie Mercury – The Show Must Go On",
-"start": "2026-12-28",
-"end": "2026-12-28",
-"venue": "Sala M1 - Teatro Massimo",
-"place": "Cagliari",
-"url": "https://teatromassimocagliari.it/eventi/freddie-mercury-the-show-must-go-on/?occurrence=2026-12-28",
-"genre": "musica",
-"sessions": [],
-"status": "",
-"official": true,
-"city": "cagliari",
-"source_name": "Teatro Massimo",
-"sid": "cagliari/massimo"
-},
-{
-"title": "Nicola Piovani",
-"start": "2026-12-30",
-"end": "2026-12-30",
-"venue": "Sala M1 - Teatro Massimo",
-"place": "Cagliari",
-"url": "https://teatromassimocagliari.it/eventi/kme-nicola-piovani/?occurrence=2026-12-30",
-"genre": "classica",
-"sessions": [],
-"status": "",
-"official": true,
-"city": "cagliari",
-"source_name": "Teatro Massimo",
-"sid": "cagliari/massimo"
-}
-],
+"cagliari/massimo": [],
 "cagliari/taccodibacco": [
 {
 "title": "Lo schiaccianoci - Opera e Balletto di Stato di Istanbul",
@@ -1423,6 +1377,21 @@
 "sid": "cagliari/eventbrite"
 },
 {
+"title": "Cerca di diventare bravo - Sandro Cappai",
+"start": "2027-01-23",
+"end": "2027-01-23",
+"venue": "Agriturismo Campidarte",
+"place": "Ussana",
+"url": "https://www.eventbrite.it/e/biglietti-cerca-di-diventare-bravo-sandro-cappai-2007205478619",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"official": false,
+"city": "cagliari",
+"source_name": "Eventbrite",
+"sid": "cagliari/eventbrite"
+},
+{
 "title": "LERCIO A TEATRO - Campidarte",
 "start": "2027-01-09",
 "end": "2027-01-09",
@@ -1445,21 +1414,6 @@
 "place": "Assemini",
 "url": "https://www.eventbrite.com/e/fabri-fibra-in-concerto-29-dicembre-2026-stadio-santa-lucia-assemini-ca-tickets-2005416849782",
 "genre": "musica",
-"sessions": [],
-"status": "",
-"official": false,
-"city": "cagliari",
-"source_name": "Eventbrite",
-"sid": "cagliari/eventbrite"
-},
-{
-"title": "Cerca di diventare bravo - Sandro Cappai",
-"start": "2027-01-23",
-"end": "2027-01-23",
-"venue": "Agriturismo Campidarte",
-"place": "Ussana",
-"url": "https://www.eventbrite.it/e/biglietti-cerca-di-diventare-bravo-sandro-cappai-2007205478619",
-"genre": "comicita",
 "sessions": [],
 "status": "",
 "official": false,
@@ -3757,19 +3711,10 @@
 {
 "id": "3b68947e0960",
 "added": "",
-"title": "Freddie Mercury – The Show Must Go On",
+"title": "Freddie - The Show Must Go On",
 "start": "2026-12-28",
 "end": "2026-12-28",
-"venue": "Sala M1 - Teatro Massimo",
-"city": "cagliari"
-},
-{
-"id": "a39037e4e439",
-"added": "",
-"title": "K-pop Dream – Missione Natale",
-"start": "2026-12-28",
-"end": "2026-12-28",
-"venue": "Sala M1 - Teatro Massimo",
+"venue": "Teatro Massimo",
 "city": "cagliari"
 },
 {
@@ -3793,10 +3738,10 @@
 {
 "id": "f8fee0d0faa9",
 "added": "",
-"title": "Nicola Piovani",
+"title": "Nicola Piovani – Note a margine",
 "start": "2026-12-30",
 "end": "2026-12-30",
-"venue": "Sala M1 - Teatro Massimo",
+"venue": "Teatro Massimo",
 "city": "cagliari"
 },
 {
@@ -5382,6 +5327,15 @@
 "end": "2028-05-04",
 "venue": "City Varieties Music Hall",
 "city": "leeds"
+},
+{
+"id": "a39037e4e439",
+"added": "",
+"title": "K-pop Dream – Missione Natale",
+"start": "2026-12-28",
+"end": "2026-12-28",
+"venue": "Sala M1 - Teatro Massimo",
+"city": "cagliari"
 }
 ]
 }

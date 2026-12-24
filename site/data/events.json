@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T15:01:24+00:00",
+"updated": "2026-12-24T15:02:31+00:00",
 "cities": [
 {
 "id": "cagliari",
@@ -29,7 +29,7 @@
 "ok": true,
 "error": "",
 "count": 32,
-"last_ok": "2026-12-24T15:01:24+00:00"
+"last_ok": "2026-12-24T15:02:31+00:00"
 },
 {
 "id": "cagliari/massimo",
@@ -38,8 +38,8 @@
 "url": "https://teatromassimocagliari.it/",
 "ok": true,
 "error": "",
-"count": 3,
-"last_ok": "2026-12-24T15:01:24+00:00"
+"count": 0,
+"last_ok": "2026-12-24T15:02:31+00:00"
 },
 {
 "id": "cagliari/taccodibacco",
@@ -49,7 +49,7 @@
 "ok": true,
 "error": "",
 "count": 30,
-"last_ok": "2026-12-24T15:01:24+00:00"
+"last_ok": "2026-12-24T15:02:31+00:00"
 },
 {
 "id": "cagliari/boxoffice",
@@ -59,7 +59,7 @@
 "ok": true,
 "error": "",
 "count": 16,
-"last_ok": "2026-12-24T15:01:24+00:00"
+"last_ok": "2026-12-24T15:02:31+00:00"
 },
 {
 "id": "cagliari/eventbrite",
@@ -69,7 +69,7 @@
 "ok": true,
 "error": "",
 "count": 5,
-"last_ok": "2026-12-24T15:01:24+00:00"
+"last_ok": "2026-12-24T15:02:31+00:00"
 },
 {
 "id": "cagliari/musei_cagliari",
@@ -79,15 +79,15 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-24T15:01:24+00:00"
+"last_ok": "2026-12-24T15:02:31+00:00"
 },
 {
 "id": "cagliari/sardegnaeventi24",
 "city": "cagliari",
 "name": "Sardegna Eventi 24",
 "url": "https://sardegnaeventi24.it/",
-"ok": true,
-"error": "",
+"ok": false,
+"error": "Pagina letta, ma nessuno spettacolo riconosciuto",
 "count": 5,
 "last_ok": "2026-12-24T15:01:24+00:00"
 },
@@ -99,7 +99,7 @@
 "ok": true,
 "error": "",
 "count": 18,
-"last_ok": "2026-12-24T15:01:24+00:00"
+"last_ok": "2026-12-24T15:02:31+00:00"
 },
 {
 "id": "sassari/boxoffice",
@@ -109,7 +109,7 @@
 "ok": true,
 "error": "",
 "count": 9,
-"last_ok": "2026-12-24T15:01:24+00:00"
+"last_ok": "2026-12-24T15:02:31+00:00"
 },
 {
 "id": "sassari/eventbrite",
@@ -119,7 +119,7 @@
 "ok": true,
 "error": "",
 "count": 7,
-"last_ok": "2026-12-24T15:01:24+00:00"
+"last_ok": "2026-12-24T15:02:31+00:00"
 },
 {
 "id": "sassari/sardegnaeventi24",
@@ -129,7 +129,7 @@
 "ok": true,
 "error": "",
 "count": 0,
-"last_ok": "2026-12-24T15:01:24+00:00"
+"last_ok": "2026-12-24T15:02:31+00:00"
 },
 {
 "id": "leeds/leeds_heritage",
@@ -139,7 +139,7 @@
 "ok": true,
 "error": "",
 "count": 37,
-"last_ok": "2026-12-24T15:01:24+00:00"
+"last_ok": "2026-12-24T15:02:31+00:00"
 },
 {
 "id": "leeds/leeds_playhouse",
@@ -149,7 +149,7 @@
 "ok": true,
 "error": "",
 "count": 9,
-"last_ok": "2026-12-24T15:01:24+00:00"
+"last_ok": "2026-12-24T15:02:31+00:00"
 },
 {
 "id": "leeds/opera_north",
@@ -159,7 +159,7 @@
 "ok": true,
 "error": "",
 "count": 3,
-"last_ok": "2026-12-24T15:01:24+00:00"
+"last_ok": "2026-12-24T15:02:31+00:00"
 },
 {
 "id": "leeds/eventbrite",
@@ -169,7 +169,7 @@
 "ok": true,
 "error": "",
 "count": 25,
-"last_ok": "2026-12-24T15:01:24+00:00"
+"last_ok": "2026-12-24T15:02:31+00:00"
 },
 {
 "id": "leeds/henry_moore",
@@ -179,7 +179,7 @@
 "ok": true,
 "error": "",
 "count": 5,
-"last_ok": "2026-12-24T15:01:24+00:00"
+"last_ok": "2026-12-24T15:02:31+00:00"
 },
 {
 "id": "leeds/hepworth",
@@ -189,15 +189,15 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-24T15:01:24+00:00"
+"last_ok": "2026-12-24T15:02:31+00:00"
 },
 {
 "id": "leeds/ysp",
 "city": "leeds",
 "name": "Yorkshire Sculpture Park",
 "url": "https://ysp.org.uk/whats-on/exhibitions",
-"ok": true,
-"error": "",
+"ok": false,
+"error": "HTTPError: HTTP Error 403: Forbidden",
 "count": 12,
 "last_ok": "2026-12-24T15:01:24+00:00"
 }
@@ -700,10 +700,10 @@
 "watch": false
 },
 {
-"title": "Freddie Mercury – The Show Must Go On",
+"title": "Freddie - The Show Must Go On",
 "start": "2026-12-28",
 "end": "2026-12-28",
-"venue": "Sala M1 - Teatro Massimo",
+"venue": "Teatro Massimo",
 "place": "Cagliari",
 "genre": "musica",
 "sessions": [
@@ -713,36 +713,11 @@
 "city": "cagliari",
 "links": [
 {
-"name": "Teatro Massimo",
-"url": "https://teatromassimocagliari.it/eventi/freddie-mercury-the-show-must-go-on/?occurrence=2026-12-28"
-},
-{
 "name": "Il Tacco di Bacco",
 "url": "https://iltaccodibacco.it/sardegna/eventi/335338.html"
 }
 ],
-"tickets": "",
 "id": "3b68947e0960",
-"added": "",
-"watch": false
-},
-{
-"title": "K-pop Dream – Missione Natale",
-"start": "2026-12-28",
-"end": "2026-12-28",
-"venue": "Sala M1 - Teatro Massimo",
-"place": "Cagliari",
-"genre": "danza",
-"sessions": [],
-"status": "",
-"city": "cagliari",
-"links": [
-{
-"name": "Teatro Massimo",
-"url": "https://teatromassimocagliari.it/eventi/k-pop-dream-missione-natale/?occurrence=2026-12-28"
-}
-],
-"id": "a39037e4e439",
 "added": "",
 "watch": false
 },
@@ -788,12 +763,12 @@
 "watch": false
 },
 {
-"title": "Nicola Piovani",
+"title": "Nicola Piovani – Note a margine",
 "start": "2026-12-30",
 "end": "2026-12-30",
-"venue": "Sala M1 - Teatro Massimo",
+"venue": "Teatro Massimo",
 "place": "Cagliari",
-"genre": "classica",
+"genre": "musica",
 "sessions": [
 "2026-12-30T21:00"
 ],
@@ -801,15 +776,10 @@
 "city": "cagliari",
 "links": [
 {
-"name": "Teatro Massimo",
-"url": "https://teatromassimocagliari.it/eventi/kme-nicola-piovani/?occurrence=2026-12-30"
-},
-{
 "name": "Il Tacco di Bacco",
 "url": "https://iltaccodibacco.it/sardegna/eventi/341739.html"
 }
 ],
-"tickets": "",
 "id": "f8fee0d0faa9",
 "added": "",
 "watch": false
