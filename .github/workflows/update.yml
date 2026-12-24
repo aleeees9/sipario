@@ -1,7 +1,8 @@
 name: Aggiorna spettacoli
 on:
   schedule:
-    - cron: "23 5 * * *"   # ogni mattina, 6:23 ora solare italiana
+    - cron: "23 5 * * *"    # mattina: 6:23 ora solare italiana (7:23 legale)
+    - cron: "23 15 * * *"   # pomeriggio: seconda occasione per i siti che non hanno risposto
   workflow_dispatch:
     inputs:
       weekly:
@@ -38,6 +39,7 @@ jobs:
       - run: python -m collector.run
         env:
           WEEKLY: ${{ github.event.inputs.weekly }}
+          AFTERNOON: ${{ github.event.schedule == '23 15 * * *' }}
       - name: Salva i dati
         run: |
           git config user.name "github-actions[bot]"
@@ -61,6 +63,6 @@ jobs:
         run: |
           [ -f digest.md ] || { echo "Nessuna novità oggi"; exit 0; }
           { printf '@%s\n\n' "$OWNER"; head -c 60000 digest.md; printf '\n\n[Apri il cartellone](%s)\n' "$PAGE"; } > body.md
-          gh issue list -R "$REPO" --author "app/github-actions" --state open --search "Sipario in:title" --json number -q '.[].number' |
+          gh issue list -R "$REPO" --app github-actions --state open --search "Sipario in:title" --json number -q '.[].number' |
             while read -r n; do gh issue close "$n" -R "$REPO"; done
           gh issue create -R "$REPO" --title "Sipario: novità del $(date +%d/%m/%Y)" --body-file body.md --assignee "$OWNER"

@@ -135,7 +135,7 @@ def main():
     live = {l["url"] for e in events for l in e["links"]}
     CACHE.write_text(json.dumps({u: v for u, v in ctx.cache.items() if u in live}, ensure_ascii=False, indent=0), "utf-8")
     write_feeds(ROOT / "site/feeds", cities, events)
-    write_digest(ROOT / "digest.md", cities, events, fresh, health, today, weekly=today.weekday() == 0 or os.environ.get("WEEKLY") == "true")
+    write_digest(ROOT / "digest.md", cities, events, fresh, health, today, weekly=os.environ.get("WEEKLY") == "true" or (today.weekday() == 0 and os.environ.get("AFTERNOON") != "true"))
     print(f"{len(events)} spettacoli, {len(fresh)} nuovi")
     if not any(h["ok"] for h in health):
         sys.exit("Nessuna fonte raggiungibile")
