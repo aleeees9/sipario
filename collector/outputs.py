@@ -72,7 +72,7 @@ def _row(e):
     return f"- {star}**[{_md(e['title'])}]({e['links'][0]['url'].replace(')', '%29').replace(' ', '%20')})** · {_when(e)} · {_md(e['venue'])} · {LABEL.get(e['genre'], '')}"
 
 
-def write_digest(path, cities, events, fresh, health, today):
+def write_digest(path, cities, events, fresh, health, today, weekly=False):
     """Scrive il riepilogo se c'è qualcosa da dire: novità ogni giorno, la settimana in arrivo il lunedì."""
     parts = []
     if fresh:
@@ -81,7 +81,7 @@ def write_digest(path, cities, events, fresh, health, today):
             mine = sorted((e for e in fresh if e["city"] == c["id"]), key=lambda e: (not e["watch"], e["start"]))
             if mine:
                 parts += [f"### {c['name']}", *map(_row, mine)]
-    if today.weekday() == 0:
+    if weekly:
         lim = (today + dt.timedelta(days=6)).isoformat()
         week = [e for e in events if e["start"] <= lim and e["end"] >= today.isoformat()
                 and (e["genre"] not in LONG or e["start"] >= today.isoformat() or e["end"] <= lim)]  # mostre: solo se aprono o chiudono

@@ -25,6 +25,13 @@ def fetch(url, delay=0.35, tries=2):
                 time.sleep(2)
 
 
+def expect(page, marker):
+    """Alcuni siti rispondono ai server con una pagina vuota: è un errore, non 'zero spettacoli'."""
+    if not re.search(marker, page):
+        raise ValueError("Il sito ha risposto senza il programma")
+    return page
+
+
 def clean(s):
     s = html.unescape(html.unescape(str(s or "")))
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s)).strip()

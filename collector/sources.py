@@ -1,7 +1,7 @@
 """Un lettore per ogni fonte. Ognuno restituisce una lista di eventi grezzi."""
 import datetime as dt, re, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
-from .util import (EXCLUDE, by_name, classify, clean, fetch, jsonld_events, km, next_date, nice, parse_range, sessions_from_text, to_text,
+from .util import (EXCLUDE, by_name, classify, clean, expect, fetch, jsonld_events, km, next_date, nice, parse_range, sessions_from_text, to_text,
                    year_by_weekday)
 
 
@@ -33,7 +33,7 @@ def lirico(src, city, ctx):
     """Teatro Lirico di Cagliari: elenco per categoria + pagina di ogni spettacolo per le singole recite."""
     found = {}
     for cat, genre in (("opera", "opera"), ("danza", "danza"), ("concerti", "classica"), ("dicembre-al-lirico", None)):
-        page = fetch(f"https://www.liricocagliari.it/categoria-evento/{cat}/")
+        page = expect(fetch(f"https://www.liricocagliari.it/categoria-evento/{cat}/"), "eventi-grid")
         for card in re.split(r'<div class="evento-card', page)[1:]:
             card = card[:4000]
             link = re.search(r'href="(https://www\.liricocagliari\.it/evento/[^"]+)"', card)
@@ -82,7 +82,7 @@ def lirico(src, city, ctx):
 def jsonld(src, city, ctx):
     """Sito di un teatro che pubblica dati schema.org."""
     out = []
-    for o in jsonld_events(fetch(src["url"])):
+    for o in jsonld_events(expect(fetch(src["url"]), r"startDate")):
         title, desc = clean(o.get("name")), clean(o.get("description"))
         if re.match(r"(LIBRI|PREMIO|INCONTR\w+)\b", title, re.I) or EXCLUDE.search(title):
             continue
@@ -152,7 +152,7 @@ def boxoffice(src, city, ctx):
     """Box Office Sardegna: biglietteria regionale."""
     out, seen = [], set()
     for path in ("home", "teatro"):
-        page = fetch(f"https://boxofficesardegna.it/it/{path}")
+        page = expect(fetch(f"https://boxofficesardegna.it/it/{path}"), "entry event")
         for card in re.split(r'<div class="entry event', page)[1:]:
             t = re.search(r'<h2><a href="([^"]+)">(.*?)</a>', card, re.S)
             when = re.search(r"uil-schedule[^>]*></i>(.*?)</li>", card, re.S)
@@ -179,7 +179,7 @@ def boxoffice(src, city, ctx):
 
 def musei_cagliari(src, city, ctx):
     """Musei Civici di Cagliari: Palazzo di Città, Galleria Comunale, Museo Siamese."""
-    page, out = fetch("https://sistemamuseale.museicivicicagliari.it/"), []
+    page, out = expect(fetch("https://sistemamuseale.museicivicicagliari.it/"), "et_pb_promo_description"), []
     for card in re.split(r'<div class="et_pb_promo_description">', page)[1:]:
         card = card.split("<!-- .et_pb_column")[0]
         t, s2 = re.search(r"<h4[^>]*>(.*?)</h4>", card, re.S), re.search(r"<h5[^>]*>(.*?)</h5>", card, re.S)
@@ -204,7 +204,7 @@ def sardegnaeventi24(src, city, ctx):
     """Sardegna Eventi 24: mostre, fiere e feste nei comuni indicati in cities.json."""
     out, seen = [], set()
     for cat, genre in (("arte", "mostre"), ("fiere-e-mercati", "feste"), ("eventi-natalizi", "feste")):
-        for card in re.split(r"<article", fetch(f"https://sardegnaeventi24.it/categoria-evento/{cat}/"))[1:]:
+        for card in re.split(r"<article", expect(fetch(f"https://sardegnaeventi24.it/categoria-evento/{cat}/"), "</article>|bde-post-loop|oxy-"))[1:]:
             u = re.search(r'href="(https://sardegnaeventi24\.it/eventi/[^"]+)"', card)
             t = re.search(r"title-box[^>]*>(.*?)</div>", card, re.S)
             town = re.search(r"pin-box[^>]*>(.*?)</div>", card, re.S)
@@ -221,7 +221,7 @@ def sardegnaeventi24(src, city, ctx):
 # --- Leeds --------------------------------------------------------------------
 def leeds_heritage(src, city, ctx):
     """Grand Theatre e City Varieties. Hyde Park Picture House è un cinema: escluso."""
-    page = fetch("https://leedsheritagetheatres.com/whats-on-highlights/")
+    page = expect(fetch("https://leedsheritagetheatres.com/whats-on-highlights/"), "City Varieties")
     links = {clean(t).lower(): u for u, t in re.findall(r'<a[^>]+href="(https://leedsheritagetheatres\.com/whats-on/[^"?]+/)"[^>]*>(.*?)</a>', page, re.S) if clean(t)}
     heads = {}
     for block in re.split(r"<(?=article|li\b|div class=\"c-event)", page):
@@ -244,7 +244,7 @@ def leeds_heritage(src, city, ctx):
 
 
 def leeds_playhouse(src, city, ctx):
-    page, out = fetch("https://www.leedsplayhouse.org.uk/whats-on/"), []
+    page, out = expect(fetch("https://www.leedsplayhouse.org.uk/whats-on/"), "card-event"), []
     cats = {"comedy": "comicita", "dance": "danza", "musical": "musical", "music": "musica", "family": "famiglie", "drama": "teatro", "poetry": "teatro"}
     for card in re.split(r'<div\s+class="card-container\s+card-event', page)[1:]:
         u = re.search(r'href="(https://www\.leedsplayhouse\.org\.uk/event/[^"]+)"', card)
@@ -261,7 +261,7 @@ def leeds_playhouse(src, city, ctx):
 
 
 def opera_north(src, city, ctx):
-    page, out, seen = fetch("https://www.operanorth.co.uk/whats-on/"), [], set()
+    page, out, seen = expect(fetch("https://www.operanorth.co.uk/whats-on/"), "c-event-card"), [], set()
     for card in re.split(r'<a class="c-event-card', page)[1:]:
         card = card.split("</a>")[0]
         g1 = lambda c: clean((re.search(rf'class="{c}[^"]*">(.*?)</', card, re.S) or ["", ""])[1])
@@ -297,7 +297,7 @@ def henry_moore(src, city, ctx):
 
 
 def hepworth(src, city, ctx):
-    page, out, seen = fetch("https://hepworthwakefield.org/whats-on/"), [], set()
+    page, out, seen = expect(fetch("https://hepworthwakefield.org/whats-on/"), "c-block-item"), [], set()
     for card in re.split(r'<a class="c-block-item', page)[1:]:
         card = card.split("</a>")[0]
         u, t = re.search(r'href="([^"]+)"', card), re.search(r'c-block-item__heading">(.*?)</h3>', card, re.S)

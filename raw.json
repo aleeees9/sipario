@@ -598,7 +598,53 @@
 "sid": "cagliari/lirico"
 }
 ],
-"cagliari/massimo": [],
+"cagliari/massimo": [
+{
+"title": "K-pop Dream – Missione Natale",
+"start": "2026-12-28",
+"end": "2026-12-28",
+"venue": "Sala M1 - Teatro Massimo",
+"place": "Cagliari",
+"url": "https://teatromassimocagliari.it/eventi/k-pop-dream-missione-natale/?occurrence=2026-12-28",
+"genre": "danza",
+"sessions": [],
+"status": "",
+"official": true,
+"city": "cagliari",
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
+},
+{
+"title": "Freddie Mercury – The Show Must Go On",
+"start": "2026-12-28",
+"end": "2026-12-28",
+"venue": "Sala M1 - Teatro Massimo",
+"place": "Cagliari",
+"url": "https://teatromassimocagliari.it/eventi/freddie-mercury-the-show-must-go-on/?occurrence=2026-12-28",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"official": true,
+"city": "cagliari",
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
+},
+{
+"title": "Nicola Piovani",
+"start": "2026-12-30",
+"end": "2026-12-30",
+"venue": "Sala M1 - Teatro Massimo",
+"place": "Cagliari",
+"url": "https://teatromassimocagliari.it/eventi/kme-nicola-piovani/?occurrence=2026-12-30",
+"genre": "classica",
+"sessions": [],
+"status": "",
+"official": true,
+"city": "cagliari",
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
+}
+],
 "cagliari/taccodibacco": [
 {
 "title": "Lo schiaccianoci - Opera e Balletto di Stato di Istanbul",
@@ -1991,28 +2037,13 @@
 "sid": "sassari/eventbrite"
 },
 {
-"title": "Orchestra Filarmonica Della Sardegna",
-"start": "2027-01-01",
-"end": "2027-01-01",
+"title": "Pino E Gli Anticorpi",
+"start": "2027-01-03",
+"end": "2027-01-03",
 "venue": "Tendostruttura Anfiteatro Ivan Graziani",
 "place": "Alghero",
-"url": "https://www.eventbrite.it/e/orchestra-filarmonica-della-sardegna-tickets-2007753057442",
-"genre": "classica",
-"sessions": [],
-"status": "",
-"official": false,
-"city": "sassari",
-"source_name": "Eventbrite",
-"sid": "sassari/eventbrite"
-},
-{
-"title": "PREZIOSO DJ",
-"start": "2027-01-01",
-"end": "2027-01-01",
-"venue": "Tendostruttura Anfiteatro Ivan Graziani",
-"place": "Alghero",
-"url": "https://www.eventbrite.it/e/prezioso-dj-tickets-2007754778590",
-"genre": "musica",
+"url": "https://www.eventbrite.it/e/pino-e-gli-anticorpi-tickets-2007756480681",
+"genre": "comicita",
 "sessions": [],
 "status": "",
 "official": false,
@@ -2051,12 +2082,12 @@
 "sid": "sassari/eventbrite"
 },
 {
-"title": "Pino E Gli Anticorpi",
-"start": "2027-01-03",
-"end": "2027-01-03",
+"title": "BENITO URGU",
+"start": "2027-01-05",
+"end": "2027-01-05",
 "venue": "Tendostruttura Anfiteatro Ivan Graziani",
 "place": "Alghero",
-"url": "https://www.eventbrite.it/e/pino-e-gli-anticorpi-tickets-2007756480681",
+"url": "https://www.eventbrite.it/e/benito-urgu-tickets-2007757461615",
 "genre": "comicita",
 "sessions": [],
 "status": "",
@@ -2066,13 +2097,28 @@
 "sid": "sassari/eventbrite"
 },
 {
-"title": "BENITO URGU",
-"start": "2027-01-05",
-"end": "2027-01-05",
+"title": "PREZIOSO DJ",
+"start": "2027-01-01",
+"end": "2027-01-01",
 "venue": "Tendostruttura Anfiteatro Ivan Graziani",
 "place": "Alghero",
-"url": "https://www.eventbrite.it/e/benito-urgu-tickets-2007757461615",
-"genre": "comicita",
+"url": "https://www.eventbrite.it/e/prezioso-dj-tickets-2007754778590",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"official": false,
+"city": "sassari",
+"source_name": "Eventbrite",
+"sid": "sassari/eventbrite"
+},
+{
+"title": "Orchestra Filarmonica Della Sardegna",
+"start": "2027-01-01",
+"end": "2027-01-01",
+"venue": "Tendostruttura Anfiteatro Ivan Graziani",
+"place": "Alghero",
+"url": "https://www.eventbrite.it/e/orchestra-filarmonica-della-sardegna-tickets-2007753057442",
+"genre": "classica",
 "sessions": [],
 "status": "",
 "official": false,
@@ -3155,6 +3201,21 @@
 "sid": "leeds/eventbrite"
 },
 {
+"title": "The Reggae Orchestra comes to Leeds!",
+"start": "2027-02-20",
+"end": "2027-02-20",
+"venue": "The Warehouse",
+"place": "West Yorkshire",
+"url": "https://www.eventbrite.co.uk/e/the-reggae-orchestra-comes-to-leeds-tickets-1994541582565",
+"genre": "classica",
+"sessions": [],
+"status": "",
+"official": false,
+"city": "leeds",
+"source_name": "Eventbrite",
+"sid": "leeds/eventbrite"
+},
+{
 "title": "CONCERTS 2026-27 - Ilkley Philharmonic Orchestra",
 "start": "2027-06-13",
 "end": "2027-06-13",
@@ -3176,21 +3237,6 @@
 "venue": "Cardigan Arms",
 "place": "Burley",
 "url": "https://www.eventbrite.com/e/3rd-space-tickets-2004168290307",
-"genre": "musica",
-"sessions": [],
-"status": "",
-"official": false,
-"city": "leeds",
-"source_name": "Eventbrite",
-"sid": "leeds/eventbrite"
-},
-{
-"title": "Elena Maya",
-"start": "2027-01-02",
-"end": "2027-01-02",
-"venue": "The Domino Club",
-"place": "Leeds",
-"url": "https://www.eventbrite.co.uk/e/elena-maya-tickets-2005913289647",
 "genre": "musica",
 "sessions": [],
 "status": "",
@@ -3711,10 +3757,19 @@
 {
 "id": "3b68947e0960",
 "added": "",
-"title": "Freddie - The Show Must Go On",
+"title": "Freddie Mercury – The Show Must Go On",
 "start": "2026-12-28",
 "end": "2026-12-28",
-"venue": "Teatro Massimo",
+"venue": "Sala M1 - Teatro Massimo",
+"city": "cagliari"
+},
+{
+"id": "a39037e4e439",
+"added": "",
+"title": "K-pop Dream – Missione Natale",
+"start": "2026-12-28",
+"end": "2026-12-28",
+"venue": "Sala M1 - Teatro Massimo",
 "city": "cagliari"
 },
 {
@@ -3738,10 +3793,10 @@
 {
 "id": "f8fee0d0faa9",
 "added": "",
-"title": "Nicola Piovani – Note a margine",
+"title": "Nicola Piovani",
 "start": "2026-12-30",
 "end": "2026-12-30",
-"venue": "Teatro Massimo",
+"venue": "Sala M1 - Teatro Massimo",
 "city": "cagliari"
 },
 {
@@ -3770,15 +3825,6 @@
 "end": "2027-01-01",
 "venue": "Tendostruttura Anfiteatro Ivan Graziani",
 "city": "sassari"
-},
-{
-"id": "9d1596c6c670",
-"added": "",
-"title": "Elena Maya",
-"start": "2027-01-02",
-"end": "2027-01-02",
-"venue": "The Domino Club",
-"city": "leeds"
 },
 {
 "id": "b5a4f8380826",
@@ -4336,6 +4382,15 @@
 "start": "2027-02-20",
 "end": "2027-02-20",
 "venue": "Leeds Playhouse",
+"city": "leeds"
+},
+{
+"id": "d15c66ecea58",
+"added": "2026-12-24",
+"title": "The Reggae Orchestra comes to Leeds!",
+"start": "2027-02-20",
+"end": "2027-02-20",
+"venue": "The Warehouse",
 "city": "leeds"
 },
 {
@@ -5329,13 +5384,13 @@
 "city": "leeds"
 },
 {
-"id": "a39037e4e439",
+"id": "9d1596c6c670",
 "added": "",
-"title": "K-pop Dream – Missione Natale",
-"start": "2026-12-28",
-"end": "2026-12-28",
-"venue": "Sala M1 - Teatro Massimo",
-"city": "cagliari"
+"title": "Elena Maya",
+"start": "2027-01-02",
+"end": "2027-01-02",
+"venue": "The Domino Club",
+"city": "leeds"
 }
 ]
 }

@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "23 5 * * *"   # ogni mattina, 6:23 ora solare italiana
   workflow_dispatch:
+    inputs:
+      weekly:
+        description: "Manda anche il riepilogo della settimana"
+        type: boolean
+        default: false
   workflow_call:
   push:
     branches: [main]
@@ -23,14 +28,16 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: python -m unittest -q tests.test_collector
       - run: python -m collector.run
+        env:
+          WEEKLY: ${{ github.event.inputs.weekly }}
       - name: Salva i dati
         run: |
           git config user.name "github-actions[bot]"
@@ -39,12 +46,12 @@ jobs:
           git diff --cached --quiet || git commit -m "Aggiorna spettacoli $(date -u +%F)"
           git pull --rebase origin main
           git push origin HEAD:main
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
       - name: Avvisa delle novità
         env:
           GH_TOKEN: ${{ github.token }}

@@ -1,5 +1,5 @@
 """Raccoglie gli spettacoli, unisce i doppioni, segnala le novità. Uso: python -m collector.run"""
-import concurrent.futures as cf, datetime as dt, json, pathlib, sys, zoneinfo
+import concurrent.futures as cf, datetime as dt, json, os, pathlib, sys, zoneinfo
 from .sources import INFO, READERS
 from .util import fetch, make_id, norm, same_event
 from .outputs import write_digest, write_feeds
@@ -135,7 +135,7 @@ def main():
     live = {l["url"] for e in events for l in e["links"]}
     CACHE.write_text(json.dumps({u: v for u, v in ctx.cache.items() if u in live}, ensure_ascii=False, indent=0), "utf-8")
     write_feeds(ROOT / "site/feeds", cities, events)
-    write_digest(ROOT / "digest.md", cities, events, fresh, health, today)
+    write_digest(ROOT / "digest.md", cities, events, fresh, health, today, weekly=today.weekday() == 0 or os.environ.get("WEEKLY") == "true")
     print(f"{len(events)} spettacoli, {len(fresh)} nuovi")
     if not any(h["ok"] for h in health):
         sys.exit("Nessuna fonte raggiungibile")
