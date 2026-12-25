@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T20:44:09+00:00",
+"updated": "2026-12-25T12:23:24+00:00",
 "cities": [
 {
 "id": "cagliari",
@@ -28,8 +28,8 @@
 "url": "https://www.liricocagliari.it/",
 "ok": true,
 "error": "",
-"count": 32,
-"last_ok": "2026-12-24T20:44:09+00:00"
+"count": 31,
+"last_ok": "2026-12-25T12:23:24+00:00"
 },
 {
 "id": "cagliari/massimo",
@@ -39,7 +39,7 @@
 "ok": true,
 "error": "",
 "count": 3,
-"last_ok": "2026-12-24T20:44:09+00:00"
+"last_ok": "2026-12-25T12:23:24+00:00"
 },
 {
 "id": "cagliari/taccodibacco",
@@ -48,8 +48,8 @@
 "url": "https://iltaccodibacco.it/",
 "ok": true,
 "error": "",
-"count": 30,
-"last_ok": "2026-12-24T20:44:09+00:00"
+"count": 29,
+"last_ok": "2026-12-25T12:23:24+00:00"
 },
 {
 "id": "cagliari/boxoffice",
@@ -58,8 +58,8 @@
 "url": "https://boxofficesardegna.it/",
 "ok": true,
 "error": "",
-"count": 16,
-"last_ok": "2026-12-24T20:44:09+00:00"
+"count": 17,
+"last_ok": "2026-12-25T12:23:24+00:00"
 },
 {
 "id": "cagliari/eventbrite",
@@ -79,7 +79,7 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-24T20:44:09+00:00"
+"last_ok": "2026-12-25T12:23:24+00:00"
 },
 {
 "id": "cagliari/sardegnaeventi24",
@@ -88,8 +88,8 @@
 "url": "https://sardegnaeventi24.it/",
 "ok": true,
 "error": "",
-"count": 5,
-"last_ok": "2026-12-24T20:44:09+00:00"
+"count": 3,
+"last_ok": "2026-12-25T12:23:24+00:00"
 },
 {
 "id": "sassari/taccodibacco",
@@ -99,7 +99,7 @@
 "ok": true,
 "error": "",
 "count": 18,
-"last_ok": "2026-12-24T20:44:09+00:00"
+"last_ok": "2026-12-25T12:23:24+00:00"
 },
 {
 "id": "sassari/boxoffice",
@@ -109,7 +109,7 @@
 "ok": true,
 "error": "",
 "count": 9,
-"last_ok": "2026-12-24T20:44:09+00:00"
+"last_ok": "2026-12-25T12:23:24+00:00"
 },
 {
 "id": "sassari/eventbrite",
@@ -129,7 +129,7 @@
 "ok": true,
 "error": "",
 "count": 0,
-"last_ok": "2026-12-24T20:44:09+00:00"
+"last_ok": "2026-12-25T12:23:24+00:00"
 },
 {
 "id": "leeds/leeds_heritage",
@@ -139,7 +139,7 @@
 "ok": true,
 "error": "",
 "count": 37,
-"last_ok": "2026-12-24T20:44:09+00:00"
+"last_ok": "2026-12-25T12:23:24+00:00"
 },
 {
 "id": "leeds/leeds_playhouse",
@@ -149,7 +149,7 @@
 "ok": true,
 "error": "",
 "count": 9,
-"last_ok": "2026-12-24T20:44:09+00:00"
+"last_ok": "2026-12-25T12:23:24+00:00"
 },
 {
 "id": "leeds/opera_north",
@@ -159,7 +159,7 @@
 "ok": true,
 "error": "",
 "count": 3,
-"last_ok": "2026-12-24T20:44:09+00:00"
+"last_ok": "2026-12-25T12:23:24+00:00"
 },
 {
 "id": "leeds/eventbrite",
@@ -179,7 +179,7 @@
 "ok": true,
 "error": "",
 "count": 5,
-"last_ok": "2026-12-24T20:44:09+00:00"
+"last_ok": "2026-12-25T12:23:24+00:00"
 },
 {
 "id": "leeds/hepworth",
@@ -189,7 +189,7 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-24T20:44:09+00:00"
+"last_ok": "2026-12-25T12:23:24+00:00"
 },
 {
 "id": "leeds/ysp",
@@ -199,7 +199,7 @@
 "ok": true,
 "error": "",
 "count": 12,
-"last_ok": "2026-12-24T20:44:09+00:00"
+"last_ok": "2026-12-25T12:23:24+00:00"
 }
 ],
 "events": [
@@ -424,46 +424,6 @@
 "watch": false
 },
 {
-"title": "Emergency apre il Negozio di Natale a Cagliari",
-"start": "2026-11-22",
-"end": "2026-12-24",
-"venue": "Cagliari",
-"place": "Cagliari",
-"genre": "feste",
-"sessions": [],
-"status": "",
-"city": "cagliari",
-"links": [
-{
-"name": "Sardegna Eventi 24",
-"url": "https://sardegnaeventi24.it/eventi/emergency-apre-il-negozio-di-natale-a-cagliari/"
-}
-],
-"id": "661a40627e5a",
-"added": "",
-"watch": false
-},
-{
-"title": "Christmas is Coming 2026 - V Edizione",
-"start": "2026-12-05",
-"end": "2026-12-24",
-"venue": "Quartu Sant'Elena",
-"place": "Quartu Sant'Elena",
-"genre": "feste",
-"sessions": [],
-"status": "",
-"city": "cagliari",
-"links": [
-{
-"name": "Sardegna Eventi 24",
-"url": "https://sardegnaeventi24.it/eventi/christmas-is-coming-2026-v-edizione/"
-}
-],
-"id": "d7d6281d29c1",
-"added": "",
-"watch": false
-},
-{
 "title": "Melanie Tangaere Baldwin: Kaua e Mate Wheke, Me Mate Ururoa",
 "start": "2026-12-05",
 "end": "2027-02-28",
@@ -509,26 +469,6 @@
 "watch": false
 },
 {
-"title": "Paranormal Activity",
-"start": "2026-12-09",
-"end": "2026-12-24",
-"venue": "Leeds Playhouse",
-"place": "Leeds",
-"genre": "teatro",
-"sessions": [],
-"status": "",
-"city": "leeds",
-"links": [
-{
-"name": "Leeds Playhouse",
-"url": "https://www.leedsplayhouse.org.uk/event/paranormal-activity-2/"
-}
-],
-"id": "e98a912cce95",
-"added": "",
-"watch": false
-},
-{
 "title": "\"OLTRE L'ORIZZONTE\" - Viaggio nell'immaginario artistico - Mostra collettiva d'arte contemporanea…",
 "start": "2026-12-19",
 "end": "2026-12-31",
@@ -567,36 +507,6 @@
 "id": "cd1d536a5b9f",
 "added": "",
 "watch": false
-},
-{
-"title": "Lo schiaccianoci – Istanbul State Opera and Ballet",
-"start": "2026-12-22",
-"end": "2026-12-24",
-"venue": "Teatro Lirico di Cagliari",
-"place": "Cagliari",
-"genre": "danza",
-"sessions": [
-"2026-12-22T20:00",
-"2026-12-23T15:30",
-"2026-12-23T20:30",
-"2026-12-24T11:00"
-],
-"status": "",
-"city": "cagliari",
-"links": [
-{
-"name": "Teatro Lirico di Cagliari",
-"url": "https://www.liricocagliari.it/evento/lo-schiaccianoci-2/"
-},
-{
-"name": "Il Tacco di Bacco",
-"url": "https://iltaccodibacco.it/sardegna/eventi/341300.html"
-}
-],
-"tickets": "",
-"id": "84fbbd36efb9",
-"added": "",
-"watch": true
 },
 {
 "title": "La Spada nella Roccia",
@@ -2347,6 +2257,47 @@
 ],
 "id": "a60693552456",
 "added": "",
+"watch": false
+},
+{
+"title": "Romeo and Juliet",
+"start": "2027-03-03",
+"end": "2027-03-20",
+"venue": "Leeds Playhouse",
+"place": "Leeds",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Playhouse",
+"url": "https://www.leedsplayhouse.org.uk/event/romeo-and-juliet-3/"
+}
+],
+"id": "842e6edd1de6",
+"added": "2026-12-25",
+"watch": false
+},
+{
+"title": "THE ZEN CIRCUS : Fate Voi Tour 2027",
+"start": "2027-03-05",
+"end": "2027-03-05",
+"venue": "CUEVAROCK",
+"place": "Quartucciu",
+"genre": "famiglie",
+"sessions": [],
+"status": "",
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-ticket/645326",
+"city": "cagliari",
+"links": [
+{
+"name": "Box Office Sardegna",
+"url": "https://boxofficesardegna.it/it/the-zen-circus-fate-voi-tour-2027-1"
+}
+],
+"id": "5ff3a0b4b55c",
+"added": "2026-12-25",
 "watch": false
 },
 {

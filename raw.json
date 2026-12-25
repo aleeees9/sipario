@@ -576,26 +576,6 @@
 "city": "cagliari",
 "source_name": "Teatro Lirico di Cagliari",
 "sid": "cagliari/lirico"
-},
-{
-"title": "Lo schiaccianoci – Istanbul State Opera and Ballet",
-"start": "2026-12-22",
-"end": "2026-12-24",
-"venue": "Teatro Lirico di Cagliari",
-"place": "Cagliari",
-"url": "https://www.liricocagliari.it/evento/lo-schiaccianoci-2/",
-"genre": "danza",
-"sessions": [
-"2026-12-22T20:00",
-"2026-12-23T15:30",
-"2026-12-23T20:30",
-"2026-12-24T11:00"
-],
-"status": "",
-"official": true,
-"city": "cagliari",
-"source_name": "Teatro Lirico di Cagliari",
-"sid": "cagliari/lirico"
 }
 ],
 "cagliari/massimo": [
@@ -646,26 +626,6 @@
 }
 ],
 "cagliari/taccodibacco": [
-{
-"title": "Lo schiaccianoci - Opera e Balletto di Stato di Istanbul",
-"start": "2026-12-22",
-"end": "2026-12-24",
-"venue": "Teatro Lirico di Cagliari",
-"place": "Cagliari",
-"url": "https://iltaccodibacco.it/sardegna/eventi/341300.html",
-"genre": "danza",
-"sessions": [
-"2026-12-22T20:00",
-"2026-12-23T15:30",
-"2026-12-23T20:30",
-"2026-12-24T11:00"
-],
-"status": "",
-"official": false,
-"city": "cagliari",
-"source_name": "Il Tacco di Bacco",
-"sid": "cagliari/taccodibacco"
-},
 {
 "title": "Luca Ravenna",
 "start": "2027-02-15",
@@ -1150,6 +1110,22 @@
 ],
 "cagliari/boxoffice": [
 {
+"title": "THE ZEN CIRCUS : Fate Voi Tour 2027",
+"start": "2027-03-05",
+"end": "2027-03-05",
+"venue": "CUEVAROCK",
+"place": "Quartucciu",
+"url": "https://boxofficesardegna.it/it/the-zen-circus-fate-voi-tour-2027-1",
+"genre": "famiglie",
+"sessions": [],
+"status": "",
+"official": false,
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-ticket/645326",
+"city": "cagliari",
+"source_name": "Box Office Sardegna",
+"sid": "cagliari/boxoffice"
+},
+{
 "title": "i MUSICI DI GUCCINI : Libera Nos Domine",
 "start": "2027-04-08",
 "end": "2027-04-08",
@@ -1560,36 +1536,6 @@
 "city": "cagliari",
 "source_name": "Sardegna Eventi 24",
 "sid": "cagliari/sardegnaeventi24"
-},
-{
-"title": "Christmas is Coming 2026 - V Edizione",
-"start": "2026-12-05",
-"end": "2026-12-24",
-"venue": "Quartu Sant'Elena",
-"place": "Quartu Sant'Elena",
-"url": "https://sardegnaeventi24.it/eventi/christmas-is-coming-2026-v-edizione/",
-"genre": "feste",
-"sessions": [],
-"status": "",
-"official": false,
-"city": "cagliari",
-"source_name": "Sardegna Eventi 24",
-"sid": "cagliari/sardegnaeventi24"
-},
-{
-"title": "Emergency apre il Negozio di Natale a Cagliari",
-"start": "2026-11-22",
-"end": "2026-12-24",
-"venue": "Cagliari",
-"place": "Cagliari",
-"url": "https://sardegnaeventi24.it/eventi/emergency-apre-il-negozio-di-natale-a-cagliari/",
-"genre": "feste",
-"sessions": [],
-"status": "",
-"official": false,
-"city": "cagliari",
-"source_name": "Sardegna Eventi 24",
-"sid": "cagliari/sardegnaeventi24"
 }
 ],
 "sassari/taccodibacco": [
@@ -1924,22 +1870,6 @@
 "sid": "sassari/boxoffice"
 },
 {
-"title": "WALTER VELTRONI - Le emozioni che abbiamo vissuto. Gli anni '70, sole e luna",
-"start": "2027-03-10",
-"end": "2027-03-10",
-"venue": "Nuovo Teatro Comunale",
-"place": "Sassari",
-"url": "https://boxofficesardegna.it/it/walter-veltroni-le-emozioni-che-abbiamo-vissuto-gli-anni-70-sole-e-luna-1",
-"genre": "teatro",
-"sessions": [],
-"status": "",
-"official": false,
-"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/644116/walter-veltroni-le-emozioni-che-abbiamo-vissuto-gli-anni-70-sole-e-luna-",
-"city": "sassari",
-"source_name": "Box Office Sardegna",
-"sid": "sassari/boxoffice"
-},
-{
 "title": "Signora Agnese : Il Mistero della Goccia",
 "start": "2027-05-08",
 "end": "2027-05-08",
@@ -1951,6 +1881,22 @@
 "status": "",
 "official": false,
 "tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/644176/il-mistero-della-goccia-teatro-verdi-sassari",
+"city": "sassari",
+"source_name": "Box Office Sardegna",
+"sid": "sassari/boxoffice"
+},
+{
+"title": "WALTER VELTRONI - Le emozioni che abbiamo vissuto. Gli anni '70, sole e luna",
+"start": "2027-03-10",
+"end": "2027-03-10",
+"venue": "Nuovo Teatro Comunale",
+"place": "Sassari",
+"url": "https://boxofficesardegna.it/it/walter-veltroni-le-emozioni-che-abbiamo-vissuto-gli-anni-70-sole-e-luna-1",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"official": false,
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/644116/walter-veltroni-le-emozioni-che-abbiamo-vissuto-gli-anni-70-sole-e-luna-",
 "city": "sassari",
 "source_name": "Box Office Sardegna",
 "sid": "sassari/boxoffice"
@@ -2702,21 +2648,6 @@
 "sid": "leeds/leeds_playhouse"
 },
 {
-"title": "Paranormal Activity",
-"start": "2026-12-09",
-"end": "2026-12-24",
-"venue": "Leeds Playhouse",
-"place": "Leeds",
-"url": "https://www.leedsplayhouse.org.uk/event/paranormal-activity-2/",
-"genre": "teatro",
-"sessions": [],
-"status": "",
-"official": true,
-"city": "leeds",
-"source_name": "Leeds Playhouse",
-"sid": "leeds/leeds_playhouse"
-},
-{
 "title": "The Curious Incident of the Dog in the Night-Time",
 "start": "2027-01-26",
 "end": "2027-01-30",
@@ -2813,6 +2744,21 @@
 "venue": "Leeds Playhouse",
 "place": "Leeds",
 "url": "https://www.leedsplayhouse.org.uk/event/the-other-side-of-murder/",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"official": true,
+"city": "leeds",
+"source_name": "Leeds Playhouse",
+"sid": "leeds/leeds_playhouse"
+},
+{
+"title": "Romeo and Juliet",
+"start": "2027-03-03",
+"end": "2027-03-20",
+"venue": "Leeds Playhouse",
+"place": "Leeds",
+"url": "https://www.leedsplayhouse.org.uk/event/romeo-and-juliet-3/",
 "genre": "teatro",
 "sessions": [],
 "status": "",
@@ -3638,24 +3584,6 @@
 "city": "leeds"
 },
 {
-"id": "661a40627e5a",
-"added": "",
-"title": "Emergency apre il Negozio di Natale a Cagliari",
-"start": "2026-11-22",
-"end": "2026-12-24",
-"venue": "Cagliari",
-"city": "cagliari"
-},
-{
-"id": "d7d6281d29c1",
-"added": "",
-"title": "Christmas is Coming 2026 - V Edizione",
-"start": "2026-12-05",
-"end": "2026-12-24",
-"venue": "Quartu Sant'Elena",
-"city": "cagliari"
-},
-{
 "id": "0744c4959e2c",
 "added": "",
 "title": "Melanie Tangaere Baldwin: Kaua e Mate Wheke, Me Mate Ururoa",
@@ -3674,15 +3602,6 @@
 "city": "cagliari"
 },
 {
-"id": "e98a912cce95",
-"added": "",
-"title": "Paranormal Activity",
-"start": "2026-12-09",
-"end": "2026-12-24",
-"venue": "Leeds Playhouse",
-"city": "leeds"
-},
-{
 "id": "5960deed9912",
 "added": "",
 "title": "\"OLTRE L'ORIZZONTE\" - Viaggio nell'immaginario artistico - Mostra collettiva d'arte contemporanea…",
@@ -3698,15 +3617,6 @@
 "start": "2026-12-21",
 "end": "2026-12-29",
 "venue": "Biblioteca delle Minoranze Linguistiche e della Lingua Sarda Flumini di Quartu Sant'Elena",
-"city": "cagliari"
-},
-{
-"id": "84fbbd36efb9",
-"added": "",
-"title": "Lo schiaccianoci – Istanbul State Opera and Ballet",
-"start": "2026-12-22",
-"end": "2026-12-24",
-"venue": "Teatro Lirico di Cagliari",
 "city": "cagliari"
 },
 {
@@ -4463,6 +4373,24 @@
 "start": "2027-02-27",
 "end": "2027-02-27",
 "venue": "Teatro Doglio",
+"city": "cagliari"
+},
+{
+"id": "842e6edd1de6",
+"added": "2026-12-25",
+"title": "Romeo and Juliet",
+"start": "2027-03-03",
+"end": "2027-03-20",
+"venue": "Leeds Playhouse",
+"city": "leeds"
+},
+{
+"id": "5ff3a0b4b55c",
+"added": "2026-12-25",
+"title": "THE ZEN CIRCUS : Fate Voi Tour 2027",
+"start": "2027-03-05",
+"end": "2027-03-05",
+"venue": "CUEVAROCK",
 "city": "cagliari"
 },
 {
