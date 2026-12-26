@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T20:41:16+00:00",
+"updated": "2026-12-26T11:47:03+00:00",
 "cities": [
 {
 "id": "cagliari",
@@ -29,7 +29,7 @@
 "ok": true,
 "error": "",
 "count": 31,
-"last_ok": "2026-12-25T20:41:16+00:00"
+"last_ok": "2026-12-26T11:47:03+00:00"
 },
 {
 "id": "cagliari/massimo",
@@ -39,7 +39,7 @@
 "ok": true,
 "error": "",
 "count": 3,
-"last_ok": "2026-12-25T20:41:16+00:00"
+"last_ok": "2026-12-26T11:47:03+00:00"
 },
 {
 "id": "cagliari/taccodibacco",
@@ -49,7 +49,7 @@
 "ok": true,
 "error": "",
 "count": 29,
-"last_ok": "2026-12-25T20:41:16+00:00"
+"last_ok": "2026-12-26T11:47:03+00:00"
 },
 {
 "id": "cagliari/boxoffice",
@@ -59,7 +59,7 @@
 "ok": true,
 "error": "",
 "count": 17,
-"last_ok": "2026-12-25T20:41:16+00:00"
+"last_ok": "2026-12-26T11:47:03+00:00"
 },
 {
 "id": "cagliari/eventbrite",
@@ -79,7 +79,7 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-25T20:41:16+00:00"
+"last_ok": "2026-12-26T11:47:03+00:00"
 },
 {
 "id": "cagliari/sardegnaeventi24",
@@ -89,7 +89,7 @@
 "ok": true,
 "error": "",
 "count": 3,
-"last_ok": "2026-12-25T20:41:16+00:00"
+"last_ok": "2026-12-26T11:47:03+00:00"
 },
 {
 "id": "sassari/taccodibacco",
@@ -99,7 +99,7 @@
 "ok": true,
 "error": "",
 "count": 18,
-"last_ok": "2026-12-25T20:41:16+00:00"
+"last_ok": "2026-12-26T11:47:03+00:00"
 },
 {
 "id": "sassari/boxoffice",
@@ -109,7 +109,7 @@
 "ok": true,
 "error": "",
 "count": 9,
-"last_ok": "2026-12-25T20:41:16+00:00"
+"last_ok": "2026-12-26T11:47:03+00:00"
 },
 {
 "id": "sassari/eventbrite",
@@ -129,7 +129,7 @@
 "ok": true,
 "error": "",
 "count": 0,
-"last_ok": "2026-12-25T20:41:16+00:00"
+"last_ok": "2026-12-26T11:47:03+00:00"
 },
 {
 "id": "leeds/leeds_heritage",
@@ -139,7 +139,7 @@
 "ok": true,
 "error": "",
 "count": 37,
-"last_ok": "2026-12-25T20:41:16+00:00"
+"last_ok": "2026-12-26T11:47:03+00:00"
 },
 {
 "id": "leeds/leeds_playhouse",
@@ -149,7 +149,7 @@
 "ok": true,
 "error": "",
 "count": 9,
-"last_ok": "2026-12-25T20:41:16+00:00"
+"last_ok": "2026-12-26T11:47:03+00:00"
 },
 {
 "id": "leeds/opera_north",
@@ -159,7 +159,7 @@
 "ok": true,
 "error": "",
 "count": 3,
-"last_ok": "2026-12-25T20:41:16+00:00"
+"last_ok": "2026-12-26T11:47:03+00:00"
 },
 {
 "id": "leeds/eventbrite",
@@ -179,7 +179,7 @@
 "ok": true,
 "error": "",
 "count": 5,
-"last_ok": "2026-12-25T20:41:16+00:00"
+"last_ok": "2026-12-26T11:47:03+00:00"
 },
 {
 "id": "leeds/hepworth",
@@ -189,7 +189,7 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-25T20:41:16+00:00"
+"last_ok": "2026-12-26T11:47:03+00:00"
 },
 {
 "id": "leeds/ysp",
@@ -199,7 +199,7 @@
 "ok": true,
 "error": "",
 "count": 12,
-"last_ok": "2026-12-25T20:41:16+00:00"
+"last_ok": "2026-12-26T11:47:03+00:00"
 }
 ],
 "events": [
