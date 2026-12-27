@@ -2287,7 +2287,7 @@
 },
 {
 "title": "Rapunzel: The Rock 'n' Roll Panto",
-"start": "2026-12-27",
+"start": "2026-12-28",
 "end": "2027-01-10",
 "venue": "City Varieties Music Hall",
 "place": "Leeds",
@@ -2302,7 +2302,7 @@
 },
 {
 "title": "Northern Ballet's Cinderella",
-"start": "2026-12-27",
+"start": "2026-12-29",
 "end": "2027-01-02",
 "venue": "Leeds Grand Theatre",
 "place": "Leeds",
@@ -3647,24 +3647,6 @@
 "city": "sassari"
 },
 {
-"id": "26f2805f5ae8",
-"added": "",
-"title": "Northern Ballet's Cinderella",
-"start": "2026-12-27",
-"end": "2027-01-02",
-"venue": "Leeds Grand Theatre",
-"city": "leeds"
-},
-{
-"id": "27598c3d6dfb",
-"added": "",
-"title": "Rapunzel: The Rock 'n' Roll Panto",
-"start": "2026-12-27",
-"end": "2027-01-10",
-"venue": "City Varieties Music Hall",
-"city": "leeds"
-},
-{
 "id": "3b68947e0960",
 "added": "",
 "title": "Freddie Mercury – The Show Must Go On",
@@ -3683,6 +3665,15 @@
 "city": "cagliari"
 },
 {
+"id": "27598c3d6dfb",
+"added": "",
+"title": "Rapunzel: The Rock 'n' Roll Panto",
+"start": "2026-12-28",
+"end": "2027-01-10",
+"venue": "City Varieties Music Hall",
+"city": "leeds"
+},
+{
 "id": "10c2c667768b",
 "added": "",
 "title": "Fabri Fibra In Concerto -29 Dicembre 2026- Stadio Santa Lucia Assemini (ca)",
@@ -3699,6 +3690,15 @@
 "end": "2026-12-29",
 "venue": "BFlat",
 "city": "cagliari"
+},
+{
+"id": "26f2805f5ae8",
+"added": "",
+"title": "Northern Ballet's Cinderella",
+"start": "2026-12-29",
+"end": "2027-01-02",
+"venue": "Leeds Grand Theatre",
+"city": "leeds"
 },
 {
 "id": "f8fee0d0faa9",
