@@ -2287,7 +2287,7 @@
 },
 {
 "title": "Rapunzel: The Rock 'n' Roll Panto",
-"start": "2026-12-26",
+"start": "2026-12-27",
 "end": "2027-01-10",
 "venue": "City Varieties Music Hall",
 "place": "Leeds",
@@ -3629,15 +3629,6 @@
 "city": "cagliari"
 },
 {
-"id": "27598c3d6dfb",
-"added": "",
-"title": "Rapunzel: The Rock 'n' Roll Panto",
-"start": "2026-12-26",
-"end": "2027-01-10",
-"venue": "City Varieties Music Hall",
-"city": "leeds"
-},
-{
 "id": "8c825db48980",
 "added": "",
 "title": "Mostra Archeologica Janas: Vivere Credere Morire Nella Sardegna Preistorica",
@@ -3662,6 +3653,15 @@
 "start": "2026-12-27",
 "end": "2027-01-02",
 "venue": "Leeds Grand Theatre",
+"city": "leeds"
+},
+{
+"id": "27598c3d6dfb",
+"added": "",
+"title": "Rapunzel: The Rock 'n' Roll Panto",
+"start": "2026-12-27",
+"end": "2027-01-10",
+"venue": "City Varieties Music Hall",
 "city": "leeds"
 },
 {
