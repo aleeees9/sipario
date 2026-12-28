@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T19:53:08+00:00",
+"updated": "2026-12-28T14:33:00+00:00",
 "cities": [
 {
 "id": "cagliari",
@@ -29,7 +29,7 @@
 "ok": true,
 "error": "",
 "count": 31,
-"last_ok": "2026-12-27T19:53:08+00:00"
+"last_ok": "2026-12-28T14:33:00+00:00"
 },
 {
 "id": "cagliari/massimo",
@@ -39,7 +39,7 @@
 "ok": true,
 "error": "",
 "count": 3,
-"last_ok": "2026-12-27T19:53:08+00:00"
+"last_ok": "2026-12-28T14:33:00+00:00"
 },
 {
 "id": "cagliari/taccodibacco",
@@ -48,8 +48,8 @@
 "url": "https://iltaccodibacco.it/",
 "ok": true,
 "error": "",
-"count": 29,
-"last_ok": "2026-12-27T19:53:08+00:00"
+"count": 30,
+"last_ok": "2026-12-28T14:33:00+00:00"
 },
 {
 "id": "cagliari/boxoffice",
@@ -59,7 +59,7 @@
 "ok": true,
 "error": "",
 "count": 17,
-"last_ok": "2026-12-27T19:53:08+00:00"
+"last_ok": "2026-12-28T14:33:00+00:00"
 },
 {
 "id": "cagliari/eventbrite",
@@ -79,7 +79,7 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-27T19:53:08+00:00"
+"last_ok": "2026-12-28T14:33:00+00:00"
 },
 {
 "id": "cagliari/sardegnaeventi24",
@@ -89,7 +89,7 @@
 "ok": true,
 "error": "",
 "count": 3,
-"last_ok": "2026-12-27T19:53:08+00:00"
+"last_ok": "2026-12-28T14:33:00+00:00"
 },
 {
 "id": "sassari/taccodibacco",
@@ -99,7 +99,7 @@
 "ok": true,
 "error": "",
 "count": 18,
-"last_ok": "2026-12-27T19:53:08+00:00"
+"last_ok": "2026-12-28T14:33:00+00:00"
 },
 {
 "id": "sassari/boxoffice",
@@ -108,8 +108,8 @@
 "url": "https://boxofficesardegna.it/",
 "ok": true,
 "error": "",
-"count": 9,
-"last_ok": "2026-12-27T19:53:08+00:00"
+"count": 8,
+"last_ok": "2026-12-28T14:33:00+00:00"
 },
 {
 "id": "sassari/eventbrite",
@@ -129,7 +129,7 @@
 "ok": true,
 "error": "",
 "count": 0,
-"last_ok": "2026-12-27T19:53:08+00:00"
+"last_ok": "2026-12-28T14:33:00+00:00"
 },
 {
 "id": "leeds/leeds_heritage",
@@ -139,7 +139,7 @@
 "ok": true,
 "error": "",
 "count": 37,
-"last_ok": "2026-12-27T19:53:08+00:00"
+"last_ok": "2026-12-28T14:33:00+00:00"
 },
 {
 "id": "leeds/leeds_playhouse",
@@ -149,7 +149,7 @@
 "ok": true,
 "error": "",
 "count": 9,
-"last_ok": "2026-12-27T19:53:08+00:00"
+"last_ok": "2026-12-28T14:33:00+00:00"
 },
 {
 "id": "leeds/opera_north",
@@ -159,7 +159,7 @@
 "ok": true,
 "error": "",
 "count": 3,
-"last_ok": "2026-12-27T19:53:08+00:00"
+"last_ok": "2026-12-28T14:33:00+00:00"
 },
 {
 "id": "leeds/eventbrite",
@@ -179,7 +179,7 @@
 "ok": true,
 "error": "",
 "count": 5,
-"last_ok": "2026-12-27T19:53:08+00:00"
+"last_ok": "2026-12-28T14:33:00+00:00"
 },
 {
 "id": "leeds/hepworth",
@@ -189,7 +189,7 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-27T19:53:08+00:00"
+"last_ok": "2026-12-28T14:33:00+00:00"
 },
 {
 "id": "leeds/ysp",
@@ -199,7 +199,7 @@
 "ok": true,
 "error": "",
 "count": 12,
-"last_ok": "2026-12-27T19:53:08+00:00"
+"last_ok": "2026-12-28T14:33:00+00:00"
 }
 ],
 "events": [
@@ -529,47 +529,6 @@
 "watch": false
 },
 {
-"title": "Mostra Archeologica Janas: Vivere Credere Morire Nella Sardegna Preistorica",
-"start": "2026-12-27",
-"end": "2026-12-27",
-"venue": "Viale Armando Diaz, 221",
-"place": "Cagliari",
-"genre": "mostre",
-"sessions": [],
-"status": "",
-"city": "cagliari",
-"links": [
-{
-"name": "Eventbrite",
-"url": "https://www.eventbrite.it/e/mostra-archeologica-janas-vivere-credere-morire-nella-sardegna-preistorica-tickets-2005189476703"
-}
-],
-"id": "8c825db48980",
-"added": "",
-"watch": false
-},
-{
-"title": "Natale all'Opera",
-"start": "2026-12-27",
-"end": "2026-12-27",
-"venue": "Teatro Civico",
-"place": "Alghero",
-"genre": "opera",
-"sessions": [],
-"status": "",
-"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/644451/natale-allopera-teatro-civico-alghero",
-"city": "sassari",
-"links": [
-{
-"name": "Box Office Sardegna",
-"url": "https://boxofficesardegna.it/it/natale-all-opera"
-}
-],
-"id": "3f2df974177d",
-"added": "",
-"watch": false
-},
-{
 "title": "Freddie Mercury – The Show Must Go On",
 "start": "2026-12-28",
 "end": "2026-12-28",
@@ -722,6 +681,26 @@
 "tickets": "",
 "id": "f8fee0d0faa9",
 "added": "",
+"watch": false
+},
+{
+"title": "Bollani & Friends - Stefano Bollani, Valentina Cenni, Frida, Bernardo Guerra, Gabriele Mirabassi, Gabriele Evangelista",
+"start": "2026-12-31",
+"end": "2026-12-31",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/342079.html"
+}
+],
+"id": "3d987ab3cfcf",
+"added": "2026-12-28",
 "watch": false
 },
 {

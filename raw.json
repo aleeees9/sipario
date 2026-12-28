@@ -838,6 +838,21 @@
 "sid": "cagliari/taccodibacco"
 },
 {
+"title": "Bollani & Friends - Stefano Bollani, Valentina Cenni, Frida, Bernardo Guerra, Gabriele Mirabassi, Gabriele Evangelista",
+"start": "2026-12-31",
+"end": "2026-12-31",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"url": "https://iltaccodibacco.it/sardegna/eventi/342079.html",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"official": false,
+"city": "cagliari",
+"source_name": "Il Tacco di Bacco",
+"sid": "cagliari/taccodibacco"
+},
+{
 "title": "Freddie - The Show Must Go On",
 "start": "2026-12-28",
 "end": "2026-12-28",
@@ -1110,6 +1125,22 @@
 ],
 "cagliari/boxoffice": [
 {
+"title": "Irene Fornaciari Acoustic Duo",
+"start": "2026-12-29",
+"end": "2026-12-29",
+"venue": "BFlat",
+"place": "Cagliari",
+"url": "https://boxofficesardegna.it/it/irene-fornaciari-acoustic-duo",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"official": false,
+"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-ticket/644347/irene-fornaciari-acoustic-duo-bflat-cagliari",
+"city": "cagliari",
+"source_name": "Box Office Sardegna",
+"sid": "cagliari/boxoffice"
+},
+{
 "title": "THE ZEN CIRCUS : Fate Voi Tour 2027",
 "start": "2027-03-05",
 "end": "2027-03-05",
@@ -1185,22 +1216,6 @@
 "status": "",
 "official": false,
 "tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/645081/abbatime--tribute-show-teatro-doglio-cagliari",
-"city": "cagliari",
-"source_name": "Box Office Sardegna",
-"sid": "cagliari/boxoffice"
-},
-{
-"title": "Irene Fornaciari Acoustic Duo",
-"start": "2026-12-29",
-"end": "2026-12-29",
-"venue": "BFlat",
-"place": "Cagliari",
-"url": "https://boxofficesardegna.it/it/irene-fornaciari-acoustic-duo",
-"genre": "musica",
-"sessions": [],
-"status": "",
-"official": false,
-"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-ticket/644347/irene-fornaciari-acoustic-duo-bflat-cagliari",
 "city": "cagliari",
 "source_name": "Box Office Sardegna",
 "sid": "cagliari/boxoffice"
@@ -1821,22 +1836,6 @@
 }
 ],
 "sassari/boxoffice": [
-{
-"title": "Natale all'Opera",
-"start": "2026-12-27",
-"end": "2026-12-27",
-"venue": "Teatro Civico",
-"place": "Alghero",
-"url": "https://boxofficesardegna.it/it/natale-all-opera",
-"genre": "opera",
-"sessions": [],
-"status": "",
-"official": false,
-"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-seat/644451/natale-allopera-teatro-civico-alghero",
-"city": "sassari",
-"source_name": "Box Office Sardegna",
-"sid": "sassari/boxoffice"
-},
 {
 "title": "Luca Tramatzu A.I. Apparenza e Ignoranza",
 "start": "2027-02-05",
@@ -3629,24 +3628,6 @@
 "city": "cagliari"
 },
 {
-"id": "8c825db48980",
-"added": "",
-"title": "Mostra Archeologica Janas: Vivere Credere Morire Nella Sardegna Preistorica",
-"start": "2026-12-27",
-"end": "2026-12-27",
-"venue": "Viale Armando Diaz, 221",
-"city": "cagliari"
-},
-{
-"id": "3f2df974177d",
-"added": "",
-"title": "Natale all'Opera",
-"start": "2026-12-27",
-"end": "2026-12-27",
-"venue": "Teatro Civico",
-"city": "sassari"
-},
-{
 "id": "3b68947e0960",
 "added": "",
 "title": "Freddie Mercury – The Show Must Go On",
@@ -3707,6 +3688,15 @@
 "start": "2026-12-30",
 "end": "2026-12-30",
 "venue": "Sala M1 - Teatro Massimo",
+"city": "cagliari"
+},
+{
+"id": "3d987ab3cfcf",
+"added": "2026-12-28",
+"title": "Bollani & Friends - Stefano Bollani, Valentina Cenni, Frida, Bernardo Guerra, Gabriele Mirabassi, Gabriele Evangelista",
+"start": "2026-12-31",
+"end": "2026-12-31",
+"venue": "Teatro Lirico di Cagliari",
 "city": "cagliari"
 },
 {
