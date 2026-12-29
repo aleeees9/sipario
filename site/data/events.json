@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T13:42:07+00:00",
+"updated": "2026-12-29T21:52:19+00:00",
 "cities": [
 {
 "id": "cagliari",
@@ -29,7 +29,7 @@
 "ok": true,
 "error": "",
 "count": 31,
-"last_ok": "2026-12-29T13:42:07+00:00"
+"last_ok": "2026-12-29T21:52:19+00:00"
 },
 {
 "id": "cagliari/massimo",
@@ -39,7 +39,7 @@
 "ok": true,
 "error": "",
 "count": 1,
-"last_ok": "2026-12-29T13:42:07+00:00"
+"last_ok": "2026-12-29T21:52:19+00:00"
 },
 {
 "id": "cagliari/taccodibacco",
@@ -49,7 +49,7 @@
 "ok": true,
 "error": "",
 "count": 30,
-"last_ok": "2026-12-29T13:42:07+00:00"
+"last_ok": "2026-12-29T21:52:19+00:00"
 },
 {
 "id": "cagliari/boxoffice",
@@ -59,7 +59,7 @@
 "ok": true,
 "error": "",
 "count": 17,
-"last_ok": "2026-12-29T13:42:07+00:00"
+"last_ok": "2026-12-29T21:52:19+00:00"
 },
 {
 "id": "cagliari/eventbrite",
@@ -79,7 +79,7 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-29T13:42:07+00:00"
+"last_ok": "2026-12-29T21:52:19+00:00"
 },
 {
 "id": "cagliari/sardegnaeventi24",
@@ -89,7 +89,7 @@
 "ok": true,
 "error": "",
 "count": 3,
-"last_ok": "2026-12-29T13:42:07+00:00"
+"last_ok": "2026-12-29T21:52:19+00:00"
 },
 {
 "id": "sassari/taccodibacco",
@@ -99,7 +99,7 @@
 "ok": true,
 "error": "",
 "count": 18,
-"last_ok": "2026-12-29T13:42:07+00:00"
+"last_ok": "2026-12-29T21:52:19+00:00"
 },
 {
 "id": "sassari/boxoffice",
@@ -109,7 +109,7 @@
 "ok": true,
 "error": "",
 "count": 8,
-"last_ok": "2026-12-29T13:42:07+00:00"
+"last_ok": "2026-12-29T21:52:19+00:00"
 },
 {
 "id": "sassari/eventbrite",
@@ -129,7 +129,7 @@
 "ok": true,
 "error": "",
 "count": 0,
-"last_ok": "2026-12-29T13:42:07+00:00"
+"last_ok": "2026-12-29T21:52:19+00:00"
 },
 {
 "id": "leeds/leeds_heritage",
@@ -139,7 +139,7 @@
 "ok": true,
 "error": "",
 "count": 37,
-"last_ok": "2026-12-29T13:42:07+00:00"
+"last_ok": "2026-12-29T21:52:19+00:00"
 },
 {
 "id": "leeds/leeds_playhouse",
@@ -149,7 +149,7 @@
 "ok": true,
 "error": "",
 "count": 9,
-"last_ok": "2026-12-29T13:42:07+00:00"
+"last_ok": "2026-12-29T21:52:19+00:00"
 },
 {
 "id": "leeds/opera_north",
@@ -159,7 +159,7 @@
 "ok": true,
 "error": "",
 "count": 3,
-"last_ok": "2026-12-29T13:42:07+00:00"
+"last_ok": "2026-12-29T21:52:19+00:00"
 },
 {
 "id": "leeds/eventbrite",
@@ -179,7 +179,7 @@
 "ok": true,
 "error": "",
 "count": 5,
-"last_ok": "2026-12-29T13:42:07+00:00"
+"last_ok": "2026-12-29T21:52:19+00:00"
 },
 {
 "id": "leeds/hepworth",
@@ -189,7 +189,7 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-29T13:42:07+00:00"
+"last_ok": "2026-12-29T21:52:19+00:00"
 },
 {
 "id": "leeds/ysp",
@@ -199,7 +199,7 @@
 "ok": true,
 "error": "",
 "count": 12,
-"last_ok": "2026-12-29T13:42:07+00:00"
+"last_ok": "2026-12-29T21:52:19+00:00"
 }
 ],
 "events": [
@@ -570,46 +570,6 @@
 "watch": false
 },
 {
-"title": "Northern Ballet's Cinderella",
-"start": "2026-12-29",
-"end": "2027-01-02",
-"venue": "Leeds Grand Theatre",
-"place": "Leeds",
-"genre": "danza",
-"sessions": [],
-"status": "",
-"city": "leeds",
-"links": [
-{
-"name": "Leeds Heritage Theatres",
-"url": "https://leedsheritagetheatres.com/whats-on/nb-cinderella-2026/"
-}
-],
-"id": "26f2805f5ae8",
-"added": "",
-"watch": false
-},
-{
-"title": "Rapunzel: The Rock 'n' Roll Panto",
-"start": "2026-12-29",
-"end": "2027-01-10",
-"venue": "City Varieties Music Hall",
-"place": "Leeds",
-"genre": "famiglie",
-"sessions": [],
-"status": "",
-"city": "leeds",
-"links": [
-{
-"name": "Leeds Heritage Theatres",
-"url": "https://leedsheritagetheatres.com/whats-on/the-rock-n-roll-panto-2026-27/"
-}
-],
-"id": "27598c3d6dfb",
-"added": "",
-"watch": false
-},
-{
 "title": "Nicola Piovani",
 "start": "2026-12-30",
 "end": "2026-12-30",
@@ -633,6 +593,46 @@
 ],
 "tickets": "",
 "id": "f8fee0d0faa9",
+"added": "",
+"watch": false
+},
+{
+"title": "Northern Ballet's Cinderella",
+"start": "2026-12-30",
+"end": "2027-01-02",
+"venue": "Leeds Grand Theatre",
+"place": "Leeds",
+"genre": "danza",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/nb-cinderella-2026/"
+}
+],
+"id": "26f2805f5ae8",
+"added": "",
+"watch": false
+},
+{
+"title": "Rapunzel: The Rock 'n' Roll Panto",
+"start": "2026-12-30",
+"end": "2027-01-10",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "famiglie",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/the-rock-n-roll-panto-2026-27/"
+}
+],
+"id": "27598c3d6dfb",
 "added": "",
 "watch": false
 },

@@ -2254,7 +2254,7 @@
 },
 {
 "title": "Rapunzel: The Rock 'n' Roll Panto",
-"start": "2026-12-29",
+"start": "2026-12-30",
 "end": "2027-01-10",
 "venue": "City Varieties Music Hall",
 "place": "Leeds",
@@ -2269,7 +2269,7 @@
 },
 {
 "title": "Northern Ballet's Cinderella",
-"start": "2026-12-29",
+"start": "2026-12-30",
 "end": "2027-01-02",
 "venue": "Leeds Grand Theatre",
 "place": "Leeds",
@@ -3614,10 +3614,19 @@
 "city": "cagliari"
 },
 {
+"id": "f8fee0d0faa9",
+"added": "",
+"title": "Nicola Piovani",
+"start": "2026-12-30",
+"end": "2026-12-30",
+"venue": "Sala M1 - Teatro Massimo",
+"city": "cagliari"
+},
+{
 "id": "26f2805f5ae8",
 "added": "",
 "title": "Northern Ballet's Cinderella",
-"start": "2026-12-29",
+"start": "2026-12-30",
 "end": "2027-01-02",
 "venue": "Leeds Grand Theatre",
 "city": "leeds"
@@ -3626,19 +3635,10 @@
 "id": "27598c3d6dfb",
 "added": "",
 "title": "Rapunzel: The Rock 'n' Roll Panto",
-"start": "2026-12-29",
+"start": "2026-12-30",
 "end": "2027-01-10",
 "venue": "City Varieties Music Hall",
 "city": "leeds"
-},
-{
-"id": "f8fee0d0faa9",
-"added": "",
-"title": "Nicola Piovani",
-"start": "2026-12-30",
-"end": "2026-12-30",
-"venue": "Sala M1 - Teatro Massimo",
-"city": "cagliari"
 },
 {
 "id": "3d987ab3cfcf",
