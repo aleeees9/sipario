@@ -234,12 +234,6 @@
 "2026-12-30T21:00"
 ]
 },
-"https://iltaccodibacco.it/sardegna/eventi/335338.html": {
-"d": "2026-12-28",
-"s": [
-"2026-12-28T21:00"
-]
-},
 "https://www.liricocagliari.it/evento/cajkovskij-sini-pagano/": {
 "d": "2026-12-28",
 "s": [
@@ -481,6 +475,10 @@
 },
 "https://iltaccodibacco.it/sardegna/eventi/342079.html": {
 "d": "2026-12-28",
+"s": []
+},
+"https://iltaccodibacco.it/sardegna/eventi/342117.html": {
+"d": "2026-12-29",
 "s": []
 }
 }

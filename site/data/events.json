@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T14:33:00+00:00",
+"updated": "2026-12-29T00:14:18+00:00",
 "cities": [
 {
 "id": "cagliari",
@@ -29,15 +29,15 @@
 "ok": true,
 "error": "",
 "count": 31,
-"last_ok": "2026-12-28T14:33:00+00:00"
+"last_ok": "2026-12-29T00:14:18+00:00"
 },
 {
 "id": "cagliari/massimo",
 "city": "cagliari",
 "name": "Teatro Massimo",
 "url": "https://teatromassimocagliari.it/",
-"ok": true,
-"error": "",
+"ok": false,
+"error": "ValueError: Il sito ha risposto senza il programma",
 "count": 3,
 "last_ok": "2026-12-28T14:33:00+00:00"
 },
@@ -49,7 +49,7 @@
 "ok": true,
 "error": "",
 "count": 30,
-"last_ok": "2026-12-28T14:33:00+00:00"
+"last_ok": "2026-12-29T00:14:18+00:00"
 },
 {
 "id": "cagliari/boxoffice",
@@ -59,7 +59,7 @@
 "ok": true,
 "error": "",
 "count": 17,
-"last_ok": "2026-12-28T14:33:00+00:00"
+"last_ok": "2026-12-29T00:14:18+00:00"
 },
 {
 "id": "cagliari/eventbrite",
@@ -79,7 +79,7 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-28T14:33:00+00:00"
+"last_ok": "2026-12-29T00:14:18+00:00"
 },
 {
 "id": "cagliari/sardegnaeventi24",
@@ -89,7 +89,7 @@
 "ok": true,
 "error": "",
 "count": 3,
-"last_ok": "2026-12-28T14:33:00+00:00"
+"last_ok": "2026-12-29T00:14:18+00:00"
 },
 {
 "id": "sassari/taccodibacco",
@@ -99,7 +99,7 @@
 "ok": true,
 "error": "",
 "count": 18,
-"last_ok": "2026-12-28T14:33:00+00:00"
+"last_ok": "2026-12-29T00:14:18+00:00"
 },
 {
 "id": "sassari/boxoffice",
@@ -109,7 +109,7 @@
 "ok": true,
 "error": "",
 "count": 8,
-"last_ok": "2026-12-28T14:33:00+00:00"
+"last_ok": "2026-12-29T00:14:18+00:00"
 },
 {
 "id": "sassari/eventbrite",
@@ -129,7 +129,7 @@
 "ok": true,
 "error": "",
 "count": 0,
-"last_ok": "2026-12-28T14:33:00+00:00"
+"last_ok": "2026-12-29T00:14:18+00:00"
 },
 {
 "id": "leeds/leeds_heritage",
@@ -139,7 +139,7 @@
 "ok": true,
 "error": "",
 "count": 37,
-"last_ok": "2026-12-28T14:33:00+00:00"
+"last_ok": "2026-12-29T00:14:18+00:00"
 },
 {
 "id": "leeds/leeds_playhouse",
@@ -149,7 +149,7 @@
 "ok": true,
 "error": "",
 "count": 9,
-"last_ok": "2026-12-28T14:33:00+00:00"
+"last_ok": "2026-12-29T00:14:18+00:00"
 },
 {
 "id": "leeds/opera_north",
@@ -159,7 +159,7 @@
 "ok": true,
 "error": "",
 "count": 3,
-"last_ok": "2026-12-28T14:33:00+00:00"
+"last_ok": "2026-12-29T00:14:18+00:00"
 },
 {
 "id": "leeds/eventbrite",
@@ -179,7 +179,7 @@
 "ok": true,
 "error": "",
 "count": 5,
-"last_ok": "2026-12-28T14:33:00+00:00"
+"last_ok": "2026-12-29T00:14:18+00:00"
 },
 {
 "id": "leeds/hepworth",
@@ -189,7 +189,7 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-28T14:33:00+00:00"
+"last_ok": "2026-12-29T00:14:18+00:00"
 },
 {
 "id": "leeds/ysp",
@@ -199,7 +199,7 @@
 "ok": true,
 "error": "",
 "count": 12,
-"last_ok": "2026-12-28T14:33:00+00:00"
+"last_ok": "2026-12-29T00:14:18+00:00"
 }
 ],
 "events": [
@@ -529,73 +529,6 @@
 "watch": false
 },
 {
-"title": "Freddie Mercury – The Show Must Go On",
-"start": "2026-12-28",
-"end": "2026-12-28",
-"venue": "Sala M1 - Teatro Massimo",
-"place": "Cagliari",
-"genre": "musica",
-"sessions": [
-"2026-12-28T21:00"
-],
-"status": "",
-"city": "cagliari",
-"links": [
-{
-"name": "Teatro Massimo",
-"url": "https://teatromassimocagliari.it/eventi/freddie-mercury-the-show-must-go-on/?occurrence=2026-12-28"
-},
-{
-"name": "Il Tacco di Bacco",
-"url": "https://iltaccodibacco.it/sardegna/eventi/335338.html"
-}
-],
-"tickets": "",
-"id": "3b68947e0960",
-"added": "",
-"watch": false
-},
-{
-"title": "K-pop Dream – Missione Natale",
-"start": "2026-12-28",
-"end": "2026-12-28",
-"venue": "Sala M1 - Teatro Massimo",
-"place": "Cagliari",
-"genre": "danza",
-"sessions": [],
-"status": "",
-"city": "cagliari",
-"links": [
-{
-"name": "Teatro Massimo",
-"url": "https://teatromassimocagliari.it/eventi/k-pop-dream-missione-natale/?occurrence=2026-12-28"
-}
-],
-"id": "a39037e4e439",
-"added": "",
-"watch": false
-},
-{
-"title": "Rapunzel: The Rock 'n' Roll Panto",
-"start": "2026-12-28",
-"end": "2027-01-10",
-"venue": "City Varieties Music Hall",
-"place": "Leeds",
-"genre": "famiglie",
-"sessions": [],
-"status": "",
-"city": "leeds",
-"links": [
-{
-"name": "Leeds Heritage Theatres",
-"url": "https://leedsheritagetheatres.com/whats-on/the-rock-n-roll-panto-2026-27/"
-}
-],
-"id": "27598c3d6dfb",
-"added": "",
-"watch": false
-},
-{
 "title": "Fabri Fibra In Concerto -29 Dicembre 2026- Stadio Santa Lucia Assemini (ca)",
 "start": "2026-12-29",
 "end": "2026-12-29",
@@ -653,6 +586,26 @@
 }
 ],
 "id": "26f2805f5ae8",
+"added": "",
+"watch": false
+},
+{
+"title": "Rapunzel: The Rock 'n' Roll Panto",
+"start": "2026-12-29",
+"end": "2027-01-10",
+"venue": "City Varieties Music Hall",
+"place": "Leeds",
+"genre": "famiglie",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Leeds Heritage Theatres",
+"url": "https://leedsheritagetheatres.com/whats-on/the-rock-n-roll-panto-2026-27/"
+}
+],
+"id": "27598c3d6dfb",
 "added": "",
 "watch": false
 },
@@ -3716,6 +3669,26 @@
 ],
 "id": "efabe740bbac",
 "added": "",
+"watch": false
+},
+{
+"title": "Francesco De Carlo - Mortacci Tour",
+"start": "2027-06-10",
+"end": "2027-06-10",
+"venue": "Teatro Massimo",
+"place": "Cagliari",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/342117.html"
+}
+],
+"id": "a1ff606c42fb",
+"added": "2026-12-29",
 "watch": false
 },
 {

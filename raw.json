@@ -674,6 +674,21 @@
 "sid": "cagliari/taccodibacco"
 },
 {
+"title": "Francesco De Carlo - Mortacci Tour",
+"start": "2027-06-10",
+"end": "2027-06-10",
+"venue": "Teatro Massimo",
+"place": "Cagliari",
+"url": "https://iltaccodibacco.it/sardegna/eventi/342117.html",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"official": false,
+"city": "cagliari",
+"source_name": "Il Tacco di Bacco",
+"sid": "cagliari/taccodibacco"
+},
+{
 "title": "La Spada nella Roccia",
 "start": "2026-12-26",
 "end": "2026-12-30",
@@ -846,23 +861,6 @@
 "url": "https://iltaccodibacco.it/sardegna/eventi/342079.html",
 "genre": "musica",
 "sessions": [],
-"status": "",
-"official": false,
-"city": "cagliari",
-"source_name": "Il Tacco di Bacco",
-"sid": "cagliari/taccodibacco"
-},
-{
-"title": "Freddie - The Show Must Go On",
-"start": "2026-12-28",
-"end": "2026-12-28",
-"venue": "Teatro Massimo",
-"place": "Cagliari",
-"url": "https://iltaccodibacco.it/sardegna/eventi/335338.html",
-"genre": "musica",
-"sessions": [
-"2026-12-28T21:00"
-],
 "status": "",
 "official": false,
 "city": "cagliari",
@@ -2286,7 +2284,7 @@
 },
 {
 "title": "Rapunzel: The Rock 'n' Roll Panto",
-"start": "2026-12-28",
+"start": "2026-12-29",
 "end": "2027-01-10",
 "venue": "City Varieties Music Hall",
 "place": "Leeds",
@@ -3628,33 +3626,6 @@
 "city": "cagliari"
 },
 {
-"id": "3b68947e0960",
-"added": "",
-"title": "Freddie Mercury – The Show Must Go On",
-"start": "2026-12-28",
-"end": "2026-12-28",
-"venue": "Sala M1 - Teatro Massimo",
-"city": "cagliari"
-},
-{
-"id": "a39037e4e439",
-"added": "",
-"title": "K-pop Dream – Missione Natale",
-"start": "2026-12-28",
-"end": "2026-12-28",
-"venue": "Sala M1 - Teatro Massimo",
-"city": "cagliari"
-},
-{
-"id": "27598c3d6dfb",
-"added": "",
-"title": "Rapunzel: The Rock 'n' Roll Panto",
-"start": "2026-12-28",
-"end": "2027-01-10",
-"venue": "City Varieties Music Hall",
-"city": "leeds"
-},
-{
 "id": "10c2c667768b",
 "added": "",
 "title": "Fabri Fibra In Concerto -29 Dicembre 2026- Stadio Santa Lucia Assemini (ca)",
@@ -3679,6 +3650,15 @@
 "start": "2026-12-29",
 "end": "2027-01-02",
 "venue": "Leeds Grand Theatre",
+"city": "leeds"
+},
+{
+"id": "27598c3d6dfb",
+"added": "",
+"title": "Rapunzel: The Rock 'n' Roll Panto",
+"start": "2026-12-29",
+"end": "2027-01-10",
+"venue": "City Varieties Music Hall",
 "city": "leeds"
 },
 {
@@ -4985,6 +4965,15 @@
 "end": "2027-06-19",
 "venue": "Leeds Grand Theatre",
 "city": "leeds"
+},
+{
+"id": "a1ff606c42fb",
+"added": "2026-12-29",
+"title": "Francesco De Carlo - Mortacci Tour",
+"start": "2027-06-10",
+"end": "2027-06-10",
+"venue": "Teatro Massimo",
+"city": "cagliari"
 },
 {
 "id": "58e99ae0de61",
