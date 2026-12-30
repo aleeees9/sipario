@@ -674,21 +674,6 @@
 "sid": "cagliari/taccodibacco"
 },
 {
-"title": "Un Natale Immaginifico 2026 con Andrea Congia",
-"start": "2026-12-21",
-"end": "2026-12-29",
-"venue": "Biblioteca delle Minoranze Linguistiche e della Lingua Sarda Flumini di Quartu Sant'Elena",
-"place": "Flumini di Quartu Sant'Elena",
-"url": "https://iltaccodibacco.it/sardegna/eventi/341481.html",
-"genre": "teatro",
-"sessions": [],
-"status": "",
-"official": false,
-"city": "cagliari",
-"source_name": "Il Tacco di Bacco",
-"sid": "cagliari/taccodibacco"
-},
-{
 "title": "Panpers - Terapia di coppia",
 "start": "2027-01-12",
 "end": "2027-01-12",
@@ -1092,22 +1077,6 @@
 }
 ],
 "cagliari/boxoffice": [
-{
-"title": "Irene Fornaciari Acoustic Duo",
-"start": "2026-12-29",
-"end": "2026-12-29",
-"venue": "BFlat",
-"place": "Cagliari",
-"url": "https://boxofficesardegna.it/it/irene-fornaciari-acoustic-duo",
-"genre": "musica",
-"sessions": [],
-"status": "",
-"official": false,
-"tickets": "https://www.boxol.it/next/it/BoxofficeSardegna/select-ticket/644347/irene-fornaciari-acoustic-duo-bflat-cagliari",
-"city": "cagliari",
-"source_name": "Box Office Sardegna",
-"sid": "cagliari/boxoffice"
-},
 {
 "title": "THE ZEN CIRCUS : Fate Voi Tour 2027",
 "start": "2027-03-05",
@@ -3578,39 +3547,12 @@
 "city": "cagliari"
 },
 {
-"id": "cd1d536a5b9f",
-"added": "",
-"title": "Un Natale Immaginifico 2026 con Andrea Congia",
-"start": "2026-12-21",
-"end": "2026-12-29",
-"venue": "Biblioteca delle Minoranze Linguistiche e della Lingua Sarda Flumini di Quartu Sant'Elena",
-"city": "cagliari"
-},
-{
 "id": "d043de89045d",
 "added": "",
 "title": "La Spada nella Roccia",
 "start": "2026-12-26",
 "end": "2026-12-30",
 "venue": "Teatro delle Saline",
-"city": "cagliari"
-},
-{
-"id": "10c2c667768b",
-"added": "",
-"title": "Fabri Fibra In Concerto -29 Dicembre 2026- Stadio Santa Lucia Assemini (ca)",
-"start": "2026-12-29",
-"end": "2026-12-29",
-"venue": "Stadio Comunale Santa Lucia",
-"city": "cagliari"
-},
-{
-"id": "fa336a661278",
-"added": "",
-"title": "Irene Fornaciari Acoustic Duo",
-"start": "2026-12-29",
-"end": "2026-12-29",
-"venue": "BFlat",
 "city": "cagliari"
 },
 {
