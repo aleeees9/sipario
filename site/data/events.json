@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T12:57:30+00:00",
+"updated": "2026-12-30T21:29:18+00:00",
 "cities": [
 {
 "id": "cagliari",
@@ -29,15 +29,15 @@
 "ok": true,
 "error": "",
 "count": 31,
-"last_ok": "2026-12-30T12:57:30+00:00"
+"last_ok": "2026-12-30T21:29:18+00:00"
 },
 {
 "id": "cagliari/massimo",
 "city": "cagliari",
 "name": "Teatro Massimo",
 "url": "https://teatromassimocagliari.it/",
-"ok": true,
-"error": "",
+"ok": false,
+"error": "ValueError: Il sito ha risposto senza il programma",
 "count": 1,
 "last_ok": "2026-12-30T12:57:30+00:00"
 },
@@ -49,7 +49,7 @@
 "ok": true,
 "error": "",
 "count": 29,
-"last_ok": "2026-12-30T12:57:30+00:00"
+"last_ok": "2026-12-30T21:29:18+00:00"
 },
 {
 "id": "cagliari/boxoffice",
@@ -59,17 +59,17 @@
 "ok": true,
 "error": "",
 "count": 16,
-"last_ok": "2026-12-30T12:57:30+00:00"
+"last_ok": "2026-12-30T21:29:18+00:00"
 },
 {
 "id": "cagliari/eventbrite",
 "city": "cagliari",
 "name": "Eventbrite",
 "url": "https://www.eventbrite.it/",
-"ok": false,
-"error": "HTTPError: HTTP Error 405: Not Allowed",
-"count": 5,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"ok": true,
+"error": "",
+"count": 4,
+"last_ok": "2026-12-30T21:29:18+00:00"
 },
 {
 "id": "cagliari/musei_cagliari",
@@ -79,15 +79,15 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-30T12:57:30+00:00"
+"last_ok": "2026-12-30T21:29:18+00:00"
 },
 {
 "id": "cagliari/sardegnaeventi24",
 "city": "cagliari",
 "name": "Sardegna Eventi 24",
 "url": "https://sardegnaeventi24.it/",
-"ok": true,
-"error": "",
+"ok": false,
+"error": "ValueError: Il sito ha risposto senza il programma",
 "count": 3,
 "last_ok": "2026-12-30T12:57:30+00:00"
 },
@@ -99,7 +99,7 @@
 "ok": true,
 "error": "",
 "count": 18,
-"last_ok": "2026-12-30T12:57:30+00:00"
+"last_ok": "2026-12-30T21:29:18+00:00"
 },
 {
 "id": "sassari/boxoffice",
@@ -109,25 +109,25 @@
 "ok": true,
 "error": "",
 "count": 8,
-"last_ok": "2026-12-30T12:57:30+00:00"
+"last_ok": "2026-12-30T21:29:18+00:00"
 },
 {
 "id": "sassari/eventbrite",
 "city": "sassari",
 "name": "Eventbrite",
 "url": "https://www.eventbrite.it/",
-"ok": false,
-"error": "HTTPError: HTTP Error 405: Not Allowed",
+"ok": true,
+"error": "",
 "count": 7,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"last_ok": "2026-12-30T21:29:18+00:00"
 },
 {
 "id": "sassari/sardegnaeventi24",
 "city": "sassari",
 "name": "Sardegna Eventi 24",
 "url": "https://sardegnaeventi24.it/",
-"ok": true,
-"error": "",
+"ok": false,
+"error": "ValueError: Il sito ha risposto senza il programma",
 "count": 0,
 "last_ok": "2026-12-30T12:57:30+00:00"
 },
@@ -139,7 +139,7 @@
 "ok": true,
 "error": "",
 "count": 37,
-"last_ok": "2026-12-30T12:57:30+00:00"
+"last_ok": "2026-12-30T21:29:18+00:00"
 },
 {
 "id": "leeds/leeds_playhouse",
@@ -149,7 +149,7 @@
 "ok": true,
 "error": "",
 "count": 9,
-"last_ok": "2026-12-30T12:57:30+00:00"
+"last_ok": "2026-12-30T21:29:18+00:00"
 },
 {
 "id": "leeds/opera_north",
@@ -159,17 +159,17 @@
 "ok": true,
 "error": "",
 "count": 3,
-"last_ok": "2026-12-30T12:57:30+00:00"
+"last_ok": "2026-12-30T21:29:18+00:00"
 },
 {
 "id": "leeds/eventbrite",
 "city": "leeds",
 "name": "Eventbrite",
 "url": "https://www.eventbrite.it/",
-"ok": false,
-"error": "HTTPError: HTTP Error 405: Not Allowed",
-"count": 25,
-"last_ok": "2026-12-24T15:03:42+00:00"
+"ok": true,
+"error": "",
+"count": 26,
+"last_ok": "2026-12-30T21:29:18+00:00"
 },
 {
 "id": "leeds/henry_moore",
@@ -179,7 +179,7 @@
 "ok": true,
 "error": "",
 "count": 5,
-"last_ok": "2026-12-30T12:57:30+00:00"
+"last_ok": "2026-12-30T21:29:18+00:00"
 },
 {
 "id": "leeds/hepworth",
@@ -189,15 +189,15 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-30T12:57:30+00:00"
+"last_ok": "2026-12-30T21:29:18+00:00"
 },
 {
 "id": "leeds/ysp",
 "city": "leeds",
 "name": "Yorkshire Sculpture Park",
 "url": "https://ysp.org.uk/whats-on/exhibitions",
-"ok": true,
-"error": "",
+"ok": false,
+"error": "HTTPError: HTTP Error 403: Forbidden",
 "count": 12,
 "last_ok": "2026-12-30T12:57:30+00:00"
 }
@@ -536,8 +536,48 @@
 "watch": false
 },
 {
+"title": "Bollani & Friends - Stefano Bollani, Valentina Cenni, Frida, Bernardo Guerra, Gabriele Mirabassi, Gabriele Evangelista",
+"start": "2026-12-31",
+"end": "2026-12-31",
+"venue": "Teatro Lirico di Cagliari",
+"place": "Cagliari",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Il Tacco di Bacco",
+"url": "https://iltaccodibacco.it/sardegna/eventi/342079.html"
+}
+],
+"id": "3d987ab3cfcf",
+"added": "2026-12-28",
+"watch": false
+},
+{
+"title": "Mostra Archeologica Janas: Vivere Credere Morire Nella Sardegna Preistorica",
+"start": "2026-12-31",
+"end": "2026-12-31",
+"venue": "Viale Armando Diaz, 221",
+"place": "Cagliari",
+"genre": "mostre",
+"sessions": [],
+"status": "",
+"city": "cagliari",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.it/e/mostra-archeologica-janas-vivere-credere-morire-nella-sardegna-preistorica-tickets-2005188736489"
+}
+],
+"id": "f35066efa6b2",
+"added": "2026-12-30",
+"watch": false
+},
+{
 "title": "Northern Ballet's Cinderella",
-"start": "2026-12-30",
+"start": "2026-12-31",
 "end": "2027-01-02",
 "venue": "Leeds Grand Theatre",
 "place": "Leeds",
@@ -557,7 +597,7 @@
 },
 {
 "title": "Rapunzel: The Rock 'n' Roll Panto",
-"start": "2026-12-30",
+"start": "2026-12-31",
 "end": "2027-01-10",
 "venue": "City Varieties Music Hall",
 "place": "Leeds",
@@ -573,26 +613,6 @@
 ],
 "id": "27598c3d6dfb",
 "added": "",
-"watch": false
-},
-{
-"title": "Bollani & Friends - Stefano Bollani, Valentina Cenni, Frida, Bernardo Guerra, Gabriele Mirabassi, Gabriele Evangelista",
-"start": "2026-12-31",
-"end": "2026-12-31",
-"venue": "Teatro Lirico di Cagliari",
-"place": "Cagliari",
-"genre": "musica",
-"sessions": [],
-"status": "",
-"city": "cagliari",
-"links": [
-{
-"name": "Il Tacco di Bacco",
-"url": "https://iltaccodibacco.it/sardegna/eventi/342079.html"
-}
-],
-"id": "3d987ab3cfcf",
-"added": "2026-12-28",
 "watch": false
 },
 {
@@ -1198,6 +1218,26 @@
 ],
 "id": "6929681e4307",
 "added": "",
+"watch": false
+},
+{
+"title": "Next Stop Comedy at Ilkley Moor Vaults! - Ilkley, England",
+"start": "2027-01-23",
+"end": "2027-01-23",
+"venue": "Ilkley Moor Vaults",
+"place": "Ilkley",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.com/e/next-stop-comedy-at-ilkley-moor-vaults-ilkley-england-tickets-2007715204222"
+}
+],
+"id": "cd559ad41e04",
+"added": "2026-12-30",
 "watch": false
 },
 {
@@ -1947,26 +1987,6 @@
 "watch": false
 },
 {
-"title": "The Reggae Orchestra comes to Leeds!",
-"start": "2027-02-20",
-"end": "2027-02-20",
-"venue": "The Warehouse",
-"place": "West Yorkshire",
-"genre": "classica",
-"sessions": [],
-"status": "",
-"city": "leeds",
-"links": [
-{
-"name": "Eventbrite",
-"url": "https://www.eventbrite.co.uk/e/the-reggae-orchestra-comes-to-leeds-tickets-1994541582565"
-}
-],
-"id": "d15c66ecea58",
-"added": "2026-12-24",
-"watch": false
-},
-{
 "title": "The School of Magic",
 "start": "2027-02-20",
 "end": "2027-02-20",
@@ -2189,6 +2209,26 @@
 ],
 "id": "e6a3ce9919a5",
 "added": "",
+"watch": false
+},
+{
+"title": "Ultimate Rave Bingo // 6th March // Wakefield",
+"start": "2027-03-06",
+"end": "2027-03-06",
+"venue": "Unity Hall and Business Space",
+"place": "Wakefield",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.co.uk/e/ultimate-rave-bingo-6th-march-wakefield-tickets-2005475062899"
+}
+],
+"id": "b56f29aafae8",
+"added": "2026-12-30",
 "watch": false
 },
 {
@@ -2634,6 +2674,26 @@
 ],
 "id": "68d963e6c026",
 "added": "",
+"watch": false
+},
+{
+"title": "Heaven Can Wait- The Meatloaf Concert Experience",
+"start": "2027-03-26",
+"end": "2027-03-26",
+"venue": "Alverthorpe Working Mens Club",
+"place": "Wakefield",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"city": "leeds",
+"links": [
+{
+"name": "Eventbrite",
+"url": "https://www.eventbrite.com/e/heaven-can-wait-the-meatloaf-concert-experience-tickets-2005506287292"
+}
+],
+"id": "ab6c1eb16f5e",
+"added": "2026-12-30",
 "watch": false
 },
 {
@@ -3670,26 +3730,6 @@
 }
 ],
 "id": "488ab65c2ec3",
-"added": "",
-"watch": false
-},
-{
-"title": "CONCERTS 2026-27 - Ilkley Philharmonic Orchestra",
-"start": "2027-06-13",
-"end": "2027-06-13",
-"venue": "All Saints' Parish Church, Ilkley",
-"place": "Ilkley",
-"genre": "classica",
-"sessions": [],
-"status": "",
-"city": "leeds",
-"links": [
-{
-"name": "Eventbrite",
-"url": "https://www.eventbrite.co.uk/e/concerts-2026-27-ilkley-philharmonic-orchestra-tickets-1996327184348"
-}
-],
-"id": "0aed1d77b482",
 "added": "",
 "watch": false
 },
