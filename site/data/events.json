@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T21:29:18+00:00",
+"updated": "2026-12-31T13:16:03+00:00",
 "cities": [
 {
 "id": "cagliari",
@@ -29,17 +29,17 @@
 "ok": true,
 "error": "",
 "count": 31,
-"last_ok": "2026-12-30T21:29:18+00:00"
+"last_ok": "2026-12-31T13:16:03+00:00"
 },
 {
 "id": "cagliari/massimo",
 "city": "cagliari",
 "name": "Teatro Massimo",
 "url": "https://teatromassimocagliari.it/",
-"ok": false,
-"error": "ValueError: Il sito ha risposto senza il programma",
-"count": 1,
-"last_ok": "2026-12-30T12:57:30+00:00"
+"ok": true,
+"error": "",
+"count": 0,
+"last_ok": "2026-12-31T13:16:03+00:00"
 },
 {
 "id": "cagliari/taccodibacco",
@@ -48,8 +48,8 @@
 "url": "https://iltaccodibacco.it/",
 "ok": true,
 "error": "",
-"count": 29,
-"last_ok": "2026-12-30T21:29:18+00:00"
+"count": 27,
+"last_ok": "2026-12-31T13:16:03+00:00"
 },
 {
 "id": "cagliari/boxoffice",
@@ -59,15 +59,15 @@
 "ok": true,
 "error": "",
 "count": 16,
-"last_ok": "2026-12-30T21:29:18+00:00"
+"last_ok": "2026-12-31T13:16:03+00:00"
 },
 {
 "id": "cagliari/eventbrite",
 "city": "cagliari",
 "name": "Eventbrite",
 "url": "https://www.eventbrite.it/",
-"ok": true,
-"error": "",
+"ok": false,
+"error": "HTTPError: HTTP Error 405: Not Allowed",
 "count": 4,
 "last_ok": "2026-12-30T21:29:18+00:00"
 },
@@ -79,17 +79,17 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-30T21:29:18+00:00"
+"last_ok": "2026-12-31T13:16:03+00:00"
 },
 {
 "id": "cagliari/sardegnaeventi24",
 "city": "cagliari",
 "name": "Sardegna Eventi 24",
 "url": "https://sardegnaeventi24.it/",
-"ok": false,
-"error": "ValueError: Il sito ha risposto senza il programma",
+"ok": true,
+"error": "",
 "count": 3,
-"last_ok": "2026-12-30T12:57:30+00:00"
+"last_ok": "2026-12-31T13:16:03+00:00"
 },
 {
 "id": "sassari/taccodibacco",
@@ -99,7 +99,7 @@
 "ok": true,
 "error": "",
 "count": 18,
-"last_ok": "2026-12-30T21:29:18+00:00"
+"last_ok": "2026-12-31T13:16:03+00:00"
 },
 {
 "id": "sassari/boxoffice",
@@ -109,15 +109,15 @@
 "ok": true,
 "error": "",
 "count": 8,
-"last_ok": "2026-12-30T21:29:18+00:00"
+"last_ok": "2026-12-31T13:16:03+00:00"
 },
 {
 "id": "sassari/eventbrite",
 "city": "sassari",
 "name": "Eventbrite",
 "url": "https://www.eventbrite.it/",
-"ok": true,
-"error": "",
+"ok": false,
+"error": "HTTPError: HTTP Error 405: Not Allowed",
 "count": 7,
 "last_ok": "2026-12-30T21:29:18+00:00"
 },
@@ -126,10 +126,10 @@
 "city": "sassari",
 "name": "Sardegna Eventi 24",
 "url": "https://sardegnaeventi24.it/",
-"ok": false,
-"error": "ValueError: Il sito ha risposto senza il programma",
+"ok": true,
+"error": "",
 "count": 0,
-"last_ok": "2026-12-30T12:57:30+00:00"
+"last_ok": "2026-12-31T13:16:03+00:00"
 },
 {
 "id": "leeds/leeds_heritage",
@@ -138,8 +138,8 @@
 "url": "https://leedsheritagetheatres.com/whats-on/",
 "ok": true,
 "error": "",
-"count": 37,
-"last_ok": "2026-12-30T21:29:18+00:00"
+"count": 35,
+"last_ok": "2026-12-31T13:16:03+00:00"
 },
 {
 "id": "leeds/leeds_playhouse",
@@ -149,7 +149,7 @@
 "ok": true,
 "error": "",
 "count": 9,
-"last_ok": "2026-12-30T21:29:18+00:00"
+"last_ok": "2026-12-31T13:16:03+00:00"
 },
 {
 "id": "leeds/opera_north",
@@ -159,15 +159,15 @@
 "ok": true,
 "error": "",
 "count": 3,
-"last_ok": "2026-12-30T21:29:18+00:00"
+"last_ok": "2026-12-31T13:16:03+00:00"
 },
 {
 "id": "leeds/eventbrite",
 "city": "leeds",
 "name": "Eventbrite",
 "url": "https://www.eventbrite.it/",
-"ok": true,
-"error": "",
+"ok": false,
+"error": "HTTPError: HTTP Error 405: Not Allowed",
 "count": 26,
 "last_ok": "2026-12-30T21:29:18+00:00"
 },
@@ -179,7 +179,7 @@
 "ok": true,
 "error": "",
 "count": 5,
-"last_ok": "2026-12-30T21:29:18+00:00"
+"last_ok": "2026-12-31T13:16:03+00:00"
 },
 {
 "id": "leeds/hepworth",
@@ -189,17 +189,17 @@
 "ok": true,
 "error": "",
 "count": 2,
-"last_ok": "2026-12-30T21:29:18+00:00"
+"last_ok": "2026-12-31T13:16:03+00:00"
 },
 {
 "id": "leeds/ysp",
 "city": "leeds",
 "name": "Yorkshire Sculpture Park",
 "url": "https://ysp.org.uk/whats-on/exhibitions",
-"ok": false,
-"error": "HTTPError: HTTP Error 403: Forbidden",
+"ok": true,
+"error": "",
 "count": 12,
-"last_ok": "2026-12-30T12:57:30+00:00"
+"last_ok": "2026-12-31T13:16:03+00:00"
 }
 ],
 "events": [
@@ -489,53 +489,6 @@
 "watch": false
 },
 {
-"title": "La Spada nella Roccia",
-"start": "2026-12-26",
-"end": "2026-12-30",
-"venue": "Teatro delle Saline",
-"place": "Cagliari",
-"genre": "famiglie",
-"sessions": [],
-"status": "",
-"city": "cagliari",
-"links": [
-{
-"name": "Il Tacco di Bacco",
-"url": "https://iltaccodibacco.it/sardegna/eventi/341746.html"
-}
-],
-"id": "d043de89045d",
-"added": "",
-"watch": false
-},
-{
-"title": "Nicola Piovani",
-"start": "2026-12-30",
-"end": "2026-12-30",
-"venue": "Sala M1 - Teatro Massimo",
-"place": "Cagliari",
-"genre": "classica",
-"sessions": [
-"2026-12-30T21:00"
-],
-"status": "",
-"city": "cagliari",
-"links": [
-{
-"name": "Teatro Massimo",
-"url": "https://teatromassimocagliari.it/eventi/kme-nicola-piovani/?occurrence=2026-12-30"
-},
-{
-"name": "Il Tacco di Bacco",
-"url": "https://iltaccodibacco.it/sardegna/eventi/341739.html"
-}
-],
-"tickets": "",
-"id": "f8fee0d0faa9",
-"added": "",
-"watch": false
-},
-{
 "title": "Bollani & Friends - Stefano Bollani, Valentina Cenni, Frida, Bernardo Guerra, Gabriele Mirabassi, Gabriele Evangelista",
 "start": "2026-12-31",
 "end": "2026-12-31",
@@ -573,46 +526,6 @@
 ],
 "id": "f35066efa6b2",
 "added": "2026-12-30",
-"watch": false
-},
-{
-"title": "Northern Ballet's Cinderella",
-"start": "2026-12-31",
-"end": "2027-01-02",
-"venue": "Leeds Grand Theatre",
-"place": "Leeds",
-"genre": "danza",
-"sessions": [],
-"status": "",
-"city": "leeds",
-"links": [
-{
-"name": "Leeds Heritage Theatres",
-"url": "https://leedsheritagetheatres.com/whats-on/nb-cinderella-2026/"
-}
-],
-"id": "26f2805f5ae8",
-"added": "",
-"watch": false
-},
-{
-"title": "Rapunzel: The Rock 'n' Roll Panto",
-"start": "2026-12-31",
-"end": "2027-01-10",
-"venue": "City Varieties Music Hall",
-"place": "Leeds",
-"genre": "famiglie",
-"sessions": [],
-"status": "",
-"city": "leeds",
-"links": [
-{
-"name": "Leeds Heritage Theatres",
-"url": "https://leedsheritagetheatres.com/whats-on/the-rock-n-roll-panto-2026-27/"
-}
-],
-"id": "27598c3d6dfb",
-"added": "",
 "watch": false
 },
 {
