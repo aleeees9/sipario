@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d0c129f2a1cf@sipario
-DTSTAMP:20261231T212751Z
+DTSTAMP:20270101T134802Z
 DTSTART;VALUE=DATE:20260716
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
@@ -35,7 +35,7 @@ URL:https://sistemamuseale.museicivicicagliari.it/oltre-il-confine/
 END:VEVENT
 BEGIN:VEVENT
 UID:ee18d2bee9ff@sipario
-DTSTAMP:20261231T212751Z
+DTSTAMP:20270101T134802Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -47,39 +47,8 @@ URL:https://sistemamuseale.museicivicicagliari.it/miles-davis-100-listen-
  to-this/
 END:VEVENT
 BEGIN:VEVENT
-UID:5960deed9912@sipario
-DTSTAMP:20261231T212751Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270101
-TRANSP:TRANSPARENT
-SUMMARY:"OLTRE L'ORIZZONTE" - Viaggio nell'immaginario artistico - Mostra
-  collettiva d'arte contemporanea…
-LOCATION:Cagliari\, Cagliari
-DESCRIPTION:Mostre – https://sardegnaeventi24.it/eventi/oltre-lorizzont
- e-viaggio-nellimmaginario-artistico-mostra-collettiva-darte-contemporane
- a-alla-galleria-nova-karel/
-URL:https://sardegnaeventi24.it/eventi/oltre-lorizzonte-viaggio-nellimmag
- inario-artistico-mostra-collettiva-darte-contemporanea-alla-galleria-nov
- a-karel/
-END:VEVENT
-BEGIN:VEVENT
-UID:f35066efa6b2@sipario
-DTSTAMP:20261231T212751Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-TRANSP:TRANSPARENT
-SUMMARY:Mostra Archeologica Janas: Vivere Credere Morire Nella Sardegna P
- reistorica
-LOCATION:Viale Armando Diaz\, 221\, Cagliari
-DESCRIPTION:Mostre – https://www.eventbrite.it/e/mostra-archeologica-ja
- nas-vivere-credere-morire-nella-sardegna-preistorica-tickets-20051887364
- 89
-URL:https://www.eventbrite.it/e/mostra-archeologica-janas-vivere-credere-
- morire-nella-sardegna-preistorica-tickets-2005188736489
-END:VEVENT
-BEGIN:VEVENT
 UID:ef58cac02090@sipario
-DTSTAMP:20261231T212751Z
+DTSTAMP:20270101T134802Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270117
 TRANSP:TRANSPARENT

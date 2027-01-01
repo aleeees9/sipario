@@ -559,26 +559,249 @@
 "city": "cagliari",
 "source_name": "Teatro Lirico di Cagliari",
 "sid": "cagliari/lirico"
+}
+],
+"cagliari/massimo": [
+{
+"title": "Lo schiaccianoci",
+"start": "2027-01-05",
+"end": "2027-01-05",
+"venue": "Sala M1 - Teatro Massimo",
+"place": "Cagliari",
+"url": "https://teatromassimocagliari.it/eventi/danza-lo-schiaccianoci-2/?occurrence=2027-01-05",
+"genre": "danza",
+"sessions": [],
+"status": "",
+"official": true,
+"city": "cagliari",
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
 },
 {
-"title": "Stefano Bollani and Friends – concerto di fine anno",
-"start": "2026-12-31",
-"end": "2026-12-31",
-"venue": "Teatro Lirico di Cagliari",
+"title": "Lo schiaccianoci",
+"start": "2027-01-06",
+"end": "2027-01-06",
+"venue": "Sala M1 - Teatro Massimo",
 "place": "Cagliari",
-"url": "https://www.liricocagliari.it/evento/stefano-bollani-and-friends/",
+"url": "https://teatromassimocagliari.it/eventi/danza-lo-schiaccianoci-2-332/?occurrence=2027-01-06",
+"genre": "danza",
+"sessions": [],
+"status": "",
+"official": true,
+"city": "cagliari",
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
+},
+{
+"title": "Lo schiaccianoci",
+"start": "2027-01-06",
+"end": "2027-01-06",
+"venue": "Sala M1 - Teatro Massimo",
+"place": "Cagliari",
+"url": "https://teatromassimocagliari.it/eventi/danza-lo-schiaccianoci-2-332-344/?occurrence=2027-01-06",
+"genre": "danza",
+"sessions": [],
+"status": "",
+"official": true,
+"city": "cagliari",
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
+},
+{
+"title": "Geografie mistiche",
+"start": "2027-01-11",
+"end": "2027-01-11",
+"venue": "Sala M2 - Teatro Massimo",
+"place": "Cagliari",
+"url": "https://teatromassimocagliari.it/eventi/terzo-occhio-geografie-mistiche/?occurrence=2027-01-11",
 "genre": "musica",
+"sessions": [],
+"status": "",
+"official": true,
+"city": "cagliari",
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
+},
+{
+"title": "Terapia di coppia",
+"start": "2027-01-12",
+"end": "2027-01-12",
+"venue": "Sala M1 - Teatro Massimo",
+"place": "Cagliari",
+"url": "https://teatromassimocagliari.it/eventi/panpers-terapia-di-coppia/?occurrence=2027-01-12",
+"genre": "comicita",
+"sessions": [],
+"status": "",
+"official": true,
+"city": "cagliari",
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
+},
+{
+"title": "Questioni Di Stile | Il Gelo",
+"start": "2027-01-20",
+"end": "2027-01-20",
+"venue": "Sala M2 - Teatro Massimo",
+"place": "Cagliari",
+"url": "https://teatromassimocagliari.it/eventi/questioni-di-stile-il-gelo/?occurrence=2027-01-20",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"official": true,
+"city": "cagliari",
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
+},
+{
+"title": "QUESTIONI DI STILE | Napucalisse",
+"start": "2027-01-21",
+"end": "2027-01-21",
+"venue": "Sala M2 - Teatro Massimo",
+"place": "Cagliari",
+"url": "https://teatromassimocagliari.it/eventi/questioni-di-stile-napucalisse/?occurrence=2027-01-21",
+"genre": "famiglie",
+"sessions": [],
+"status": "",
+"official": true,
+"city": "cagliari",
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
+},
+{
+"title": "Mario Biondi",
+"start": "2027-01-23",
+"end": "2027-01-23",
+"venue": "Sala M1 - Teatro Massimo",
+"place": "Cagliari",
+"url": "https://teatromassimocagliari.it/eventi/musica-mario-biondi/?occurrence=2027-01-23",
+"genre": "musica",
+"sessions": [],
+"status": "",
+"official": true,
+"city": "cagliari",
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
+},
+{
+"title": "Le confessioni di Sant’Agostino",
+"start": "2027-01-24",
+"end": "2027-01-24",
+"venue": "Sala M1 - Teatro Massimo",
+"place": "Cagliari",
+"url": "https://teatromassimocagliari.it/eventi/prosa-le-confessioni-di-santagostino/?occurrence=2027-01-24",
+"genre": "teatro",
+"sessions": [],
+"status": "",
+"official": true,
+"city": "cagliari",
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
+},
+{
+"title": "Stato contro Nolan",
+"start": "2027-01-27",
+"end": "2027-01-27",
+"venue": "Sala M1 - Teatro Massimo",
+"place": "Cagliari",
+"url": "https://teatromassimocagliari.it/eventi/prosa-stato-contro-nolan/?occurrence=2027-01-27",
+"genre": "teatro",
 "sessions": [
-"2026-12-31T18:00"
+"2027-01-27T20:30"
 ],
 "status": "",
 "official": true,
 "city": "cagliari",
-"source_name": "Teatro Lirico di Cagliari",
-"sid": "cagliari/lirico"
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
+},
+{
+"title": "Stato contro Nolan",
+"start": "2027-01-28",
+"end": "2027-01-28",
+"venue": "Sala M1 - Teatro Massimo",
+"place": "Cagliari",
+"url": "https://teatromassimocagliari.it/eventi/prosa-stato-contro-nolan-680/?occurrence=2027-01-28",
+"genre": "teatro",
+"sessions": [
+"2027-01-28T20:30"
+],
+"status": "",
+"official": true,
+"city": "cagliari",
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
+},
+{
+"title": "Stato contro Nolan",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"venue": "Sala M1 - Teatro Massimo",
+"place": "Cagliari",
+"url": "https://teatromassimocagliari.it/eventi/prosa-stato-contro-nolan-680-396-504/?occurrence=2027-01-29",
+"genre": "teatro",
+"sessions": [
+"2027-01-29T20:30"
+],
+"status": "",
+"official": true,
+"city": "cagliari",
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
+},
+{
+"title": "Stato contro Nolan",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"venue": "Sala M1 - Teatro Massimo",
+"place": "Cagliari",
+"url": "https://teatromassimocagliari.it/eventi/prosa-stato-contro-nolan-680-396/?occurrence=2027-01-29",
+"genre": "teatro",
+"sessions": [
+"2027-01-29T20:30"
+],
+"status": "",
+"official": true,
+"city": "cagliari",
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
+},
+{
+"title": "Stato contro Nolan",
+"start": "2027-01-30",
+"end": "2027-01-30",
+"venue": "Sala M1 - Teatro Massimo",
+"place": "Cagliari",
+"url": "https://teatromassimocagliari.it/eventi/prosa-stato-contro-nolan-680-396-504-630/?occurrence=2027-01-30",
+"genre": "teatro",
+"sessions": [
+"2027-01-30T20:30"
+],
+"status": "",
+"official": true,
+"city": "cagliari",
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
+},
+{
+"title": "Stato contro Nolan",
+"start": "2027-01-31",
+"end": "2027-01-31",
+"venue": "Sala M1 - Teatro Massimo",
+"place": "Cagliari",
+"url": "https://teatromassimocagliari.it/eventi/prosa-stato-contro-nolan-680-396-504-630-688/?occurrence=2027-01-31",
+"genre": "teatro",
+"sessions": [
+"2027-01-31T16:30",
+"2027-01-31T19:30",
+"2027-01-31T20:30"
+],
+"status": "",
+"official": true,
+"city": "cagliari",
+"source_name": "Teatro Massimo",
+"sid": "cagliari/massimo"
 }
 ],
-"cagliari/massimo": [],
 "cagliari/taccodibacco": [
 {
 "title": "Luca Ravenna",
@@ -770,21 +993,6 @@
 "sessions": [
 "2027-05-30T17:00"
 ],
-"status": "",
-"official": false,
-"city": "cagliari",
-"source_name": "Il Tacco di Bacco",
-"sid": "cagliari/taccodibacco"
-},
-{
-"title": "Bollani & Friends - Stefano Bollani, Valentina Cenni, Frida, Bernardo Guerra, Gabriele Mirabassi, Gabriele Evangelista",
-"start": "2026-12-31",
-"end": "2026-12-31",
-"venue": "Teatro Lirico di Cagliari",
-"place": "Cagliari",
-"url": "https://iltaccodibacco.it/sardegna/eventi/342079.html",
-"genre": "musica",
-"sessions": [],
 "status": "",
 "official": false,
 "city": "cagliari",
@@ -1388,21 +1596,6 @@
 "venue": "Cagliari",
 "place": "Cagliari",
 "url": "https://sardegnaeventi24.it/eventi/egiziani-ovvero-labito-fa-il-monaco-mostra-fotografica-di-nabil-boutros-alla-c-cornetto-acustico-aps-di-cagliari/",
-"genre": "mostre",
-"sessions": [],
-"status": "",
-"official": false,
-"city": "cagliari",
-"source_name": "Sardegna Eventi 24",
-"sid": "cagliari/sardegnaeventi24"
-},
-{
-"title": "\"OLTRE L'ORIZZONTE\" - Viaggio nell'immaginario artistico - Mostra collettiva d'arte contemporanea…",
-"start": "2026-12-19",
-"end": "2026-12-31",
-"venue": "Cagliari",
-"place": "Cagliari",
-"url": "https://sardegnaeventi24.it/eventi/oltre-lorizzonte-viaggio-nellimmaginario-artistico-mostra-collettiva-darte-contemporanea-alla-galleria-nova-karel/",
 "genre": "mostre",
 "sessions": [],
 "status": "",
@@ -3460,42 +3653,6 @@
 "city": "cagliari"
 },
 {
-"id": "5960deed9912",
-"added": "",
-"title": "\"OLTRE L'ORIZZONTE\" - Viaggio nell'immaginario artistico - Mostra collettiva d'arte contemporanea…",
-"start": "2026-12-19",
-"end": "2026-12-31",
-"venue": "Cagliari",
-"city": "cagliari"
-},
-{
-"id": "3d987ab3cfcf",
-"added": "2026-12-28",
-"title": "Bollani & Friends - Stefano Bollani, Valentina Cenni, Frida, Bernardo Guerra, Gabriele Mirabassi, Gabriele Evangelista",
-"start": "2026-12-31",
-"end": "2026-12-31",
-"venue": "Teatro Lirico di Cagliari",
-"city": "cagliari"
-},
-{
-"id": "f35066efa6b2",
-"added": "2026-12-30",
-"title": "Mostra Archeologica Janas: Vivere Credere Morire Nella Sardegna Preistorica",
-"start": "2026-12-31",
-"end": "2026-12-31",
-"venue": "Viale Armando Diaz, 221",
-"city": "cagliari"
-},
-{
-"id": "6df53c3a91a8",
-"added": "",
-"title": "Stefano Bollani and Friends – concerto di fine anno",
-"start": "2026-12-31",
-"end": "2026-12-31",
-"venue": "Teatro Lirico di Cagliari",
-"city": "cagliari"
-},
-{
 "id": "b90a07dd78af",
 "added": "",
 "title": "Orchestra Filarmonica Della Sardegna",
@@ -3577,6 +3734,24 @@
 "city": "sassari"
 },
 {
+"id": "5e01b8f90a53",
+"added": "2027-01-01",
+"title": "Lo schiaccianoci",
+"start": "2027-01-05",
+"end": "2027-01-05",
+"venue": "Sala M1 - Teatro Massimo",
+"city": "cagliari"
+},
+{
+"id": "6502b52468e1",
+"added": "2027-01-01",
+"title": "Lo schiaccianoci",
+"start": "2027-01-06",
+"end": "2027-01-06",
+"venue": "Sala M1 - Teatro Massimo",
+"city": "cagliari"
+},
+{
 "id": "24fac26731da",
 "added": "",
 "title": "Next Stop Comedy at Cold Bath Brewing Co! - Harrogate, England",
@@ -3622,12 +3797,21 @@
 "city": "leeds"
 },
 {
+"id": "0da7e3cd8d9b",
+"added": "2027-01-01",
+"title": "Geografie mistiche",
+"start": "2027-01-11",
+"end": "2027-01-11",
+"venue": "Sala M2 - Teatro Massimo",
+"city": "cagliari"
+},
+{
 "id": "47cdd6e33b06",
 "added": "",
-"title": "Panpers - Terapia di coppia",
+"title": "Terapia di coppia",
 "start": "2027-01-12",
 "end": "2027-01-12",
-"venue": "Teatro Massimo",
+"venue": "Sala M1 - Teatro Massimo",
 "city": "cagliari"
 },
 {
@@ -3721,6 +3905,24 @@
 "city": "leeds"
 },
 {
+"id": "bbed9df390e7",
+"added": "2027-01-01",
+"title": "Questioni Di Stile | Il Gelo",
+"start": "2027-01-20",
+"end": "2027-01-20",
+"venue": "Sala M2 - Teatro Massimo",
+"city": "cagliari"
+},
+{
+"id": "e5a02b44db6f",
+"added": "2027-01-01",
+"title": "QUESTIONI DI STILE | Napucalisse",
+"start": "2027-01-21",
+"end": "2027-01-21",
+"venue": "Sala M2 - Teatro Massimo",
+"city": "cagliari"
+},
+{
 "id": "81c7991d6015",
 "added": "",
 "title": "Don Carlos – Giuseppe Verdi",
@@ -3748,6 +3950,15 @@
 "city": "cagliari"
 },
 {
+"id": "15504196fd64",
+"added": "2027-01-01",
+"title": "Mario Biondi",
+"start": "2027-01-23",
+"end": "2027-01-23",
+"venue": "Sala M1 - Teatro Massimo",
+"city": "cagliari"
+},
+{
 "id": "cd559ad41e04",
 "added": "2026-12-30",
 "title": "Next Stop Comedy at Ilkley Moor Vaults! - Ilkley, England",
@@ -3763,6 +3974,15 @@
 "start": "2027-01-24",
 "end": "2027-01-24",
 "venue": "Teatro Massimo",
+"city": "cagliari"
+},
+{
+"id": "0e7876d3d09d",
+"added": "2027-01-01",
+"title": "Le confessioni di Sant’Agostino",
+"start": "2027-01-24",
+"end": "2027-01-24",
+"venue": "Sala M1 - Teatro Massimo",
 "city": "cagliari"
 },
 {
@@ -3793,6 +4013,15 @@
 "city": "leeds"
 },
 {
+"id": "f37c735d6883",
+"added": "2027-01-01",
+"title": "Stato contro Nolan",
+"start": "2027-01-27",
+"end": "2027-01-27",
+"venue": "Sala M1 - Teatro Massimo",
+"city": "cagliari"
+},
+{
 "id": "badfa4d4dc01",
 "added": "",
 "title": "How Far Away Are They?: An Evening with the Cast of Phoenix Nights",
@@ -3802,6 +4031,24 @@
 "city": "leeds"
 },
 {
+"id": "59126bb083fe",
+"added": "2027-01-01",
+"title": "Stato contro Nolan",
+"start": "2027-01-28",
+"end": "2027-01-28",
+"venue": "Sala M1 - Teatro Massimo",
+"city": "cagliari"
+},
+{
+"id": "997b1a25a0cc",
+"added": "2027-01-01",
+"title": "Stato contro Nolan",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"venue": "Sala M1 - Teatro Massimo",
+"city": "cagliari"
+},
+{
 "id": "c7aa4274bd1c",
 "added": "",
 "title": "Arabs & Asians Stand-up Comedy Show Bradford",
@@ -3809,6 +4056,24 @@
 "end": "2027-01-30",
 "venue": "Bradford Arts Centre",
 "city": "leeds"
+},
+{
+"id": "e7ca9969acad",
+"added": "2027-01-01",
+"title": "Stato contro Nolan",
+"start": "2027-01-30",
+"end": "2027-01-30",
+"venue": "Sala M1 - Teatro Massimo",
+"city": "cagliari"
+},
+{
+"id": "1941b771d474",
+"added": "2027-01-01",
+"title": "Stato contro Nolan",
+"start": "2027-01-31",
+"end": "2027-01-31",
+"venue": "Sala M1 - Teatro Massimo",
+"city": "cagliari"
 },
 {
 "id": "02bc92ded229",
